@@ -1,0 +1,2346 @@
+{
+ "_about": "Все числа игры. Единицы: м, с, мс, град, ₽; доли 0–1. Массив из пяти чисел — по полосам градуса (buzz.bands). Массив из трёх — сложности 1, 2, 3. Пояснения — docs/GDD.md.",
+ "start": {
+  "_": "значения берутся из story.json → start; здесь запасные",
+  "money": 1200,
+  "buzz": 0,
+  "vibe": 45,
+  "baha": 20,
+  "egil": 60,
+  "rep": 40,
+  "energy": 70
+ },
+ "move": {
+  "bodyRadius": 0.25,
+  "bodyHeight": 1.8,
+  "stepUp": 0.22,
+  "slopeMax": 38,
+  "street": {
+   "walk": 2.6,
+   "run": 5.0,
+   "accel": 9,
+   "brake": 14,
+   "turnDegPerSec": 540
+  },
+  "indoor": {
+   "walk": 1.7,
+   "run": 2.6,
+   "accel": 10,
+   "brake": 18,
+   "turnDegPerSec": 620
+  },
+  "stairs": {
+   "up": 0.75,
+   "down": 0.85
+  },
+  "phoneInHand": {
+   "speedMul": 0.55
+  },
+  "shoesPile": {
+   "speedMul": 0.6
+  },
+  "vibeSpeedMul": {
+   "below25": 0.95,
+   "above75": 1.04
+  },
+  "strideLength": {
+   "walk": 0.82,
+   "run": 1.35
+  },
+  "walkAnimRate": "темп анимации = скорость / длина шага; на улице походка бодрая, руки в карманах"
+ },
+ "scooter": {
+  "maxSpeed": 7.0,
+  "accel": 2.6,
+  "brake": 5.5,
+  "coast": 0.9,
+  "turnDegPerSecSlow": 130,
+  "turnDegPerSecFast": 65,
+  "leanMaxDeg": 14,
+  "offPathMul": 0.6,
+  "curbMaxHeight": 0.12,
+  "pedestrianSlowRadius": 2.2,
+  "pedestrianMaxSpeed": 3.0,
+  "mountSec": 0.8,
+  "dismountSec": 0.5,
+  "fov": 68,
+  "camDistance": 4.4,
+  "camHeight": 1.7,
+  "maxBuzz": 14,
+  "buzzRefusal": "Самокат: «Подышите ещё. Мы подождём».",
+  "minutesStart": 12,
+  "minutesPerTidy": 3,
+  "minutesMax": 30,
+  "drainPerSecRiding": 1,
+  "spots": [
+   "zeus",
+   "ashan",
+   "busstop",
+   "school",
+   "usp24",
+   "gor16"
+  ],
+  "perSpot": 3,
+  "dropAnywhere": true,
+  "notOnFollow": true
+ },
+ "travel": {
+  "pathFactor": 1.3,
+  "montage": {
+   "_": "«Дойти под мысли» / «Дойти под разговор»: затемнение, 3 плана района, прибытие",
+   "minLegM": 220,
+   "goto": {
+    "afterShare": 0.25,
+    "afterM": 60
+   },
+   "follow": {
+    "afterShare": 0.4,
+    "minBarks": 2
+   },
+   "holdSec": 0.6,
+   "durationSec": 6,
+   "shots": 3,
+   "clockByWalkSpeed": true,
+   "firstMissionAllowed": false
+  },
+  "events": {
+   "_": "на пути не дольше такого промежутка без события",
+   "maxQuietSec": 22,
+   "order": [
+    "bark",
+    "ambient",
+    "chat",
+    "street"
+   ],
+   "barkCooldownSec": 18,
+   "chatCooldownSec": 70,
+   "streetCooldownSec": 60,
+   "streetSpawnAheadM": [
+    25,
+    45
+   ],
+   "barkRepeatAfter": 12
+  },
+  "follow": {
+   "matchHeroSpeed": true,
+   "min": 2.0,
+   "max": 4.8,
+   "side": 0.9,
+   "ahead": 0.6,
+   "catchUpM": 3.5,
+   "waitIfHeroBehindM": 7,
+   "turnBackAtM": 14,
+   "bakhaRunsBark": true,
+   "barkEveryM": 70,
+   "teleportIfStuckSec": 4
+  }
+ },
+ "clock": {
+  "gameMinPerRealMinOutdoor": 6,
+  "gameMinPerRealMinIndoor": 2,
+  "pauseInDialogue": true,
+  "capBeforeNextMissionMin": 5,
+  "date": "29 августа",
+  "sunset": 19.6,
+  "civilDusk": 20.27,
+  "civilDawn": 4.78,
+  "sunrise": 5.45,
+  "sunriseAzimuthDeg": 71,
+  "lampsOn": 19.9,
+  "lampsOff": 5.2
+ },
+ "camera": {
+  "sensitivity": {
+   "mouseRadPerPx": 0.0022,
+   "touchRadPerPx": 0.0052,
+   "gamepadDegPerSec": 150,
+   "min": 0.3,
+   "max": 2.5,
+   "invertY": false
+  },
+  "touchDeadzonePx": 6,
+  "street": {
+   "distance": 3.6,
+   "distanceMin": 2.4,
+   "distanceMax": 5.5,
+   "zoomStep": 0.35,
+   "pivotHeight": 1.5,
+   "shoulder": 0.35,
+   "fov": 60,
+   "fovPortrait": 74,
+   "runFovAdd": 4,
+   "pitchDeg": -9,
+   "pitchMin": -55,
+   "pitchMax": 28,
+   "near": 0.1
+  },
+  "indoor": {
+   "distance": 2.35,
+   "distanceMin": 1.6,
+   "distanceMax": 3.0,
+   "pivotHeight": 1.45,
+   "shoulder": 0.25,
+   "fov": 64,
+   "fovPortrait": 76,
+   "pitchDeg": -16,
+   "pitchMin": -60,
+   "pitchMax": 15,
+   "collision": "none",
+   "near": 0.05
+  },
+  "stairwell": {
+   "distance": 2.0,
+   "pivotHeight": 1.5,
+   "shoulder": 0.2,
+   "fov": 68,
+   "fovPortrait": 78,
+   "pitchDeg": -10,
+   "collision": "none"
+  },
+  "loggia": {
+   "distance": 1.7,
+   "pivotHeight": 1.5,
+   "shoulder": 0.45,
+   "fov": 66,
+   "pitchDeg": -6,
+   "yawToView": true,
+   "yawBlendSec": 0.8
+  },
+  "roof": {
+   "distance": 4.2,
+   "pivotHeight": 1.55,
+   "shoulder": 0.4,
+   "fov": 60,
+   "pitchDeg": -7
+  },
+  "smooth": {
+   "_": "k для damp(): 1−exp(−k·dt)",
+   "pivotK": 14,
+   "pivotVerticalK": 7,
+   "yawK": 22,
+   "zoomK": 6,
+   "profileBlendSec": 0.5
+  },
+  "arm": {
+   "_": "только улица и крыша",
+   "probeRadius": 0.22,
+   "pullInK": 40,
+   "pushOutK": 2.2,
+   "heroFadeStart": 1.1,
+   "heroFadeEnd": 0.65,
+   "heroHiddenBelow": 0.6
+  },
+  "autoAlign": {
+   "touch": true,
+   "mouse": false,
+   "afterSec": 1.4,
+   "degPerSec": 45,
+   "onlyIfMoving": true,
+   "offInDialogue": true
+  },
+  "cutaway": {
+   "_": "квартиры и подъезд: рука камеры не упирается, мешающее прячем",
+   "wallsOneSided": true,
+   "hideRoomsNotInSight": true,
+   "blockerRadius": 0.35,
+   "fadeMs": 130,
+   "furnitureOpacity": 0.22,
+   "ceilingOneSided": true,
+   "outsideColor": "#0d0e12"
+  },
+  "dialogue": {
+   "distance": 1.25,
+   "height": 1.52,
+   "side": 0.42,
+   "fov": 42,
+   "fovPortrait": 56,
+   "blendSec": 0.45,
+   "cutOnSpeaker": true,
+   "minShotSec": 1.6,
+   "seatedHeight": 1.1,
+   "driftM": 0.04
+  }
+ },
+ "controls": {
+  "pc": {
+   "forward": "KeyW",
+   "back": "KeyS",
+   "left": "KeyA",
+   "right": "KeyD",
+   "run": "ShiftLeft",
+   "interact": "KeyE",
+   "phone": "Tab",
+   "skip": "Space",
+   "montage": "KeyT",
+   "scooter": "KeyF",
+   "menu": "Escape",
+   "choices": [
+    "Digit1",
+    "Digit2",
+    "Digit3",
+    "Digit4"
+   ],
+   "zoom": "wheel",
+   "hideHud": "KeyH",
+   "arrowsToo": true,
+   "runToggle": false
+  },
+  "touch": {
+   "_": "размеры в CSS-пикселях, плюс env(safe-area-inset-*)",
+   "stick": {
+    "zone": {
+     "x": 0,
+     "y": 0.32,
+     "w": 0.44,
+     "h": 0.68
+    },
+    "floating": true,
+    "radius": 58,
+    "knob": 46,
+    "deadzone": 0.16,
+    "walkUntil": 0.7,
+    "runFrom": 0.92,
+    "runDelaySec": 0.25,
+    "recenterIfDragBeyond": 1.35,
+    "opacityIdle": 0.18,
+    "opacityActive": 0.45
+   },
+   "look": {
+    "zone": {
+     "x": 0.44,
+     "y": 0,
+     "w": 0.56,
+     "h": 1
+    },
+    "deadzonePx": 6,
+    "accel": 1.0
+   },
+   "buttons": {
+    "action": {
+     "size": 76,
+     "right": 22,
+     "bottom": 26
+    },
+    "run": {
+     "size": 54,
+     "right": 112,
+     "bottom": 30,
+     "mode": "toggle"
+    },
+    "phone": {
+     "size": 48,
+     "right": 16,
+     "top": 16
+    },
+    "menu": {
+     "size": 44,
+     "left": 14,
+     "top": 14
+    },
+    "montage": {
+     "height": 44,
+     "bottom": 118,
+     "right": 22
+    }
+   },
+   "minTarget": 44,
+   "minGap": 12,
+   "hitSlop": 8,
+   "choiceButton": {
+    "height": 52,
+    "gap": 8,
+    "maxPerScreen": 4
+   },
+   "haptics": {
+    "tapMs": 10,
+    "goodMs": 15,
+    "failMs": [
+     30,
+     40,
+     30
+    ]
+   }
+  },
+  "leftHanded": {
+   "mirrorTouch": true,
+   "pcAlt": {
+    "forward": "ArrowUp",
+    "interact": "Enter",
+    "phone": "Backspace"
+   }
+  },
+  "interact": {
+   "radius": 1.4,
+   "radiusOverTable": 1.7,
+   "maxAngleDeg": 70,
+   "stickyMs": 250,
+   "holdToConfirmMs": 0
+  }
+ },
+ "npc": {
+  "radius": 0.22,
+  "yieldAfterSec": 0.3,
+  "yieldDistance": 0.35,
+  "yieldBark": [
+   "Проходи, проходи.",
+   "О, пардон.",
+   "Тут узко, но душевно."
+  ],
+  "lookAtRadius": 2.6,
+  "greetRadius": 3.2,
+  "crowdOnlyIn": [
+   "flat_kitchen",
+   "flat_birthday",
+   "flat_art",
+   "flat_euro"
+  ],
+  "crowdHideNearCast": 0.6,
+  "crowdMaxMobile": 6,
+  "crowdMaxPc": 8,
+  "crowdSwapSpotSec": [
+   40,
+   90
+  ]
+ },
+ "buzz": {
+  "bands": [
+   0,
+   15,
+   35,
+   60,
+   80
+  ],
+  "names": [
+   "Трезвый",
+   "Весёлый",
+   "Хороший",
+   "Поплыл",
+   "В дрова"
+  ],
+  "gainLagSec": 20,
+  "decayPerMin": 1.0,
+  "decayPerMinAfterFood": 1.6,
+  "foodBoostMin": 4,
+  "decayFrozenInDialogue": true,
+  "sleepResetTo": 8,
+  "bandHysteresis": 3,
+  "fx": {
+   "camRollDeg": [
+    0,
+    0.5,
+    1.4,
+    3.0,
+    4.6
+   ],
+   "camRollHz": [
+    0,
+    0.16,
+    0.2,
+    0.24,
+    0.28
+   ],
+   "camSwayM": [
+    0,
+    0.015,
+    0.045,
+    0.1,
+    0.15
+   ],
+   "fovPulseDeg": [
+    0,
+    0,
+    1.0,
+    2.0,
+    3.0
+   ],
+   "walkDriftDegPerSec": [
+    0,
+    2,
+    6,
+    12,
+    18
+   ],
+   "walkDriftHz": [
+    0,
+    0.25,
+    0.3,
+    0.35,
+    0.4
+   ],
+   "inputLagMs": [
+    0,
+    0,
+    40,
+    90,
+    130
+   ],
+   "speedMul": [
+    1,
+    1.02,
+    0.98,
+    0.9,
+    0.8
+   ],
+   "runAllowed": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "stumbleEverySec": [
+    0,
+    0,
+    30,
+    13,
+    7
+   ],
+   "chromaticPx": [
+    0,
+    0,
+    1.2,
+    2.5,
+    4
+   ],
+   "ghostOpacity": [
+    0,
+    0,
+    0.08,
+    0.2,
+    0.32
+   ],
+   "ghostOffsetPx": [
+    0,
+    0,
+    6,
+    14,
+    22
+   ],
+   "vignette": [
+    0,
+    0.04,
+    0.1,
+    0.18,
+    0.28
+   ],
+   "saturation": [
+    1,
+    1.06,
+    1.12,
+    1.0,
+    0.85
+   ],
+   "bloomMul": [
+    1,
+    1.1,
+    1.35,
+    1.6,
+    1.8
+   ],
+   "lowpassHz": [
+    20000,
+    20000,
+    9000,
+    4200,
+    2000
+   ]
+  },
+  "phoneFx": {
+   "_": "на телефоне ghost и chromatic выключены (дорого), вместо них ×1.3 к vignette",
+   "ghost": false,
+   "chromatic": false,
+   "vignetteMul": 1.3
+  },
+  "slur": {
+   "_": "только реплики ЧБ, только на экране; коды, имена, кнопки выбора не трогать",
+   "level": [
+    0,
+    0,
+    1,
+    2,
+    3
+   ],
+   "stretchVowelChance": [
+    0,
+    0,
+    0.12,
+    0.25,
+    0.35
+   ],
+   "softenSChance": [
+    0,
+    0,
+    0,
+    0.3,
+    0.5
+   ],
+   "repeatWordChance": [
+    0,
+    0,
+    0,
+    0.05,
+    0.12
+   ],
+   "maxChangedWordsPerLine": [
+    0,
+    0,
+    1,
+    3,
+    4
+   ]
+  },
+  "sober": {
+   "bonusLine": true,
+   "noPenaltyForRefusal": true,
+   "refusalChoices": [
+    "Мне сок.",
+    "Я сегодня трезвый корреспондент.",
+    "Чай есть?"
+   ]
+  },
+  "cap": {
+   "at": 96,
+   "_": "перебор: затемнение, герой на ближайшей лавке, часы +40 мин (не дальше начала следующей миссии), сюжет не страдает",
+   "setTo": 45,
+   "vibe": -6,
+   "text": "Плёнка кончилась. Лавка холодная, телефон на месте, кто-то накрыл ноги газетой."
+  },
+  "shameDrafts": {
+   "fromBuzz": 60,
+   "chancePerStreetMin": 0.35,
+   "maxPerMission": 1,
+   "decideSec": 6,
+   "autoOnTimeout": "delete",
+   "sendAdd": {
+    "vibe": -3,
+    "rep": -1
+   },
+   "deleteAdd": {
+    "vibe": 1
+   }
+  }
+ },
+ "consumables": {
+  "_": "₽ и эффект; cooldown в игровых секундах по реальному времени; пить и есть — 2,2 с анимации, можно на ходу",
+  "water": {
+   "name": "Вода",
+   "price": 45,
+   "add": {
+    "buzz": -8,
+    "energy": 3
+   },
+   "cooldownSec": 60,
+   "overSec": 10,
+   "freeAt": [
+    "kitchen"
+   ]
+  },
+  "coffee": {
+   "name": "Кофе из автомата",
+   "price": 90,
+   "add": {
+    "energy": 22
+   },
+   "cooldownSec": 120,
+   "shakeMulForSec": [
+    0.7,
+    75
+   ],
+   "note": "не трезвит, а бодрит: градус не меняет"
+  },
+  "tea": {
+   "name": "Чай в гостях",
+   "price": 0,
+   "add": {
+    "buzz": -4,
+    "energy": 8,
+    "vibe": 2
+   },
+   "cooldownSec": 120
+  },
+  "bun": {
+   "name": "Слойка из «Ежа»",
+   "price": 60,
+   "add": {
+    "buzz": -5,
+    "energy": 14
+   },
+   "cooldownSec": 45
+  },
+  "shaurma": {
+   "name": "Шаурма",
+   "price": 290,
+   "add": {
+    "buzz": -12,
+    "energy": 28,
+    "vibe": 5
+   },
+   "cooldownSec": 180,
+   "overSec": 20
+  },
+  "partyFood": {
+   "name": "Со стола",
+   "price": 0,
+   "add": {
+    "buzz": -6,
+    "energy": 10
+   },
+   "cooldownSec": 90,
+   "at": [
+    "table_long",
+    "table",
+    "salad",
+    "pizza"
+   ]
+  },
+  "beer": {
+   "add": {
+    "buzz": 8,
+    "vibe": 3
+   }
+  },
+  "wine": {
+   "add": {
+    "buzz": 10,
+    "vibe": 3
+   }
+  },
+  "shot": {
+   "add": {
+    "buzz": 14,
+    "vibe": 2
+   }
+  },
+  "cocktail": {
+   "add": {
+    "buzz": 11,
+    "vibe": 4
+   }
+  },
+  "juice": {
+   "add": {
+    "vibe": 2,
+    "energy": 3
+   }
+  }
+ },
+ "stats": {
+  "clamp": [
+   0,
+   100
+  ],
+  "vibe": {
+   "driftTo": 50,
+   "driftPerMin": 0.6,
+   "low": 25,
+   "high": 75,
+   "lowFx": "плечи опущены, реже отвечают прохожие, мысли мрачнее",
+   "highFx": "кивает прохожим, насвистывает, +4 % шаг, окно ритма +8 %"
+  },
+  "energy": {
+   "walkPerMin": -0.5,
+   "runPerSec": -0.09,
+   "scooterPerMin": -0.2,
+   "sitPerSec": 1.2,
+   "sitMax": 65,
+   "nightCap": {
+    "0": 100,
+    "2": 85,
+    "4": 70,
+    "6": 60
+   },
+   "tiredBelow": 20,
+   "tiredRunSpeed": 3.9,
+   "zeroNeverBlocks": true
+  },
+  "rep": {
+   "tiers": [
+    0,
+    25,
+    50,
+    75
+   ],
+   "names": [
+    "Кто это?",
+    "Видели",
+    "Свой",
+    "Легенда двора"
+   ],
+   "discountFrom": 50,
+   "discount": 0.1,
+   "domofonHintFrom": 50,
+   "stealthSuspicionMul": [
+    1.15,
+    1.0,
+    0.9,
+    0.8
+   ],
+   "greetChance": [
+    0.1,
+    0.3,
+    0.6,
+    0.9
+   ],
+   "softCapFrom": 75,
+   "softCapMul": 0.5
+  },
+  "money": {
+   "creditTo": -500,
+   "creditText": "Катя записала в тетрадку. Тетрадка толстая.",
+   "storyPurchaseNeverBlocks": true,
+   "tornReceiptsOnHud": false
+  },
+  "baha": {
+   "tiers": [
+    0,
+    25,
+    40,
+    60,
+    80
+   ],
+   "names": [
+    "Не смотрит",
+    "Бурчит",
+    "Идёт рядом",
+    "Ворчит по-доброму",
+    "Друг"
+   ],
+   "scaleGains": false
+  },
+  "egil": {
+   "tiers": [
+    0,
+    35,
+    60,
+    85
+   ],
+   "names": [
+    "Добрый",
+    "Свой",
+    "Братишка",
+    "Родной"
+   ],
+   "scaleGains": false,
+   "pongRetryFrom": 60
+  }
+ },
+ "phone": {
+  "openMs": 180,
+  "pc": {
+   "w": 360,
+   "h": 720,
+   "side": "right"
+  },
+  "mobile": "fullscreen",
+  "worldTimeScale": 0,
+  "tabs": [
+   "chats",
+   "map",
+   "task",
+   "me",
+   "settings"
+  ],
+  "typingMsPerChar": 28,
+  "typingMin": 500,
+  "typingMax": 2200,
+  "unreadBadge": true,
+  "map": {
+   "zoom": [
+    0.6,
+    1.0,
+    1.8
+   ],
+   "showVisitedOnly": false,
+   "scootersFromVisitedM": 120,
+   "route": true
+  },
+  "battery": {
+   "cosmetic": true,
+   "from": 61,
+   "to": 3
+  }
+ },
+ "subtitles": {
+  "maxChars": 140,
+  "maxLines": 2,
+  "maxWidthEm": 34,
+  "sizePx": {
+   "mobile": [
+    15,
+    18,
+    22,
+    27
+   ],
+   "pc": [
+    18,
+    22,
+    28,
+    34
+   ]
+  },
+  "default": 1,
+  "background": [
+   0,
+   0.55,
+   0.85
+  ],
+  "backgroundDefault": 1,
+  "charsPerSec": 17,
+  "minSec": 1.6,
+  "maxSec": 8,
+  "autoAdvance": true,
+  "advanceDelaySec": 0.6,
+  "typewriterMsPerChar": 14,
+  "tapSkipsTypingFirst": true,
+  "speakerColor": true,
+  "speakerIcon": true
+ },
+ "mumble": {
+  "_": "бормотание вместо голоса: слог на каждые 2–3 буквы, высота из npc.voice",
+  "msPerSyllable": [
+   70,
+   110
+  ],
+  "pitchJitter": 0.08,
+  "formants": [
+   [
+    700,
+    1200
+   ],
+   [
+    500,
+    1700
+   ],
+   [
+    320,
+    2300
+   ]
+  ],
+  "volumeDb": -14,
+  "stopWithTypewriter": true
+ },
+ "save": {
+  "key": "chernevo2.save",
+  "settingsKey": "chernevo2.settings",
+  "version": 1,
+  "slots": 3,
+  "autoOn": [
+   "stepStart",
+   "missionEnd",
+   "visibilityHidden",
+   "pagehide"
+  ],
+  "maxKb": 40,
+  "resumeAt": "stepStart",
+  "fields": [
+   "version",
+   "ts",
+   "mission",
+   "step",
+   "stats",
+   "flags",
+   "items",
+   "chatsRead",
+   "doneSide",
+   "seenHints",
+   "clock",
+   "position",
+   "playSec",
+   "scooterMin"
+  ]
+ },
+ "hud": {
+  "task": {
+   "show": true,
+   "dimAfterSec": 5,
+   "dimTo": 0.45
+  },
+  "marker": {
+   "edgeArrow": true,
+   "distance": true,
+   "hideWithinM": 2.5,
+   "worldPin": true
+  },
+  "statToast": {
+   "sec": 2.2,
+   "max": 2,
+   "words": true
+  },
+  "never": [
+   "мини-карта в углу",
+   "шкала градуса",
+   "цифры отношений",
+   "полосы здоровья",
+   "опыт и уровни",
+   "логотип",
+   "счётчик кадров"
+  ]
+ },
+ "hints": {
+  "maxWords": 7,
+  "showSec": 6,
+  "maxOnScreen": 1,
+  "repeatIfIdleSec": 25,
+  "list": [
+   {
+    "id": "look",
+    "when": "m01, встал с кровати",
+    "pc": "Мышь — осмотреться",
+    "touch": "Веди справа — осмотреться",
+    "doneBy": "поворот камеры на 40°"
+   },
+   {
+    "id": "move",
+    "when": "после look",
+    "pc": "WASD — идти",
+    "touch": "Веди слева — идти",
+    "doneBy": "2 м пути"
+   },
+   {
+    "id": "interact",
+    "when": "у первой точки",
+    "pc": "E — поговорить",
+    "touch": "Кнопка справа — поговорить",
+    "doneBy": "первое действие"
+   },
+   {
+    "id": "phone",
+    "when": "первое сообщение",
+    "pc": "Tab — телефон",
+    "touch": "Телефон вверху справа",
+    "doneBy": "открыл телефон"
+   },
+   {
+    "id": "run",
+    "when": "15 с пути по улице",
+    "pc": "Shift — бежать",
+    "touch": "Стик до края — бежать",
+    "doneBy": "3 с бега"
+   },
+   {
+    "id": "montage",
+    "when": "первый отрезок длиннее 220 м после m01",
+    "pc": "Держи T — дойти под мысли",
+    "touch": "Держи «Дойти»",
+    "doneBy": "использовал или прошёл сам"
+   },
+   {
+    "id": "scooter",
+    "when": "рядом с самокатом, трезвый",
+    "pc": "F — поехать",
+    "touch": "Кнопка самоката — поехать",
+    "doneBy": "проехал 20 м"
+   },
+   {
+    "id": "water",
+    "when": "градус впервые 35+",
+    "pc": "Вода на кухне помогает",
+    "touch": "Вода на кухне помогает",
+    "doneBy": "выпил воды или 25 с"
+   },
+   {
+    "id": "skipgame",
+    "when": "второй проигрыш подряд",
+    "pc": "Можно пропустить: Esc",
+    "touch": "Можно пропустить: меню",
+    "doneBy": "показ"
+   }
+  ]
+ },
+ "accessibility": {
+  "shake": [
+   0,
+   0.5,
+   1
+  ],
+  "shakeDefault": 1,
+  "shakeDefaultIfReducedMotion": 0,
+  "flashesMaxHz": 2.5,
+  "timersMul": [
+   1,
+   1.5,
+   0
+  ],
+  "timersNote": "0 — без таймеров",
+  "holdToToggle": true,
+  "leftHanded": false,
+  "colorPlusShape": true,
+  "monoAudio": false,
+  "textScaleUi": [
+   1,
+   1.15,
+   1.3
+  ],
+  "skipMinigame": "afterTwoLossesOrInSettings",
+  "fontMinPx": 14,
+  "contrastMin": 4.5,
+  "dimDisco": true
+ },
+ "minigames": {
+  "common": {
+   "levels": {
+    "_": "уровень = params.difficulty миссии (1–3, по умолчанию 1) + сдвиг настройки «Лёгкая −1 / Обычная 0 / Упёртая +1», зажать в 1…3",
+    "settingShift": [
+     -1,
+     0,
+     1
+    ]
+   },
+   "introSec": 2.5,
+   "countdownSec": 1.5,
+   "resultSec": 2.2,
+   "pauseAllowed": true,
+   "timerMulFromAccessibility": true,
+   "assist": {
+    "afterLosses": 1,
+    "windowMul": 1.2,
+    "afterLosses2": 2,
+    "offerSkip": true,
+    "skipCountsAs": "lose"
+   },
+   "loseRule": "проигрыш ведёт дальше по сюжету: loseDialogue миссии, маленькая неловкость, повтор только по желанию (кнопка «Ещё раз», до 2 раз)",
+   "vibeWindowMul": {
+    "above75": 1.08
+   },
+   "params": "поля params из story.json перекрывают одноимённые поля уровня",
+   "paramsExtra": {
+    "buzz": "balance: градус на время игры не ниже этого",
+    "wind": "0–1, см. balance.windToGust",
+    "carry": "предмет в руках",
+    "from/to": "старт и финиш; length — сколько из этого пути идём сами, остальное монтажом",
+    "code/hints": "domofon: сам код и бумажки по очереди",
+    "opponent": "pong: чьи реплики и чья рука",
+    "buzzPerMiss": "pong: градус за промах",
+    "song/lyrics": "dance, guitar: id мелодии и строки",
+    "portion": "pelmeni: сколько штук падает в воду",
+    "boilOver": "false — пена не растёт",
+    "vessel": "какую модель поставить на плиту",
+    "watcher": "stealth: кто следит",
+    "to": "toast: в чью сторону смотрит камера"
+   }
+  },
+  "domofon": {
+   "title": "Домофон",
+   "goal": "Набери код по затёртым кнопкам",
+   "rules": [
+    "Затёртые кнопки блестят — код только из них.",
+    "Набрал — панель показывает, что стоит на месте.",
+    "Попытки кончились — дверь откроет кто-нибудь изнутри."
+   ],
+   "phases": [
+    {
+     "id": "look",
+     "sec": 3,
+     "what": "камера к панели, блестят кнопки, бумажка с подсказкой"
+    },
+    {
+     "id": "input",
+     "sec": 0,
+     "what": "ввод цифр"
+    },
+    {
+     "id": "answer",
+     "sec": 0.9,
+     "what": "лампочки по цифрам и писк"
+    }
+   ],
+   "controls": {
+    "mouse": "клик по кнопке",
+    "keys": "цифры 0–9, Backspace — стереть",
+    "touch": "тап; кнопка ≥56 px, панель внизу экрана"
+   },
+   "level": {
+    "1": {
+     "digits": 3,
+     "worn": 3,
+     "repeat": false,
+     "tries": 6,
+     "timeSec": 60,
+     "feedback": "position",
+     "hintsAtTry": [
+      0,
+      2
+     ]
+    },
+    "2": {
+     "digits": 4,
+     "worn": 4,
+     "repeat": false,
+     "tries": 5,
+     "timeSec": 50,
+     "feedback": "position",
+     "hintsAtTry": [
+      0,
+      3
+     ]
+    },
+    "3": {
+     "digits": 4,
+     "worn": 3,
+     "repeat": true,
+     "tries": 6,
+     "timeSec": 50,
+     "feedback": "count",
+     "hintsAtTry": [
+      4
+     ]
+    }
+   },
+   "feedbackLegend": {
+    "position": "зелёная точка — цифра на месте, серая — нет",
+    "count": "сколько цифр на месте, без указания каких"
+   },
+   "buzz": {
+    "from35": "кнопки слегка двоятся",
+    "from60": {
+     "misPressChance": 0.08,
+     "_": "палец съезжает на соседнюю кнопку, ввод можно стереть"
+    },
+    "from80": {
+     "misPressChance": 0.16
+    }
+   },
+   "repHelp": "репутация 50+ — первая цифра известна сразу",
+   "win": "код принят",
+   "lose": {
+    "when": "попытки или время кончились",
+    "what": "выходит сосед с мусором и придерживает дверь",
+    "add": {
+     "rep": -1
+    },
+    "lines": [
+     "— Вы к кому? — К двери.",
+     "Сосед выносит мусор. И чужое достоинство.",
+     "Дверь открыл мальчик лет семи. Сказал: «Там же на себя»."
+    ]
+   },
+   "simulated": "внимательный игрок угадывает на 2–4-й попытке; рассеянный проходит в 93–99 %"
+  },
+  "pong": {
+   "title": "Шарик в стакан",
+   "goal": "Попади в стаканы раньше соперника",
+   "rules": [
+    "Тяни назад — сильнее, веди вбок — левее-правее, отпусти.",
+    "Попал — стакан убирают.",
+    "Промахнулся — глоток. В стакане морс, если попросить."
+   ],
+   "phases": [
+    {
+     "id": "aim",
+     "sec": 8,
+     "what": "прицел, видно начало траектории"
+    },
+    {
+     "id": "fly",
+     "sec": 0.9,
+     "what": "замедление ×0,6 у стакана"
+    },
+    {
+     "id": "foe",
+     "sec": 2.2,
+     "what": "бросок соперника, реплика"
+    }
+   ],
+   "controls": {
+    "mouse": "зажал — потянул — отпустил; полный ход 240 px",
+    "keys": "стрелки — прицел, пробел зажать и отпустить",
+    "touch": "то же пальцем от любого места нижней половины; полный ход 0,42 короткой стороны, но не больше 240 px"
+   },
+   "physics": {
+    "g": 9.81,
+    "releaseHeightAboveCup": 0.25,
+    "elevationDeg": 42,
+    "speed": [
+     2.8,
+     5.2
+    ],
+    "yawRangeDeg": 14,
+    "ballRadius": 0.02,
+    "cupRadius": 0.045,
+    "cupSpacing": 0.095,
+    "rimBounce": 0.35,
+    "cancelIfDragBelowPx": 18
+   },
+   "distanceM": {
+    "kitchen_table": 1.6,
+    "table_side": 2.0,
+    "bar": 1.9,
+    "default": 1.9
+   },
+   "level": {
+    "1": {
+     "cups": 6,
+     "balls": 8,
+     "need": 4,
+     "assistRadius": 0.11,
+     "previewShare": 0.6,
+     "foeHitChance": 0.3,
+     "aimSec": 10,
+     "okWindowPx": 13
+    },
+    "2": {
+     "cups": 6,
+     "balls": 7,
+     "need": 4,
+     "assistRadius": 0.08,
+     "previewShare": 0.35,
+     "foeHitChance": 0.42,
+     "aimSec": 8,
+     "okWindowPx": 9
+    },
+    "3": {
+     "cups": 6,
+     "balls": 7,
+     "need": 5,
+     "assistRadius": 0.055,
+     "previewShare": 0.18,
+     "foeHitChance": 0.55,
+     "aimSec": 6,
+     "okWindowPx": 6
+    }
+   },
+   "durationSec": [
+    50,
+    45,
+    45
+   ],
+   "foeCanWinEarly": false,
+   "buzz": {
+    "aimSwayDeg": [
+     0,
+     0.3,
+     0.9,
+     1.8,
+     2.8
+    ],
+    "swayHz": 0.35,
+    "perMiss": "params.buzzPerMiss; «мне морс» — 0"
+   },
+   "win": "need попаданий",
+   "lose": {
+    "when": "шарики кончились",
+    "what": "соперник допивает за ЧБ морс и требует реванш, которого никто не просил",
+    "lines": [
+     "Шарик ушёл под диван. Там ему и дом.",
+     "Попал в салат. Засчитали как подачу.",
+     "— Это тактика. — Какая? — Долгая."
+    ]
+   }
+  },
+  "dance": {
+   "title": "Танец",
+   "goal": "Лови направления в ритм",
+   "rules": [
+    "Стрелка дошла до линии — жми.",
+    "Подряд попал — толпа подхватывает.",
+    "Мимо — просто новое движение."
+   ],
+   "phases": [
+    {
+     "id": "warm",
+     "sec": 4,
+     "what": "два такта без стрелок"
+    },
+    {
+     "id": "main",
+     "sec": 0,
+     "what": "стрелки"
+    },
+    {
+     "id": "final",
+     "sec": 3,
+     "what": "общая поза"
+    }
+   ],
+   "controls": {
+    "mouse": "клик по дорожке",
+    "keys": "стрелки или WASD",
+    "touch": "четыре зоны внизу: ширина 25 %, высота 30 % экрана; можно свайпом в сторону стрелки"
+   },
+   "level": {
+    "1": {
+     "bpm": 100,
+     "length": 30,
+     "lanes": 4,
+     "notesPerBeat": 0.5,
+     "perfectMs": 75,
+     "goodMs": 145,
+     "needScore": 55,
+     "approachSec": 1.8,
+     "holds": 0,
+     "doubles": false
+    },
+    "2": {
+     "bpm": 112,
+     "length": 34,
+     "lanes": 4,
+     "notesPerBeat": 0.65,
+     "perfectMs": 60,
+     "goodMs": 115,
+     "needScore": 62,
+     "approachSec": 1.5,
+     "holds": 2,
+     "doubles": false
+    },
+    "3": {
+     "bpm": 124,
+     "length": 38,
+     "lanes": 4,
+     "notesPerBeat": 0.85,
+     "perfectMs": 48,
+     "goodMs": 90,
+     "needScore": 70,
+     "approachSec": 1.25,
+     "holds": 4,
+     "doubles": true
+    }
+   },
+   "score": {
+    "perfect": 100,
+    "good": 60,
+    "miss": 0,
+    "result": "среднее, 0–100",
+    "streakFx": [
+     6,
+     12,
+     20
+    ]
+   },
+   "calibration": {
+    "inSettings": true,
+    "rangeMs": [
+     -150,
+     150
+    ],
+    "touchDefaultMs": 25,
+    "bluetoothHint": true
+   },
+   "buzz": {
+    "noteWobblePx": [
+     0,
+     0,
+     3,
+     8,
+     14
+    ],
+    "windowMul": [
+     1,
+     1,
+     1,
+     0.92,
+     0.85
+    ]
+   },
+   "win": "счёт ≥ needScore",
+   "lose": {
+    "when": "песня кончилась, счёт ниже",
+    "what": "толпа решила, что это новый танец, и повторяет",
+    "lines": [
+     "Так ещё никто не танцевал. И правильно.",
+     "Плинтус назвал это «стиль табуретка».",
+     "Два человека повторили. Один вызвал бы врача, но смеялся."
+    ]
+   }
+  },
+  "pelmeni": {
+   "title": "Пельмени",
+   "goal": "Свари и не дай убежать",
+   "rules": [
+    "Газ — ползунок. Пена поднимается — убавь или подними крышку.",
+    "Посоли в меру.",
+    "Всплыли — выключай вовремя."
+   ],
+   "phases": [
+    {
+     "id": "water",
+     "sec": 3,
+     "what": "вода закипает"
+    },
+    {
+     "id": "salt",
+     "sec": 4,
+     "what": "держи — сыплется соль, отпусти в зоне"
+    },
+    {
+     "id": "drop",
+     "sec": 4,
+     "what": "закинуть пачку и помешать кругом"
+    },
+    {
+     "id": "boil",
+     "sec": 0,
+     "what": "держать пену до готовности 100 %"
+    },
+    {
+     "id": "off",
+     "sec": 0,
+     "what": "выключить в окне"
+    }
+   ],
+   "controls": {
+    "mouse": "ползунок газа тянуть или колесо; клик по крышке; соль — зажать; мешать — водить кругом",
+    "keys": "W/S — газ, пробел — крышка и соль, E — выключить",
+    "touch": "большой ползунок справа 64×260 px, крышка — тап по кастрюле, мешать — круг пальцем"
+   },
+   "model": {
+    "_": "пена F 0–100: dF/dt = rise·g^1.5·(всплеск) − fall·(1−g); готовность: dP/dt = cook·g; g — газ 0–1",
+    "overflowResetTo": 45,
+    "spurtMul": 1.7,
+    "spurtSec": 1.2,
+    "stirIfNotDone": "слипшийся ком: −20 к оценке"
+   },
+   "level": {
+    "1": {
+     "rise": 26,
+     "fall": 10,
+     "cook": 6.4,
+     "spurtEverySec": 8,
+     "lidDrop": 30,
+     "lidCooldown": 2.5,
+     "salt": [
+      0.3,
+      0.65
+     ],
+     "saltPerSec": 0.35,
+     "offWindowSec": 6,
+     "time": 50,
+     "overflowLimit": 3
+    },
+    "2": {
+     "rise": 36,
+     "fall": 9,
+     "cook": 5.8,
+     "spurtEverySec": 6,
+     "lidDrop": 28,
+     "lidCooldown": 3.0,
+     "salt": [
+      0.35,
+      0.6
+     ],
+     "saltPerSec": 0.45,
+     "offWindowSec": 4.5,
+     "time": 55,
+     "overflowLimit": 3
+    },
+    "3": {
+     "rise": 46,
+     "fall": 8,
+     "cook": 5.8,
+     "spurtEverySec": 4.5,
+     "lidDrop": 26,
+     "lidCooldown": 3.5,
+     "salt": [
+      0.42,
+      0.56
+     ],
+     "saltPerSec": 0.55,
+     "offWindowSec": 3,
+     "time": 60,
+     "overflowLimit": 3
+    }
+   },
+   "result": {
+    "good": "посолено, не убежало трижды, выключено в окне",
+    "soso": "одна ошибка — тоже победа, другая реплика",
+    "tooSalty": "выше зоны",
+    "raw": "готовность ниже 85",
+    "mush": "позже окна"
+   },
+   "timeNote": "time — терпение Бахи; кончилось — он снимает кастрюлю сам, оценка по готовности",
+   "buzz": {
+    "sliderDrift": [
+     0,
+     0,
+     0.02,
+     0.05,
+     0.09
+    ],
+    "_": "газ сам ползёт, доля в секунду"
+   },
+   "win": "good или soso",
+   "lose": {
+    "when": "убежало 3 раза или две ошибки",
+    "what": "Баха всё равно ест и комментирует каждый пельмень",
+    "lines": [
+     "Это уже не пельмени. Это мнение.",
+     "Плита поела первой.",
+     "Баха ест молча. Это хуже, чем вслух."
+    ]
+   },
+   "simulated": "внимательный: варка 31 / 35 / 45 с, не убегает; отвлекающийся проигрывает 0 / 13 / 54 %"
+  },
+  "balance": {
+   "title": "Ровно идём",
+   "goal": "Дойди и не завались",
+   "rules": [
+    "Идёт сам. Ты держишь равновесие.",
+    "Крен влево — тяни вправо.",
+    "Ветер и бордюры толкают."
+   ],
+   "phases": [
+    {
+     "id": "go",
+     "sec": 0,
+     "what": "путь"
+    },
+    {
+     "id": "gust",
+     "sec": 1.2,
+     "what": "порыв, предупреждение за 0,5 с"
+    },
+    {
+     "id": "finish",
+     "sec": 2,
+     "what": "хватается за перила"
+    }
+   ],
+   "controls": {
+    "mouse": "двигать влево-вправо, 160 px — полный противовес",
+    "keys": "A/D",
+    "touch": "палец в любом месте, 90 px — полный противовес; наклон телефона — по желанию в настройках"
+   },
+   "model": {
+    "_": "крен a в градусах: a'' = grow·a + gust − counter·u − 1.2·a'; u от −1 до 1; gust — случайный толчок ±, меняется раз в 0,6–1,4 с"
+   },
+   "level": {
+    "1": {
+     "grow": 1.4,
+     "gust": 13,
+     "counter": 46,
+     "failDeg": 38,
+     "length": 40,
+     "speed": 1.6,
+     "stumbles": 3
+    },
+    "2": {
+     "grow": 1.6,
+     "gust": 16,
+     "counter": 46,
+     "failDeg": 36,
+     "length": 50,
+     "speed": 1.6,
+     "stumbles": 2
+    },
+    "3": {
+     "grow": 1.8,
+     "gust": 20,
+     "counter": 48,
+     "failDeg": 34,
+     "length": 56,
+     "speed": 1.6,
+     "stumbles": 1
+    }
+   },
+   "windToGust": "+30·params.wind к gust",
+   "carry": {
+    "_": "params.carry: предмет в руках звякает при крене > 60 % от failDeg; упал — подобрал",
+    "jar": "банка не бьётся никогда"
+   },
+   "stumbleFx": "крен до failDeg — сел на корточки 1,2 с, минус одна попытка, крен обнулился",
+   "buzz": {
+    "growMul": [
+     1,
+     1,
+     1.05,
+     1.1,
+     1.2
+    ],
+    "gustMul": [
+     1,
+     1,
+     1.1,
+     1.2,
+     1.35
+    ]
+   },
+   "win": "дошёл с попытками",
+   "lose": {
+    "when": "попытки кончились",
+    "what": "последние метры идёт за ручку с забором, приходит в траве",
+    "lines": [
+     "Асфальт сегодня подвижный.",
+     "Обнял берёзу. Она не против.",
+     "Дошёл. Не весь сразу."
+    ]
+   },
+   "simulated": "реакция 0,35 с: проходят 100 / 100 / 95 % (без падений вообще); 0,45 с: 99 / 78 / 22 %, дальше выручают попытки"
+  },
+  "toast": {
+   "title": "Тост",
+   "goal": "Собери тост из кусочков",
+   "rules": [
+    "Четыре куска — один тост.",
+    "Важно попасть в человека, а не в рифму.",
+    "Молчишь — стол подскажет."
+   ],
+   "phases": [
+    {
+     "id": "rise",
+     "sec": 2.5,
+     "what": "встал, звякнул вилкой, стихло"
+    },
+    {
+     "id": "rounds",
+     "sec": 0,
+     "what": "по кругу карточек на кусок"
+    },
+    {
+     "id": "drink",
+     "sec": 3,
+     "what": "пауза, реакция стола"
+    }
+   ],
+   "controls": {
+    "mouse": "клик по карточке",
+    "keys": "1–4",
+    "touch": "тап; карточка во всю ширину, высота ≥52 px"
+   },
+   "level": {
+    "1": {
+     "rounds": 4,
+     "options": 3,
+     "time": 35,
+     "needScore": 5
+    },
+    "2": {
+     "rounds": 4,
+     "options": 3,
+     "time": 28,
+     "needScore": 6
+    },
+    "3": {
+     "rounds": 4,
+     "options": 4,
+     "time": 22,
+     "needScore": 7
+    }
+   },
+   "tones": {
+    "warm": {
+     "ru": "душевно",
+     "score": 2
+    },
+    "funny": {
+     "ru": "смешно",
+     "score": 1
+    },
+    "awkward": {
+     "ru": "мимо",
+     "score": 0
+    }
+   },
+   "comboBonus": {
+    "_": "3+ куска одного тона",
+    "warm": 1,
+    "funny": 1
+   },
+   "timeoutPick": "случайный awkward, стол заполняет паузу кашлем",
+   "buzz": {
+    "shuffleLetters": [
+     0,
+     0,
+     0,
+     0.12,
+     0.25
+    ],
+    "_": "буквы плывут только на карточках-«мимо» и не дольше 0,6 с, чтобы оставалось читаемо",
+    "optionSwap": [
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "win": "сумма ≥ needScore",
+   "lose": {
+    "when": "сумма ниже",
+    "what": "тишина, потом кто-то один искренне хлопает",
+    "lines": [
+     "Все выпили молча. За смелость.",
+     "Тост записали. На случай суда.",
+     "— Он хотел как лучше. — Мы видели."
+    ]
+   },
+   "bank": {
+    "_": "для повторов и побочных застолий; сюжетные тосты — из params.rounds",
+    "rounds": [
+     {
+      "options": [
+       {
+        "text": "Я коротко,",
+        "tone": "warm",
+        "score": 2
+       },
+       {
+        "text": "Мне сказали не говорить, поэтому",
+        "tone": "funny",
+        "score": 1
+       },
+       {
+        "text": "Как сказал один мужик в налоговой,",
+        "tone": "awkward",
+        "score": 0
+       },
+       {
+        "text": "Прошу всех встать. Кто может,",
+        "tone": "funny",
+        "score": 1
+       }
+      ]
+     },
+     {
+      "options": [
+       {
+        "text": "хорошо, что мы тут сидим,",
+        "tone": "warm",
+        "score": 2
+       },
+       {
+        "text": "я шёл сюда за хлебом,",
+        "tone": "funny",
+        "score": 1
+       },
+       {
+        "text": "у нас в подъезде был случай,",
+        "tone": "awkward",
+        "score": 0
+       },
+       {
+        "text": "район маленький, а вас много,",
+        "tone": "funny",
+        "score": 1
+       }
+      ]
+     },
+     {
+      "options": [
+       {
+        "text": "и никто никуда не спешит.",
+        "tone": "warm",
+        "score": 2
+       },
+       {
+        "text": "и хлеб, кстати, забыл.",
+        "tone": "funny",
+        "score": 1
+       },
+       {
+        "text": "но его замяли.",
+        "tone": "awkward",
+        "score": 0
+       },
+       {
+        "text": "и стулья уже все знакомы.",
+        "tone": "funny",
+        "score": 1
+       }
+      ]
+     },
+     {
+      "options": [
+       {
+        "text": "За тех, кто открыл дверь.",
+        "tone": "warm",
+        "score": 2
+       },
+       {
+        "text": "За соседей. Они сейчас слушают.",
+        "tone": "funny",
+        "score": 2
+       },
+       {
+        "text": "Ну, вы поняли.",
+        "tone": "awkward",
+        "score": 0
+       },
+       {
+        "text": "За лифт. Он тоже старался.",
+        "tone": "funny",
+        "score": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "stealth": {
+   "title": "Тихо",
+   "goal": "Пройди, пока не смотрят",
+   "rules": [
+    "Держишь — крадёшься. Отпустил — замер.",
+    "Насторожились — замри.",
+    "Скрипучее обойди."
+   ],
+   "phases": [
+    {
+     "id": "safe",
+     "sec": 0,
+     "what": "можно идти"
+    },
+    {
+     "id": "warn",
+     "sec": 0,
+     "what": "звук и значок глаза или уха, сужается круг"
+    },
+    {
+     "id": "look",
+     "sec": 0,
+     "what": "не шевелиться"
+    }
+   ],
+   "controls": {
+    "mouse": "зажать — красться, вести вбок — обойти",
+    "keys": "W — красться, A/D — обойти",
+    "touch": "держать палец — красться, вести вбок — обойти"
+   },
+   "level": {
+    "1": {
+     "length": 9,
+     "speed": 0.62,
+     "safeSec": [
+      3.4,
+      5.0
+     ],
+     "warnMs": 900,
+     "lookSec": 1.6,
+     "creaks": 2,
+     "suspMovePerSec": 70,
+     "suspCreak": 25,
+     "time": 50
+    },
+    "2": {
+     "length": 11,
+     "speed": 0.62,
+     "safeSec": [
+      2.8,
+      4.2
+     ],
+     "warnMs": 700,
+     "lookSec": 2.0,
+     "creaks": 3,
+     "suspMovePerSec": 105,
+     "suspCreak": 34,
+     "time": 55
+    },
+    "3": {
+     "length": 12,
+     "speed": 0.62,
+     "safeSec": [
+      2.3,
+      3.6
+     ],
+     "warnMs": 520,
+     "lookSec": 2.3,
+     "creaks": 4,
+     "suspMovePerSec": 150,
+     "suspCreak": 45,
+     "time": 60
+    }
+   },
+   "suspicion": {
+    "max": 100,
+    "decayPerSec": 10,
+    "graceMs": 220,
+    "_": "первые 220 мс взгляда движение не считается"
+   },
+   "sense": {
+    "sight": "смотрит: замирать",
+    "hearing": "слышит: взгляд не важен, важны скрипы; suspMovePerSec ×0,4, suspCreak ×1,4",
+    "sight_and_hearing": "и то и другое, как в уровне"
+   },
+   "obstacles": "из params.obstacles; задел — +suspCreak и свой звук; полоса обхода 0,5 м влево или вправо",
+   "easierIf": "есть флаг — safeSec ×1,3 и creaks −1",
+   "buzz": {
+    "driftMps": [
+     0,
+     0,
+     0.05,
+     0.1,
+     0.16
+    ],
+    "hiccupEverySec": [
+     0,
+     0,
+     0,
+     14,
+     8
+    ],
+    "hiccupSusp": 18
+   },
+   "win": "дошёл",
+   "lose": {
+    "when": "подозрение 100 или время",
+    "what": "лекция на 15 секунд, которую можно пролистать, потом всё равно пропускают",
+    "lines": [
+     "— Я тебя вот такого помню. — Я и сейчас такой.",
+     "Замер в позе вешалки. На него повесили куртку.",
+     "— Иди уже. Только не топай лицом."
+    ]
+   }
+  },
+  "guitar": {
+   "title": "Подыграй",
+   "goal": "Держи струны, пока звучат",
+   "rules": [
+    "Полоса дошла — нажми и держи до конца.",
+    "Отпустил рано — струна обиделась.",
+    "Поют в любом случае."
+   ],
+   "phases": [
+    {
+     "id": "tune",
+     "sec": 3,
+     "what": "перебор, настройка"
+    },
+    {
+     "id": "song",
+     "sec": 0,
+     "what": "полосы и строчки песни"
+    },
+    {
+     "id": "end",
+     "sec": 3,
+     "what": "последний аккорд, тишина"
+    }
+   ],
+   "controls": {
+    "mouse": "зажимать дорожку",
+    "keys": "A S D F (или 1–4)",
+    "touch": "четыре струны внизу: 25 % ширины, высота 32 %; два пальца — только на уровне 3"
+   },
+   "level": {
+    "1": {
+     "bpm": 76,
+     "length": 36,
+     "lanes": 3,
+     "notes": 16,
+     "startMs": 180,
+     "holdShare": 0.6,
+     "needScore": 50,
+     "doubles": false,
+     "approachSec": 2.2
+    },
+    "2": {
+     "bpm": 84,
+     "length": 40,
+     "lanes": 4,
+     "notes": 22,
+     "startMs": 140,
+     "holdShare": 0.7,
+     "needScore": 60,
+     "doubles": false,
+     "approachSec": 1.9
+    },
+    "3": {
+     "bpm": 92,
+     "length": 42,
+     "lanes": 4,
+     "notes": 30,
+     "startMs": 105,
+     "holdShare": 0.8,
+     "needScore": 70,
+     "doubles": true,
+     "approachSec": 1.6
+    }
+   },
+   "music": {
+    "chords": [
+     "Am",
+     "F",
+     "C",
+     "G"
+    ],
+    "beatsPerChord": 4,
+    "fingerpick": [
+     1,
+     3,
+     2,
+     3
+    ],
+    "synth": "щипок: пила+треугольник через фильтр 2400→700 Гц, затухание 1,1 с; мелодия своя, чужих песен нет"
+   },
+   "lyrics": "params.lyrics: строка на два аккорда, текущая — ярче",
+   "score": {
+    "start": 40,
+    "hold": 60,
+    "result": "среднее, 0–100"
+   },
+   "buzz": {
+    "laneWobblePx": [
+     0,
+     0,
+     2,
+     6,
+     12
+    ],
+    "startMul": [
+     1,
+     1,
+     1,
+     0.92,
+     0.85
+    ],
+    "detuneCents": [
+     0,
+     0,
+     6,
+     16,
+     30
+    ]
+   },
+   "win": "счёт ≥ needScore",
+   "lose": {
+    "when": "счёт ниже",
+    "what": "все поют громче, чтобы не было слышно гитару",
+    "lines": [
+     "Лёва сказал: «Зато честно».",
+     "Аккорд был. Какой — не установлено.",
+     "Кот вышел. Потом вернулся с выводами."
+    ]
+   }
+  }
+ },
+ "sounds": {
+  "_": "синтез в WebAudio; f — Гц, ms — длительность, n — шум (полоса)",
+  "step_asphalt": "n 900–2600, 45 мс, громкость ±15 %",
+  "step_linoleum": "n 300–900, 60 мс + тихий скрип раз в 7 шагов",
+  "step_shoes": "n 400–1200, 110 мс, «шурх»",
+  "domofon_key": "квадрат 1050, 70 мс",
+  "domofon_ok": "трель 880/1175, 6×70 мс",
+  "domofon_no": "квадрат 220, 300 мс",
+  "door_lock": "n 1500, 20 мс + стук 90, 80 мс",
+  "ball_table": "синус 1400→900, 30 мс",
+  "ball_cup": "синус 620, 90 мс + всплеск n 800–3000, 160 мс",
+  "crowd_ooh": "n с формантами 500/900, 600 мс",
+  "crowd_yeah": "n с формантами 700/1300, 700 мс",
+  "beat_kick": "синус 120→45, 160 мс",
+  "beat_hat": "n 7000+, 30 мс",
+  "note_good": "щелчок 1200, 25 мс",
+  "note_miss": "глухо 140, 60 мс",
+  "boil": "n 200–700 с дрожью 9 Гц, громкость от газа",
+  "foam_hiss": "n 3000–8000, 500 мс",
+  "lid": "металл: синусы 410/655/1010, 350 мс",
+  "salt": "n 5000–9000, пока держат",
+  "stove_click": "щелчок ×3 через 90 мс",
+  "wind": "n 150–500, волна 0,3 Гц",
+  "stumble": "стук 80, 120 мс + ох (бормотание вниз)",
+  "glass_clink": "синусы 2100/3180, 260 мс",
+  "fork_glass": "синус 2600, 400 мс ×3",
+  "silence": "всё −18 дБ на 1,2 с",
+  "clap_one": "n 900–2400, 40 мс, раз в 420 мс",
+  "creak": "пила 180→260 с дрожью, 280 мс",
+  "peephole": "щелчок 700, 40 мс + тёплая точка света",
+  "heartbeat": "55, 90 мс ×2, темп от подозрения",
+  "hiccup": "бормотание вверх, 120 мс",
+  "pluck": "см. guitar.music",
+  "string_buzz": "пила 110, 200 мс",
+  "phone_buzz": "квадрат 160, 2×180 мс",
+  "chat_pop": "синус 760→980, 60 мс",
+  "elevator": "гул 55 + стук раз в 1,8 с",
+  "scooter_hum": "пила 90–210 от скорости, тихо"
+ },
+ "side": [
+  {
+   "id": "act_bottles",
+   "title": "Стеклотара",
+   "at": "playground",
+   "from": 19.5,
+   "to": 4.5,
+   "minMission": "m02",
+   "mechanic": "pickup",
+   "sec": 90,
+   "rules": "собери 8 бутылок по кругам света у лавок и сдай в автомат у «ОШАНА»",
+   "params": {
+    "count": 8,
+    "radius": 45,
+    "price": 12
+   },
+   "reward": {
+    "money": 96,
+    "rep": 2
+   },
+   "fail": "сколько собрал, столько и сдал",
+   "joke": "Автомат на каждую бутылку говорит «спасибо» всё тише."
+  },
+  {
+   "id": "act_zina",
+   "title": "Сумка бабы Зины",
+   "at": "shop24",
+   "from": 19.5,
+   "to": 22.5,
+   "minMission": "m02",
+   "mechanic": "balance",
+   "sec": 75,
+   "rules": "донеси сумку до лавочки у десятого дома, 160 м: 110 шагом, 50 — равновесие",
+   "params": {
+    "difficulty": 1,
+    "length": 50,
+    "wind": 0,
+    "carry": "bag"
+   },
+   "reward": {
+    "rep": 4,
+    "vibe": 2
+   },
+   "fail": "картошка раскатилась, собираете вдвоём, Зина считает вслух",
+   "joke": "В сумке кирпич. «От собак». Собак она любит, кирпич — на всякий."
+  },
+  {
+   "id": "act_scooters",
+   "title": "Самокатный санитар",
+   "at": "zeus",
+   "alsoAt": [
+    "school",
+    "busstop",
+    "usp24"
+   ],
+   "from": 19.5,
+   "to": 6.0,
+   "minMission": "m02",
+   "mechanic": "hold",
+   "sec": 35,
+   "rules": "подними 5 лежащих самокатов: держи и отпусти в зелёной зоне",
+   "params": {
+    "count": 5,
+    "holdSec": 1.1,
+    "okWindowMs": [
+     320,
+     240,
+     170
+    ]
+   },
+   "reward": {
+    "scooterMin": 15,
+    "rep": 1
+   },
+   "fail": "падает соседний, как домино; счёт не обнуляется",
+   "joke": "Последний самокат сам говорит: «Аренда завершена». Обиженно."
+  },
+  {
+   "id": "act_cat",
+   "title": "Кот без прописки",
+   "at": "kinder",
+   "from": 20.5,
+   "to": 5.0,
+   "minMission": "m03",
+   "mechanic": "stealth",
+   "sec": 40,
+   "rules": "найди кота на звук у забора садика и подойди, не спугнув",
+   "params": {
+    "difficulty": 1,
+    "sense": "sight",
+    "length": 8,
+    "obstacles": []
+   },
+   "reward": {
+    "vibe": 6
+   },
+   "fail": "кот отходит ровно на два метра и садится. Он победил",
+   "joke": "Погладил. Кот проводил до угла и ушёл по делам."
+  },
+  {
+   "id": "act_turnik",
+   "title": "Турник Валеры",
+   "at": "stadium",
+   "from": 19.5,
+   "to": 23.0,
+   "minMission": "m02",
+   "mechanic": "dance",
+   "sec": 22,
+   "rules": "подтягивайся в такт: одна дорожка, жми на верхней точке",
+   "params": {
+    "lanes": 1,
+    "bpm": 52,
+    "length": 20,
+    "needScore": 55,
+    "notesPerBeat": 0.9
+   },
+   "reward": {
+    "rep": 3,
+    "energy": -8,
+    "vibe": 3
+   },
+   "fail": "висит как бельё, Валера хвалит за честность",
+   "joke": "Валера считает: «Раз. Раз. Раз. Не, ну это раз»."
+  },
+  {
+   "id": "act_race",
+   "title": "Кто последний — тому лук",
+   "at": "stadium",
+   "from": 20.0,
+   "to": 5.0,
+   "minMission": "m03",
+   "mechanic": "checkpoints",
+   "sec": 60,
+   "rules": "от стадиона до шаурмы, 270 м, быстрее Эгилечека с его перекуром: 5 ворот, срезать можно",
+   "params": {
+    "to": "shaurma",
+    "gates": 5,
+    "parSec": [
+     74,
+     68,
+     60
+    ],
+    "egilSpeed": 4.3,
+    "egilSmokeStops": 1,
+    "egilSmokeSec": 5,
+    "maxBuzz": 59
+   },
+   "reward": {
+    "egil": 3,
+    "vibe": 4,
+    "energy": -6
+   },
+   "fail": "проигравший слушает притчу про лук. Притча короткая, лука много",
+   "joke": "Эгилечек финиширует не запыхавшись. Говорит, дышать — это привычка."
+  },
+  {
+   "id": "act_asya",
+   "title": "Ася решает",
+   "at": "stadium",
+   "alsoAt": [
+    "shop24",
+    "gor16",
+    "playground"
+   ],
+   "from": 20.0,
+   "to": 5.0,
+   "minMission": "m02",
+   "mechanic": "checkpoints",
+   "sec": 75,
+   "rules": "проведи Асю по пяти кустам: иди в её темпе, не обгоняй и не натягивай поводок дольше 2 с",
+   "params": {
+    "gates": 5,
+    "radius": 40,
+    "dogSpeed": 1.9,
+    "leash": 3.5,
+    "pullSec": 2,
+    "sniffSec": [
+     3,
+     6
+    ],
+    "wrongBush": 1,
+    "maxBuzz": 59
+   },
+   "reward": {
+    "rep": 3,
+    "vibe": 6
+   },
+   "fail": "Ася села. Букза вышел, посмотрел на обоих: «Она права»",
+   "joke": "«Решил вопрос?» — «Решил. Бабе Зине полку повесил». Ася вздыхает: криво."
+  }
+ ],
+ "sideRules": {
+  "maxVisibleAtOnce": 2,
+  "cooldownMinReal": 4,
+  "neverDuring": [
+   "follow",
+   "minigame",
+   "scene"
+  ],
+  "offerRadiusM": 7,
+  "decline": "просто пройти мимо",
+  "onMapAs": "вопросительный знак после того, как увидел"
+ }
+}
