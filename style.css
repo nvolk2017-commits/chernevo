@@ -107,8 +107,11 @@ body.subbed:not(.touch) #act{bottom:max(calc(15vh + var(--sb)),calc(5vh + var(--
 body.carded #toasts{left:auto;right:calc(16px + var(--sr));align-items:flex-end}
 
 body.busy #bPhone b{display:none}
-body.inmini #bPhone{display:none}
+body.inmini #bPhone,body.inmini #toasts,body.inmini #hint,body.inmini #card{display:none}
+body.mg-row #subs{bottom:calc(112px + var(--sb))}
 body.inmini #hud{z-index:31}
 body.carded #hint,body.carded #ping{opacity:0!important;pointer-events:none}
 
 #menu.title.fin{background:linear-gradient(90deg,rgba(14,16,21,.78),rgba(14,16,21,.5) 45%,rgba(14,16,21,0) 78%)}@media(max-aspect-ratio:1/1){#menu.title.fin{background:rgba(14,16,21,.56)}}
+/* на узком экране подсказка не ложится на карточку сообщения */
+@media(max-width:640px){#hint{top:calc(158px + var(--st))}}

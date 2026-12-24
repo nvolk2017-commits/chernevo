@@ -1,70 +1,973 @@
 {
-"_about":"Габариты в метрах при s=1. w — ширина (локальная ось X), d — глубина (локальная ось Z), h — высота. Лицо предмета = локальный +Z: rot 0 смотрит на юг (+z), 90 — на восток (+x). rotation.y = rot·π/180. Начало модели — центр основания (для mount wall — центр по w и d, низ по y; для ceiling — низ предмета на y = высота потолка − h).",
-"_fields":"mount: floor|top|wall|ceiling. y — высота низа по умолчанию (в интерьере можно задать свою). collide — мешает ходить. top — высота поверхности, на которую ставят мелочь. niche — полка внутри предмета. seat — высота сиденья. front — сколько свободного места нужно перед лицом. back:wall — спинкой к стене. stretch — какие размеры можно переопределить в interiors.json полями w/d/h (тянуть, а не масштабировать: ножки и рамы не искажать). soft — тонкое/висячее, пересечения с низкой мебелью не считаются. ext:true — тип добавлен геймдизайнером сверх каталога договора.",
-
-"sofa":{"ru":"диван","w":2.0,"d":0.9,"h":0.85,"mount":"floor","collide":true,"seat":0.42,"stretch":["w"],"note":"подлокотники по 0,15; три места через 0,6 м; раскладной, с пледом"},
-"armchair":{"ru":"кресло","w":0.85,"d":0.85,"h":0.9,"mount":"floor","collide":true,"seat":0.42,"front":0.25},
-"bed":{"ru":"кровать","w":1.4,"d":2.05,"h":0.5,"mount":"floor","collide":true,"seat":0.48,"stretch":["w"],"note":"изголовье сзади (−Z), ноги к лицу (+Z); спинка изголовья до 0,95"},
-"mattress":{"ru":"матрас","w":1.4,"d":1.95,"h":0.2,"mount":"floor","collide":true,"seat":0.2,"note":"на полу, изголовье сзади (−Z); плед, две подушки"},
-"table":{"ru":"стол","w":1.1,"d":0.7,"h":0.75,"mount":"floor","collide":true,"top":0.75,"stretch":["w","d"],"note":"кухонный, клеёнка; под столешницей пусто до 0,70 — стулья задвигаются"},
-"table_long":{"ru":"стол-поляна","w":2.4,"d":0.8,"h":0.75,"mount":"floor","collide":true,"top":0.75,"stretch":["w"],"note":"два разных стола под одной скатертью, стык заметен"},
-"coffee_table":{"ru":"журнальный столик","w":1.0,"d":0.55,"h":0.45,"mount":"floor","collide":true,"top":0.45,"stretch":["w"]},
-"chair":{"ru":"стул","w":0.42,"d":0.46,"h":0.9,"mount":"floor","collide":true,"seat":0.45,"note":"спинка сзади (−Z)"},
-"stool":{"ru":"табурет","w":0.34,"d":0.34,"h":0.45,"mount":"floor","collide":true,"seat":0.45,"top":0.45},
-"wardrobe":{"ru":"шкаф","w":1.2,"d":0.6,"h":2.1,"mount":"floor","collide":true,"front":0.5,"back":"wall"},
-"wall_unit":{"ru":"стенка","w":3.2,"d":0.45,"h":2.1,"mount":"floor","collide":true,"niche":0.75,"back":"wall","stretch":["w"],"note":"секции по 0,8; ниша под телевизор на 0,75, хрусталь за стеклом"},
-"bookshelf":{"ru":"книжный шкаф","w":0.8,"d":0.3,"h":1.9,"mount":"floor","collide":true,"back":"wall"},
-"desk_pc":{"ru":"стол с компьютером","w":1.2,"d":0.65,"h":0.75,"mount":"floor","collide":true,"top":0.75,"note":"лицо — сторона, где сидят; монитор у задней кромки, верх на 1,2"},
-"tv":{"ru":"телевизор","w":1.2,"d":0.08,"h":0.7,"mount":"wall","y":1.0,"collide":false,"front":0.8,"back":"wall"},
-"tv_old":{"ru":"старый телевизор","w":0.6,"d":0.45,"h":0.5,"mount":"top","collide":false,"front":0.6,"note":"кинескоп; ставится на boxes, тумбу или в нишу стенки"},
-"fridge":{"ru":"холодильник","w":0.6,"d":0.62,"h":1.7,"mount":"floor","collide":true,"front":0.6,"back":"wall","top":1.7,"note":"дверца открывается, внутри свет; магниты"},
-"stove":{"ru":"плита","w":0.5,"d":0.6,"h":0.85,"mount":"floor","collide":true,"front":0.6,"back":"wall","top":0.85,"note":"газовая, 4 конфорки"},
-"kitchen_set":{"ru":"кухонный гарнитур","w":1.8,"d":0.6,"h":0.85,"mount":"floor","collide":true,"front":0.6,"back":"wall","top":0.85,"stretch":["w"],"note":"низ 0,85 с мойкой посередине + навесные шкафы 1,40–2,10 глубиной 0,30"},
-"sink":{"ru":"раковина","w":0.5,"d":0.42,"h":0.85,"mount":"floor","collide":true,"front":0.4,"back":"wall","note":"зеркало над раковиной входит в модель"},
-"bathtub":{"ru":"ванна","w":1.7,"d":0.7,"h":0.6,"mount":"floor","collide":true},
-"toilet":{"ru":"унитаз","w":0.38,"d":0.65,"h":0.8,"mount":"floor","collide":true,"front":0.4,"back":"wall"},
-"washer":{"ru":"стиральная машина","w":0.6,"d":0.45,"h":0.85,"mount":"floor","collide":true,"back":"wall","top":0.85},
-"carpet":{"ru":"ковёр","w":2.0,"d":1.4,"h":0.015,"mount":"floor","collide":false,"under":true,"seat":0.0,"stretch":["w","d"]},
-"carpet_wall":{"ru":"ковёр на стене","w":2.0,"d":0.04,"h":1.4,"mount":"wall","y":0.95,"collide":false,"back":"wall","stretch":["w","h"]},
-"chandelier":{"ru":"люстра","w":0.6,"d":0.6,"h":0.45,"mount":"ceiling","collide":false},
-"floor_lamp":{"ru":"торшер","w":0.35,"d":0.35,"h":1.6,"mount":"floor","collide":true},
-"lamp_table":{"ru":"настольная лампа","w":0.22,"d":0.22,"h":0.4,"mount":"top","collide":false},
-"garland":{"ru":"гирлянда","w":2.0,"d":0.06,"h":0.25,"mount":"wall","y":2.2,"collide":false,"back":"wall","soft":true,"stretch":["w"]},
-"disco_ball":{"ru":"диско-шар","w":0.35,"d":0.35,"h":0.6,"mount":"ceiling","collide":false},
-"speaker":{"ru":"колонка","w":0.35,"d":0.35,"h":1.0,"mount":"floor","collide":true},
-"dj_table":{"ru":"диджейский стол","w":1.4,"d":0.6,"h":0.95,"mount":"floor","collide":true,"top":0.95,"note":"лицо — к публике, диджей стоит сзади (−Z), сзади нужно 0,6 м"},
-"bar_counter":{"ru":"барная стойка","w":2.0,"d":0.6,"h":1.1,"mount":"floor","collide":true,"top":1.1,"stretch":["w"],"note":"лицо — к гостям, бармен сзади (−Z)"},
-"bar_stool":{"ru":"барный стул","w":0.36,"d":0.36,"h":0.75,"mount":"floor","collide":true,"seat":0.75},
-"guitar":{"ru":"гитара","w":0.4,"d":0.2,"h":1.05,"mount":"floor","collide":true,"note":"прислонена, наклон назад 12°"},
-"easel":{"ru":"мольберт","w":0.6,"d":0.7,"h":1.7,"mount":"floor","collide":true,"front":0.7,"note":"холст смотрит в лицо (+Z), художник стоит перед ним"},
-"canvas_pile":{"ru":"стопка холстов","w":0.9,"d":0.35,"h":1.0,"mount":"floor","collide":true,"back":"wall"},
-"plant":{"ru":"растение","w":0.4,"d":0.4,"h":1.1,"mount":"floor","collide":true},
-"radiator":{"ru":"батарея","w":0.9,"d":0.1,"h":0.55,"mount":"wall","y":0.12,"collide":true,"back":"wall","stretch":["w"]},
-"bottles":{"ru":"бутылки","w":0.3,"d":0.2,"h":0.32,"mount":"top","collide":false,"note":"группа 3–4 шт.; этикетки выдуманные; на полу — пустые"},
-"glasses":{"ru":"стаканы","w":0.3,"d":0.2,"h":0.12,"mount":"top","collide":false,"note":"группа 3–4 шт."},
-"salad":{"ru":"салат","w":0.28,"d":0.28,"h":0.12,"mount":"top","collide":false},
-"pizza":{"ru":"пицца","w":0.36,"d":0.36,"h":0.05,"mount":"top","collide":false},
-"cake":{"ru":"торт","w":0.3,"d":0.3,"h":0.2,"mount":"top","collide":false},
-"shoes_pile":{"ru":"гора обуви","w":0.9,"d":0.45,"h":0.2,"mount":"floor","collide":false,"trip":true,"stretch":["w","d"],"note":"8–14 пар; пройти можно, скорость ×0,6 и звук «шурх»"},
-"coat_rack":{"ru":"вешалка","w":0.9,"d":0.3,"h":1.9,"mount":"floor","collide":true,"back":"wall","stretch":["w"],"note":"доска с крючками, куртки горой"},
-"mirror":{"ru":"зеркало","w":0.5,"d":0.04,"h":1.3,"mount":"wall","y":0.5,"collide":false,"back":"wall"},
-"boxes":{"ru":"коробки","w":0.6,"d":0.5,"h":0.7,"mount":"floor","collide":true,"top":0.7},
-"cat":{"ru":"кот","w":0.22,"d":0.45,"h":0.25,"mount":"top","collide":false,"note":"может лежать и на полу"},
-"clock_alarm":{"ru":"будильник","w":0.12,"d":0.07,"h":0.14,"mount":"top","collide":false},
-"kettle":{"ru":"чайник","w":0.22,"d":0.18,"h":0.24,"mount":"top","collide":false},
-"ashtray":{"ru":"пепельница","w":0.12,"d":0.12,"h":0.04,"mount":"top","collide":false},
-"balloons":{"ru":"шары","w":0.6,"d":0.6,"h":0.9,"mount":"ceiling","collide":false,"note":"5–7 шаров под потолком, верёвочки свисают"},
-"poster":{"ru":"постер","w":0.6,"d":0.02,"h":0.85,"mount":"wall","y":1.15,"collide":false,"back":"wall"},
-"bike":{"ru":"велосипед","w":0.5,"d":1.7,"h":1.0,"mount":"floor","collide":true,"note":"переднее колесо к лицу (+Z)"},
-"curtains":{"ru":"шторы","w":2.0,"d":0.1,"h":2.35,"mount":"wall","y":0.05,"collide":false,"back":"wall","soft":true,"stretch":["w"]},
-"mailbox":{"ru":"почтовые ящики","w":0.9,"d":0.18,"h":1.0,"mount":"wall","y":0.75,"collide":true,"back":"wall","front":0.6,"note":"секция 2×5, одна дверца оторвана"},
-"elevator_door":{"ru":"двери лифта","w":1.0,"d":0.1,"h":2.05,"mount":"wall","y":0.0,"collide":true,"back":"wall","front":0.8},
-"trash_chute":{"ru":"мусоропровод","w":0.45,"d":0.45,"h":2.64,"mount":"floor","collide":true,"note":"труба от пола до потолка, ковш на 0,9"},
-"door_entry":{"ru":"входная дверь","w":0.9,"d":0.08,"h":2.05,"mount":"wall","y":0.0,"collide":true,"back":"wall","front":0.7,"note":"глухая дверь на стене: дерматин или сталь, глазок, звонок; номера нет — вместо него наклейка"},
-
-"roof_booth":{"ru":"будка на крыше","w":6.0,"d":4.0,"h":2.8,"mount":"floor","collide":true,"front":0.9,"stretch":["w","d","h"],"ext":true,"note":"машинное отделение лифта или выход на крышу; дверь 0,9×2,0 посередине лица"},
-"vent_shaft":{"ru":"вентшахта","w":1.4,"d":0.8,"h":1.3,"mount":"floor","collide":true,"ext":true,"stretch":["w"],"note":"бетон, зонт из жести"},
-"antenna":{"ru":"телеантенна","w":1.4,"d":0.5,"h":3.4,"mount":"floor","collide":true,"ext":true,"note":"мачта с рогатыми телеантеннами; коллайдер — круг радиусом 0,25"},
-"antenna_cell":{"ru":"мачта сотовой связи","w":0.7,"d":0.7,"h":5.0,"mount":"floor","collide":true,"ext":true,"note":"три белые панели, красный огонёк наверху"},
-"sat_dish":{"ru":"тарелка","w":0.9,"d":0.6,"h":1.1,"mount":"floor","collide":true,"ext":true}
+ "_about": "Габариты в метрах при s=1. w — ширина (локальная ось X), d — глубина (локальная ось Z), h — высота. Лицо предмета = локальный +Z: rot 0 смотрит на юг (+z), 90 — на восток (+x). rotation.y = rot·π/180. Начало модели — центр основания (для mount wall — центр по w и d, низ по y; для ceiling — низ предмета на y = высота потолка − h).",
+ "_fields": "mount: floor|top|wall|ceiling. y — высота низа по умолчанию (в интерьере можно задать свою). collide — мешает ходить. top — высота поверхности, на которую ставят мелочь. niche — полка внутри предмета. seat — высота сиденья. front — сколько свободного места нужно перед лицом. back:wall — спинкой к стене. stretch — какие размеры можно переопределить в interiors.json полями w/d/h (тянуть, а не масштабировать: ножки и рамы не искажать). soft — тонкое/висячее, пересечения с низкой мебелью не считаются. ext:true — тип добавлен геймдизайнером сверх каталога договора.",
+ "sofa": {
+  "ru": "диван",
+  "w": 2.0,
+  "d": 0.9,
+  "h": 0.85,
+  "mount": "floor",
+  "collide": true,
+  "seat": 0.42,
+  "stretch": [
+   "w"
+  ],
+  "note": "подлокотники по 0,15; три места через 0,6 м; раскладной, с пледом"
+ },
+ "armchair": {
+  "ru": "кресло",
+  "w": 0.85,
+  "d": 0.85,
+  "h": 0.9,
+  "mount": "floor",
+  "collide": true,
+  "seat": 0.42,
+  "front": 0.25
+ },
+ "bed": {
+  "ru": "кровать",
+  "w": 1.4,
+  "d": 2.05,
+  "h": 0.5,
+  "mount": "floor",
+  "collide": true,
+  "seat": 0.48,
+  "stretch": [
+   "w"
+  ],
+  "note": "изголовье сзади (−Z), ноги к лицу (+Z); спинка изголовья до 0,95"
+ },
+ "mattress": {
+  "ru": "матрас",
+  "w": 1.4,
+  "d": 1.95,
+  "h": 0.2,
+  "mount": "floor",
+  "collide": true,
+  "seat": 0.2,
+  "note": "на полу, изголовье сзади (−Z); плед, две подушки"
+ },
+ "table": {
+  "ru": "стол",
+  "w": 1.1,
+  "d": 0.7,
+  "h": 0.75,
+  "mount": "floor",
+  "collide": true,
+  "top": 0.75,
+  "stretch": [
+   "w",
+   "d"
+  ],
+  "note": "кухонный, клеёнка; под столешницей пусто до 0,70 — стулья задвигаются"
+ },
+ "table_long": {
+  "ru": "стол-поляна",
+  "w": 2.4,
+  "d": 0.8,
+  "h": 0.75,
+  "mount": "floor",
+  "collide": true,
+  "top": 0.75,
+  "stretch": [
+   "w"
+  ],
+  "note": "два разных стола под одной скатертью, стык заметен"
+ },
+ "coffee_table": {
+  "ru": "журнальный столик",
+  "w": 1.0,
+  "d": 0.55,
+  "h": 0.45,
+  "mount": "floor",
+  "collide": true,
+  "top": 0.45,
+  "stretch": [
+   "w"
+  ]
+ },
+ "chair": {
+  "ru": "стул",
+  "w": 0.42,
+  "d": 0.46,
+  "h": 0.9,
+  "mount": "floor",
+  "collide": true,
+  "seat": 0.45,
+  "note": "спинка сзади (−Z)"
+ },
+ "stool": {
+  "ru": "табурет",
+  "w": 0.34,
+  "d": 0.34,
+  "h": 0.45,
+  "mount": "floor",
+  "collide": true,
+  "seat": 0.45,
+  "top": 0.45
+ },
+ "wardrobe": {
+  "ru": "шкаф",
+  "w": 1.2,
+  "d": 0.6,
+  "h": 2.1,
+  "mount": "floor",
+  "collide": true,
+  "front": 0.5,
+  "back": "wall"
+ },
+ "wall_unit": {
+  "ru": "стенка",
+  "w": 3.2,
+  "d": 0.45,
+  "h": 2.1,
+  "mount": "floor",
+  "collide": true,
+  "niche": 0.75,
+  "back": "wall",
+  "stretch": [
+   "w"
+  ],
+  "note": "секции по 0,8; ниша под телевизор на 0,75, хрусталь за стеклом"
+ },
+ "bookshelf": {
+  "ru": "книжный шкаф",
+  "w": 0.8,
+  "d": 0.3,
+  "h": 1.9,
+  "mount": "floor",
+  "collide": true,
+  "back": "wall"
+ },
+ "desk_pc": {
+  "ru": "стол с компьютером",
+  "w": 1.2,
+  "d": 0.65,
+  "h": 0.75,
+  "mount": "floor",
+  "collide": true,
+  "top": 0.75,
+  "note": "лицо — сторона, где сидят; монитор у задней кромки, верх на 1,2"
+ },
+ "tv": {
+  "ru": "телевизор",
+  "w": 1.2,
+  "d": 0.08,
+  "h": 0.7,
+  "mount": "wall",
+  "y": 1.0,
+  "collide": false,
+  "front": 0.8,
+  "back": "wall"
+ },
+ "tv_old": {
+  "ru": "старый телевизор",
+  "w": 0.6,
+  "d": 0.45,
+  "h": 0.5,
+  "mount": "top",
+  "collide": false,
+  "front": 0.6,
+  "note": "кинескоп; ставится на boxes, тумбу или в нишу стенки"
+ },
+ "fridge": {
+  "ru": "холодильник",
+  "w": 0.6,
+  "d": 0.62,
+  "h": 1.7,
+  "mount": "floor",
+  "collide": true,
+  "front": 0.6,
+  "back": "wall",
+  "top": 1.7,
+  "note": "дверца открывается, внутри свет; магниты"
+ },
+ "stove": {
+  "ru": "плита",
+  "w": 0.5,
+  "d": 0.6,
+  "h": 0.85,
+  "mount": "floor",
+  "collide": true,
+  "front": 0.6,
+  "back": "wall",
+  "top": 0.85,
+  "note": "газовая, 4 конфорки"
+ },
+ "kitchen_set": {
+  "ru": "кухонный гарнитур",
+  "w": 1.8,
+  "d": 0.6,
+  "h": 0.85,
+  "mount": "floor",
+  "collide": true,
+  "front": 0.6,
+  "back": "wall",
+  "top": 0.85,
+  "stretch": [
+   "w"
+  ],
+  "note": "низ 0,85 с мойкой посередине + навесные шкафы 1,40–2,10 глубиной 0,30"
+ },
+ "sink": {
+  "ru": "раковина",
+  "w": 0.5,
+  "d": 0.42,
+  "h": 0.85,
+  "mount": "floor",
+  "collide": true,
+  "front": 0.4,
+  "back": "wall",
+  "note": "зеркало над раковиной входит в модель"
+ },
+ "bathtub": {
+  "ru": "ванна",
+  "w": 1.7,
+  "d": 0.7,
+  "h": 0.6,
+  "mount": "floor",
+  "collide": true
+ },
+ "toilet": {
+  "ru": "унитаз",
+  "w": 0.38,
+  "d": 0.65,
+  "h": 0.8,
+  "mount": "floor",
+  "collide": true,
+  "front": 0.4,
+  "back": "wall"
+ },
+ "washer": {
+  "ru": "стиральная машина",
+  "w": 0.6,
+  "d": 0.45,
+  "h": 0.85,
+  "mount": "floor",
+  "collide": true,
+  "back": "wall",
+  "top": 0.85
+ },
+ "carpet": {
+  "ru": "ковёр",
+  "w": 2.0,
+  "d": 1.4,
+  "h": 0.015,
+  "mount": "floor",
+  "collide": false,
+  "under": true,
+  "seat": 0.0,
+  "stretch": [
+   "w",
+   "d"
+  ]
+ },
+ "carpet_wall": {
+  "ru": "ковёр на стене",
+  "w": 2.0,
+  "d": 0.04,
+  "h": 1.4,
+  "mount": "wall",
+  "y": 0.95,
+  "collide": false,
+  "back": "wall",
+  "stretch": [
+   "w",
+   "h"
+  ]
+ },
+ "chandelier": {
+  "ru": "люстра",
+  "w": 0.6,
+  "d": 0.6,
+  "h": 0.45,
+  "mount": "ceiling",
+  "collide": false
+ },
+ "floor_lamp": {
+  "ru": "торшер",
+  "w": 0.35,
+  "d": 0.35,
+  "h": 1.6,
+  "mount": "floor",
+  "collide": true
+ },
+ "lamp_table": {
+  "ru": "настольная лампа",
+  "w": 0.22,
+  "d": 0.22,
+  "h": 0.4,
+  "mount": "top",
+  "collide": false
+ },
+ "garland": {
+  "ru": "гирлянда",
+  "w": 2.0,
+  "d": 0.06,
+  "h": 0.25,
+  "mount": "wall",
+  "y": 2.2,
+  "collide": false,
+  "back": "wall",
+  "soft": true,
+  "stretch": [
+   "w"
+  ]
+ },
+ "disco_ball": {
+  "ru": "диско-шар",
+  "w": 0.35,
+  "d": 0.35,
+  "h": 0.6,
+  "mount": "ceiling",
+  "collide": false
+ },
+ "speaker": {
+  "ru": "колонка",
+  "w": 0.35,
+  "d": 0.35,
+  "h": 1.0,
+  "mount": "floor",
+  "collide": true
+ },
+ "dj_table": {
+  "ru": "диджейский стол",
+  "w": 1.4,
+  "d": 0.6,
+  "h": 0.95,
+  "mount": "floor",
+  "collide": true,
+  "top": 0.95,
+  "note": "лицо — к публике, диджей стоит сзади (−Z), сзади нужно 0,6 м"
+ },
+ "bar_counter": {
+  "ru": "барная стойка",
+  "w": 2.0,
+  "d": 0.6,
+  "h": 1.1,
+  "mount": "floor",
+  "collide": true,
+  "top": 1.1,
+  "stretch": [
+   "w"
+  ],
+  "note": "лицо — к гостям, бармен сзади (−Z)"
+ },
+ "bar_stool": {
+  "ru": "барный стул",
+  "w": 0.36,
+  "d": 0.36,
+  "h": 0.75,
+  "mount": "floor",
+  "collide": true,
+  "seat": 0.75
+ },
+ "guitar": {
+  "ru": "гитара",
+  "w": 0.4,
+  "d": 0.2,
+  "h": 1.05,
+  "mount": "floor",
+  "collide": true,
+  "note": "прислонена, наклон назад 12°"
+ },
+ "easel": {
+  "ru": "мольберт",
+  "w": 0.6,
+  "d": 0.7,
+  "h": 1.7,
+  "mount": "floor",
+  "collide": true,
+  "front": 0.7,
+  "note": "холст смотрит в лицо (+Z), художник стоит перед ним"
+ },
+ "canvas_pile": {
+  "ru": "стопка холстов",
+  "w": 0.9,
+  "d": 0.35,
+  "h": 1.0,
+  "mount": "floor",
+  "collide": true,
+  "back": "wall"
+ },
+ "plant": {
+  "ru": "растение",
+  "w": 0.4,
+  "d": 0.4,
+  "h": 1.1,
+  "mount": "floor",
+  "collide": true
+ },
+ "radiator": {
+  "ru": "батарея",
+  "w": 0.9,
+  "d": 0.1,
+  "h": 0.55,
+  "mount": "wall",
+  "y": 0.12,
+  "collide": true,
+  "back": "wall",
+  "stretch": [
+   "w"
+  ]
+ },
+ "bottles": {
+  "ru": "бутылки",
+  "w": 0.3,
+  "d": 0.2,
+  "h": 0.32,
+  "mount": "top",
+  "collide": false,
+  "note": "группа 3–4 шт.; этикетки выдуманные; на полу — пустые"
+ },
+ "glasses": {
+  "ru": "стаканы",
+  "w": 0.3,
+  "d": 0.2,
+  "h": 0.12,
+  "mount": "top",
+  "collide": false,
+  "note": "группа 3–4 шт."
+ },
+ "salad": {
+  "ru": "салат",
+  "w": 0.28,
+  "d": 0.28,
+  "h": 0.12,
+  "mount": "top",
+  "collide": false
+ },
+ "pizza": {
+  "ru": "пицца",
+  "w": 0.36,
+  "d": 0.36,
+  "h": 0.05,
+  "mount": "top",
+  "collide": false
+ },
+ "cake": {
+  "ru": "торт",
+  "w": 0.3,
+  "d": 0.3,
+  "h": 0.2,
+  "mount": "top",
+  "collide": false
+ },
+ "shoes_pile": {
+  "ru": "гора обуви",
+  "w": 0.9,
+  "d": 0.45,
+  "h": 0.2,
+  "mount": "floor",
+  "collide": false,
+  "trip": true,
+  "stretch": [
+   "w",
+   "d"
+  ],
+  "note": "8–14 пар; пройти можно, скорость ×0,6 и звук «шурх»"
+ },
+ "coat_rack": {
+  "ru": "вешалка",
+  "w": 0.9,
+  "d": 0.3,
+  "h": 1.9,
+  "mount": "floor",
+  "collide": true,
+  "back": "wall",
+  "stretch": [
+   "w"
+  ],
+  "note": "доска с крючками, куртки горой"
+ },
+ "mirror": {
+  "ru": "зеркало",
+  "w": 0.5,
+  "d": 0.04,
+  "h": 1.3,
+  "mount": "wall",
+  "y": 0.5,
+  "collide": false,
+  "back": "wall"
+ },
+ "boxes": {
+  "ru": "коробки",
+  "w": 0.6,
+  "d": 0.5,
+  "h": 0.7,
+  "mount": "floor",
+  "collide": true,
+  "top": 0.7
+ },
+ "cat": {
+  "ru": "кот",
+  "w": 0.22,
+  "d": 0.45,
+  "h": 0.25,
+  "mount": "top",
+  "collide": false,
+  "note": "может лежать и на полу"
+ },
+ "clock_alarm": {
+  "ru": "будильник",
+  "w": 0.12,
+  "d": 0.07,
+  "h": 0.14,
+  "mount": "top",
+  "collide": false
+ },
+ "kettle": {
+  "ru": "чайник",
+  "w": 0.22,
+  "d": 0.18,
+  "h": 0.24,
+  "mount": "top",
+  "collide": false
+ },
+ "ashtray": {
+  "ru": "пепельница",
+  "w": 0.12,
+  "d": 0.12,
+  "h": 0.04,
+  "mount": "top",
+  "collide": false
+ },
+ "balloons": {
+  "ru": "шары",
+  "w": 0.6,
+  "d": 0.6,
+  "h": 0.9,
+  "mount": "ceiling",
+  "collide": false,
+  "note": "5–7 шаров под потолком, верёвочки свисают"
+ },
+ "poster": {
+  "ru": "постер",
+  "w": 0.6,
+  "d": 0.02,
+  "h": 0.85,
+  "mount": "wall",
+  "y": 1.15,
+  "collide": false,
+  "back": "wall"
+ },
+ "bike": {
+  "ru": "велосипед",
+  "w": 0.5,
+  "d": 1.7,
+  "h": 1.0,
+  "mount": "floor",
+  "collide": true,
+  "note": "переднее колесо к лицу (+Z)"
+ },
+ "curtains": {
+  "ru": "шторы",
+  "w": 2.0,
+  "d": 0.1,
+  "h": 2.35,
+  "mount": "wall",
+  "y": 0.05,
+  "collide": false,
+  "back": "wall",
+  "soft": true,
+  "stretch": [
+   "w"
+  ]
+ },
+ "mailbox": {
+  "ru": "почтовые ящики",
+  "w": 0.9,
+  "d": 0.18,
+  "h": 1.0,
+  "mount": "wall",
+  "y": 0.75,
+  "collide": true,
+  "back": "wall",
+  "front": 0.6,
+  "note": "секция 2×5, одна дверца оторвана"
+ },
+ "elevator_door": {
+  "ru": "двери лифта",
+  "w": 1.0,
+  "d": 0.1,
+  "h": 2.05,
+  "mount": "wall",
+  "y": 0.0,
+  "collide": true,
+  "back": "wall",
+  "front": 0.8,
+  "stretch": [
+   "w"
+  ]
+ },
+ "trash_chute": {
+  "ru": "мусоропровод",
+  "w": 0.45,
+  "d": 0.45,
+  "h": 2.64,
+  "mount": "floor",
+  "collide": true,
+  "note": "труба от пола до потолка, ковш на 0,9"
+ },
+ "door_entry": {
+  "ru": "входная дверь",
+  "w": 0.9,
+  "d": 0.08,
+  "h": 2.05,
+  "mount": "wall",
+  "y": 0.0,
+  "collide": true,
+  "back": "wall",
+  "front": 0.7,
+  "note": "глухая дверь на стене: дерматин или сталь, глазок, звонок; номера нет — вместо него наклейка"
+ },
+ "roof_booth": {
+  "ru": "будка на крыше",
+  "w": 6.0,
+  "d": 4.0,
+  "h": 2.8,
+  "mount": "floor",
+  "collide": true,
+  "front": 0.9,
+  "stretch": [
+   "w",
+   "d",
+   "h"
+  ],
+  "ext": true,
+  "note": "машинное отделение лифта или выход на крышу; дверь 0,9×2,0 посередине лица"
+ },
+ "vent_shaft": {
+  "ru": "вентшахта",
+  "w": 1.4,
+  "d": 0.8,
+  "h": 1.3,
+  "mount": "floor",
+  "collide": true,
+  "ext": true,
+  "stretch": [
+   "w"
+  ],
+  "note": "бетон, зонт из жести"
+ },
+ "antenna": {
+  "ru": "телеантенна",
+  "w": 1.4,
+  "d": 0.5,
+  "h": 3.4,
+  "mount": "floor",
+  "collide": true,
+  "ext": true,
+  "note": "мачта с рогатыми телеантеннами; коллайдер — круг радиусом 0,25"
+ },
+ "antenna_cell": {
+  "ru": "мачта сотовой связи",
+  "w": 0.7,
+  "d": 0.7,
+  "h": 5.0,
+  "mount": "floor",
+  "collide": true,
+  "ext": true,
+  "note": "три белые панели, красный огонёк наверху"
+ },
+ "sat_dish": {
+  "ru": "тарелка",
+  "w": 0.9,
+  "d": 0.6,
+  "h": 1.1,
+  "mount": "floor",
+  "collide": true,
+  "ext": true
+ },
+ "workbench": {
+  "ru": "верстак",
+  "w": 1.8,
+  "d": 0.65,
+  "h": 0.88,
+  "mount": "floor",
+  "collide": true,
+  "top": 0.88,
+  "front": 0.6,
+  "stretch": [
+   "w"
+  ]
+ },
+ "tool_wall": {
+  "ru": "стена с инструментом",
+  "w": 1.7,
+  "d": 0.04,
+  "h": 0.95,
+  "mount": "wall",
+  "collide": false,
+  "y": 1.12,
+  "back": "wall",
+  "stretch": [
+   "w",
+   "h"
+  ]
+ },
+ "dog_bed": {
+  "ru": "лежанка Аси",
+  "w": 0.95,
+  "d": 0.75,
+  "h": 0.26,
+  "mount": "floor",
+  "collide": true
+ },
+ "dog_bowls": {
+  "ru": "миски на подставке",
+  "w": 0.46,
+  "d": 0.22,
+  "h": 0.13,
+  "mount": "floor",
+  "collide": true
+ },
+ "hooks": {
+  "ru": "крючки с подписями",
+  "w": 1.0,
+  "d": 0.2,
+  "h": 0.6,
+  "mount": "wall",
+  "collide": false,
+  "y": 1.15,
+  "back": "wall",
+  "stretch": [
+   "w"
+  ],
+  "soft": true
+ },
+ "weights": {
+  "ru": "гири по росту",
+  "w": 0.85,
+  "d": 0.3,
+  "h": 0.3,
+  "mount": "floor",
+  "collide": true
+ },
+ "bucket_flowers": {
+  "ru": "ведро с цветами",
+  "w": 0.32,
+  "d": 0.32,
+  "h": 0.72,
+  "mount": "floor",
+  "collide": true
+ },
+ "rack_flowers": {
+  "ru": "стеллаж с цветами",
+  "w": 1.8,
+  "d": 0.5,
+  "h": 1.95,
+  "mount": "floor",
+  "collide": true,
+  "back": "wall",
+  "front": 0.6,
+  "stretch": [
+   "w"
+  ]
+ },
+ "cold_door": {
+  "ru": "дверь холодильной камеры",
+  "w": 1.1,
+  "d": 0.1,
+  "h": 2.1,
+  "mount": "wall",
+  "collide": true,
+  "y": 0,
+  "back": "wall",
+  "front": 0.7
+ },
+ "crates": {
+  "ru": "ящики",
+  "w": 0.6,
+  "d": 0.4,
+  "h": 0.84,
+  "mount": "floor",
+  "collide": true,
+  "stretch": [
+   "h"
+  ]
+ },
+ "ribbons": {
+  "ru": "ленты и ножницы",
+  "w": 0.5,
+  "d": 0.32,
+  "h": 0.11,
+  "mount": "top",
+  "collide": false
+ },
+ "lamp_tube": {
+  "ru": "лампа дневного света",
+  "w": 1.3,
+  "d": 0.14,
+  "h": 0.3,
+  "mount": "ceiling",
+  "collide": false,
+  "stretch": [
+   "w"
+  ]
+ },
+ "ff_counter": {
+  "ru": "стойка заказов",
+  "w": 5.2,
+  "d": 0.7,
+  "h": 1.02,
+  "mount": "floor",
+  "collide": true,
+  "top": 1.02,
+  "front": 0.7,
+  "stretch": [
+   "w"
+  ]
+ },
+ "ff_menu": {
+  "ru": "меню над стойкой",
+  "w": 4.6,
+  "d": 0.08,
+  "h": 0.86,
+  "mount": "ceiling",
+  "collide": false,
+  "stretch": [
+   "w"
+  ]
+ },
+ "ff_board": {
+  "ru": "табло заказов",
+  "w": 0.95,
+  "d": 0.08,
+  "h": 0.62,
+  "mount": "ceiling",
+  "collide": false
+ },
+ "ff_kiosk": {
+  "ru": "экран заказа",
+  "w": 0.62,
+  "d": 0.4,
+  "h": 1.72,
+  "mount": "floor",
+  "collide": true,
+  "front": 0.6
+ },
+ "ff_back": {
+  "ru": "кухонная линия",
+  "w": 5.2,
+  "d": 0.7,
+  "h": 1.95,
+  "mount": "floor",
+  "collide": true,
+  "back": "wall",
+  "stretch": [
+   "w"
+  ]
+ },
+ "ff_table": {
+  "ru": "стол в зале",
+  "w": 1.2,
+  "d": 0.72,
+  "h": 0.75,
+  "mount": "floor",
+  "collide": true,
+  "top": 0.75,
+  "stretch": [
+   "w"
+  ]
+ },
+ "ff_bench": {
+  "ru": "диванчик",
+  "w": 1.9,
+  "d": 0.58,
+  "h": 0.98,
+  "mount": "floor",
+  "collide": true,
+  "seat": 0.46,
+  "stretch": [
+   "w"
+  ]
+ },
+ "ff_chair": {
+  "ru": "стул в зале",
+  "w": 0.44,
+  "d": 0.46,
+  "h": 0.84,
+  "mount": "floor",
+  "collide": true,
+  "seat": 0.45
+ },
+ "ff_bar": {
+  "ru": "стойка у окна",
+  "w": 2.6,
+  "d": 0.42,
+  "h": 1.04,
+  "mount": "floor",
+  "collide": true,
+  "top": 1.04,
+  "stretch": [
+   "w"
+  ]
+ },
+ "ff_lamp": {
+  "ru": "лампа над столом",
+  "w": 0.4,
+  "d": 0.4,
+  "h": 1.0,
+  "mount": "ceiling",
+  "collide": false
+ },
+ "ff_bin": {
+  "ru": "урна с подносами",
+  "w": 0.9,
+  "d": 0.5,
+  "h": 1.15,
+  "mount": "floor",
+  "collide": true,
+  "back": "wall",
+  "front": 0.5
+ },
+ "ff_high": {
+  "ru": "детский стульчик",
+  "w": 0.46,
+  "d": 0.46,
+  "h": 0.92,
+  "mount": "floor",
+  "collide": true
+ },
+ "ff_tray": {
+  "ru": "поднос с едой",
+  "w": 0.46,
+  "d": 0.34,
+  "h": 0.16,
+  "mount": "top",
+  "collide": false
+ },
+ "wet_sign": {
+  "ru": "«мокрый пол»",
+  "w": 0.3,
+  "d": 0.32,
+  "h": 0.62,
+  "mount": "floor",
+  "collide": true
+ },
+ "el_panel": {
+  "ru": "электрощит",
+  "w": 0.7,
+  "d": 0.12,
+  "h": 1.1,
+  "mount": "wall",
+  "y": 0.7,
+  "collide": true,
+  "back": "wall",
+  "front": 0.6,
+  "note": "этажный щит: четыре счётчика за дверцей, жгут проводов вверх"
+ },
+ "door_steel": {
+  "ru": "дверь на лестницу",
+  "w": 0.9,
+  "d": 0.08,
+  "h": 2.05,
+  "mount": "wall",
+  "y": 0.0,
+  "collide": true,
+  "back": "wall",
+  "front": 0.7,
+  "note": "крашеная дверь с армированным стеклом, доводчик"
+ }
 }

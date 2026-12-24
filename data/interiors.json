@@ -1,546 +1,6132 @@
 {
-"flat_hero":{
- "name":"Квартира ЧБ","height":2.64,"light":{"mood":"warm","color":"#ffdcae","intensity":0.9},
- "rooms":[
-  {"id":"balcony","kind":"loggia","x":0,"z":0,"w":3.2,"d":1.2,"floor":"concrete","wall":"paint","wallColor":"#b9c4c0"},
-  {"id":"room","kind":"living","x":0,"z":1.2,"w":3.2,"d":4.4,"floor":"laminate","wall":"plaster","wallColor":"#8fa0a8"},
-  {"id":"kitchen","kind":"kitchen","x":3.2,"z":1.2,"w":2.7,"d":3.0,"floor":"linoleum","wall":"tile","wallColor":"#e4dfd0"},
-  {"id":"hall","kind":"hall","x":3.2,"z":4.2,"w":4.2,"d":1.4,"floor":"linoleum","wall":"wallpaper_stripes","wallColor":"#d8c49a"},
-  {"id":"bath","kind":"bath","x":5.9,"z":1.2,"w":1.5,"d":3.0,"floor":"tile","wall":"tile","wallColor":"#a9c7cf"},
-  {"id":"room2","kind":"living","x":7.4,"z":1.2,"w":3.2,"d":4.4,"floor":"parquet","wall":"wallpaper_floral","wallColor":"#d9c9a8","closed":true}],
- "doors":[
-  {"a":"hall","b":"out","x":5.2,"z":5.6,"w":0.9,"open":false},
-  {"a":"hall","b":"room","x":3.2,"z":4.9,"w":0.8,"open":true},
-  {"a":"hall","b":"kitchen","x":3.9,"z":4.2,"w":0.8,"open":true},
-  {"a":"hall","b":"bath","x":6.95,"z":4.2,"w":0.7,"open":true},
-  {"a":"hall","b":"room2","x":7.4,"z":4.9,"w":0.8,"open":false},
-  {"a":"room","b":"balcony","x":0.8,"z":1.2,"w":0.8,"open":true}],
- "windows":[
-  {"room":"room","side":"n","at":2.1,"w":1.3,"h":1.4,"sill":0.85,"balcony":true},
-  {"room":"kitchen","side":"n","at":1.35,"w":1.4,"h":1.4,"sill":0.85,"balcony":false},
-  {"room":"balcony","side":"n","at":1.6,"w":3.0,"h":1.5,"sill":1.05,"balcony":false}],
- "props":[
-  {"t":"bed","x":0.5,"z":4.5,"rot":180,"w":0.9,"color":"#41506b"},
-  {"t":"desk_pc","x":2.2,"z":1.7,"rot":0,"color":"#6b5138"},
-  {"t":"chair","x":2.2,"z":2.2,"rot":180,"color":"#2b2b2f"},
-  {"t":"lamp_table","x":2.65,"z":1.65,"rot":0,"y":0.75,"color":"#c23b2e"},
-  {"t":"glasses","x":1.8,"z":1.8,"rot":0,"y":0.75},
-  {"t":"wardrobe","x":2.85,"z":3.6,"rot":270,"color":"#8a6a45"},
-  {"t":"bookshelf","x":1.6,"z":5.4,"rot":180,"color":"#7c5b3b"},
-  {"t":"chair","x":0.32,"z":2.95,"rot":90,"color":"#7c5b3b"},
-  {"t":"carpet","x":1.65,"z":3.4,"rot":0,"w":1.4,"d":2.0,"color":"#5d3a3a"},
-  {"t":"poster","x":0.06,"z":3.9,"rot":90,"color":"#d9b23a"},
-  {"t":"poster","x":0.06,"z":2.2,"rot":90,"color":"#39607a"},
-  {"t":"radiator","x":2.2,"z":1.3,"rot":0},
-  {"t":"curtains","x":2.1,"z":1.3,"rot":0,"w":1.8,"color":"#5b6a55"},
-  {"t":"chandelier","x":1.6,"z":3.4,"rot":0},
-  {"t":"kitchen_set","x":5.55,"z":2.0,"rot":270,"w":1.5,"color":"#c9b48a"},
-  {"t":"stove","x":5.55,"z":3.02,"rot":270},
-  {"t":"fridge","x":5.54,"z":3.6,"rot":270,"color":"#eceae2"},
-  {"t":"table","x":3.6,"z":2.65,"rot":90,"w":1.0,"color":"#b98f5e"},
-  {"t":"stool","x":4.1,"z":2.4,"rot":270},
-  {"t":"stool","x":4.1,"z":2.95,"rot":270},
-  {"t":"chair","x":3.6,"z":1.98,"rot":0,"color":"#8c6a43"},
-  {"t":"radiator","x":4.6,"z":1.3,"rot":0},
-  {"t":"curtains","x":4.5,"z":1.3,"rot":0,"w":1.8,"color":"#d8c7a0"},
-  {"t":"kettle","x":5.6,"z":2.95,"rot":270,"y":0.85},
-  {"t":"glasses","x":3.6,"z":2.7,"rot":90,"y":0.75},
-  {"t":"poster","x":3.26,"z":2.65,"rot":90,"s":0.7,"color":"#cfd8dc"},
-  {"t":"bathtub","x":6.3,"z":2.1,"rot":90},
-  {"t":"toilet","x":6.275,"z":3.4,"rot":90},
-  {"t":"sink","x":7.05,"z":1.46,"rot":0},
-  {"t":"coat_rack","x":5.25,"z":4.4,"rot":0},
-  {"t":"shoes_pile","x":6.3,"z":5.35,"rot":180,"w":0.8,"d":0.4},
-  {"t":"mirror","x":4.3,"z":5.53,"rot":180},
-  {"t":"bike","x":2.25,"z":0.3,"rot":90,"color":"#3a5f8a"}],
- "spots":{
-  "bed":{"x":1.35,"z":4.4,"rot":270,"seats":[{"x":0.72,"z":4.0,"rot":90,"on":"bed"},{"x":0.5,"z":4.5,"rot":180,"on":"bed","pose":"lie"}]},
-  "desk":{"x":1.5,"z":2.5,"rot":135,"seats":[{"x":2.2,"z":2.2,"rot":180,"on":"chair"}]},
-  "kitchen_table":{"x":4.75,"z":2.65,"rot":270,"stand":[{"x":4.7,"z":1.9,"rot":235}],"seats":[{"x":4.1,"z":2.4,"rot":270,"on":"stool"},{"x":4.1,"z":2.95,"rot":270,"on":"stool"},{"x":3.6,"z":1.98,"rot":0,"on":"chair"}]},
-  "hallway":{"x":4.25,"z":5.28,"rot":98},
-  "balcony":{"x":0.9,"z":0.5,"rot":180}},
- "entry":{"x":5.2,"z":5.15,"rot":180}},
-
-"flat_kitchen":{
- "name":"Кухонная вписка","height":2.64,"light":{"mood":"warm","color":"#ffd08a","intensity":1.0},
- "rooms":[
-  {"id":"hall","kind":"hall","x":1.7,"z":0,"w":4.7,"d":1.5,"floor":"linoleum","wall":"wallpaper_stripes","wallColor":"#cdb98d"},
-  {"id":"corr","kind":"hall","x":1.7,"z":1.5,"w":1.1,"d":2.4,"floor":"linoleum","wall":"wallpaper_stripes","wallColor":"#cdb98d"},
-  {"id":"wc","kind":"bath","x":0,"z":1.2,"w":1.7,"d":1.0,"floor":"tile","wall":"tile","wallColor":"#b7c9b0","closed":true},
-  {"id":"bath","kind":"bath","x":0,"z":2.2,"w":1.7,"d":1.7,"floor":"tile","wall":"tile","wallColor":"#b7c9b0","closed":true},
-  {"id":"kitchen","kind":"kitchen","x":0,"z":3.9,"w":2.8,"d":3.0,"floor":"linoleum","wall":"tile","wallColor":"#dfe3d3"},
-  {"id":"living","kind":"living","x":2.8,"z":1.5,"w":3.6,"d":5.4,"floor":"parquet","wall":"wallpaper_floral","wallColor":"#c9a97b"},
-  {"id":"bedroom","kind":"bed","x":6.4,"z":0,"w":2.9,"d":4.4,"floor":"parquet","wall":"wallpaper_floral","wallColor":"#bfae9a","closed":true},
-  {"id":"balcony","kind":"loggia","x":2.8,"z":6.9,"w":3.6,"d":1.2,"floor":"concrete","wall":"paint","wallColor":"#a8b5a2"}],
- "doors":[
-  {"a":"hall","b":"out","x":3.4,"z":0,"w":0.9,"open":false},
-  {"a":"hall","b":"corr","x":2.25,"z":1.5,"w":1.0,"open":true},
-  {"a":"corr","b":"kitchen","x":2.25,"z":3.9,"w":0.8,"open":true},
-  {"a":"corr","b":"wc","x":1.7,"z":1.85,"w":0.6,"open":false},
-  {"a":"corr","b":"bath","x":1.7,"z":3.0,"w":0.6,"open":false},
-  {"a":"hall","b":"living","x":4.6,"z":1.5,"w":1.2,"open":true},
-  {"a":"hall","b":"bedroom","x":6.4,"z":0.75,"w":0.8,"open":false},
-  {"a":"living","b":"balcony","x":3.9,"z":6.9,"w":0.8,"open":true}],
- "windows":[
-  {"room":"kitchen","side":"s","at":1.4,"w":1.4,"h":1.4,"sill":0.85,"balcony":false},
-  {"room":"living","side":"s","at":2.4,"w":1.4,"h":1.4,"sill":0.85,"balcony":true},
-  {"room":"balcony","side":"s","at":1.8,"w":3.4,"h":1.5,"sill":1.05,"balcony":false}],
- "props":[
-  {"t":"coat_rack","x":5.4,"z":0.2,"rot":0,"w":1.4},
-  {"t":"shoes_pile","x":4.55,"z":0.3,"rot":0,"w":0.7},
-  {"t":"mirror","x":3.4,"z":1.43,"rot":180},
-  {"t":"poster","x":2.74,"z":2.7,"rot":270,"s":0.8,"color":"#c79a5b"},
-  {"t":"fridge","x":0.36,"z":4.3,"rot":90,"color":"#f0ead8"},
-  {"t":"kitchen_set","x":0.35,"z":5.25,"rot":90,"w":1.2,"color":"#9fb58c"},
-  {"t":"stove","x":0.35,"z":6.12,"rot":90},
-  {"t":"table","x":2.4,"z":5.6,"rot":270,"color":"#caa26a"},
-  {"t":"stool","x":1.95,"z":5.3,"rot":90},
-  {"t":"stool","x":1.95,"z":5.9,"rot":90},
-  {"t":"chair","x":2.5,"z":4.87,"rot":0,"color":"#8a5a33"},
-  {"t":"chair","x":2.4,"z":6.33,"rot":180,"color":"#8a5a33"},
-  {"t":"bottles","x":2.55,"z":5.55,"rot":0,"y":0.75},
-  {"t":"salad","x":2.35,"z":5.25,"rot":0,"y":0.75},
-  {"t":"glasses","x":2.25,"z":5.65,"rot":90,"y":0.75},
-  {"t":"ashtray","x":2.5,"z":5.95,"rot":0,"y":0.75},
-  {"t":"kettle","x":0.3,"z":6.2,"rot":90,"y":0.85},
-  {"t":"glasses","x":0.4,"z":4.85,"rot":90,"y":0.85},
-  {"t":"bottles","x":0.25,"z":6.6,"rot":90,"y":0},
-  {"t":"poster","x":2.74,"z":5.45,"rot":270,"s":0.7,"color":"#e0d2a8"},
-  {"t":"radiator","x":1.4,"z":6.8,"rot":180},
-  {"t":"curtains","x":1.4,"z":6.8,"rot":180,"w":1.8,"color":"#e7d9b0"},
-  {"t":"chandelier","x":1.4,"z":5.4,"rot":0,"s":0.7},
-  {"t":"wall_unit","x":3.075,"z":4.2,"rot":90,"color":"#6a4326"},
-  {"t":"tv_old","x":3.08,"z":4.2,"rot":90,"y":0.75},
-  {"t":"sofa","x":5.9,"z":4.2,"rot":270,"color":"#7a4a3a"},
-  {"t":"carpet_wall","x":6.33,"z":4.2,"rot":270,"w":2.2,"color":"#8b2f2a"},
-  {"t":"carpet","x":4.5,"z":4.3,"rot":0,"w":2.2,"d":3.0,"color":"#7d3b33"},
-  {"t":"coffee_table","x":4.9,"z":4.2,"rot":270,"color":"#5d3c22"},
-  {"t":"bottles","x":4.9,"z":3.95,"rot":0,"y":0.45},
-  {"t":"glasses","x":4.85,"z":4.45,"rot":90,"y":0.45},
-  {"t":"armchair","x":5.85,"z":6.2,"rot":270,"color":"#7a4a3a"},
-  {"t":"floor_lamp","x":6.15,"z":5.5,"rot":0},
-  {"t":"bookshelf","x":6.2,"z":2.1,"rot":270,"color":"#6a4326"},
-  {"t":"guitar","x":6.25,"z":2.85,"rot":270},
-  {"t":"plant","x":3.1,"z":6.3,"rot":0},
-  {"t":"bottles","x":5.55,"z":5.45,"rot":30,"y":0},
-  {"t":"pizza","x":5.0,"z":5.75,"rot":15,"y":0},
-  {"t":"chandelier","x":4.6,"z":4.2,"rot":0},
-  {"t":"radiator","x":5.3,"z":6.8,"rot":180},
-  {"t":"curtains","x":5.3,"z":6.8,"rot":180,"w":1.8,"color":"#a88a55"},
-  {"t":"boxes","x":6.05,"z":7.3,"rot":180},
-  {"t":"ashtray","x":6.0,"z":7.3,"rot":0,"y":0.7}],
- "spots":{
-  "hallway":{"x":5.3,"z":1.2,"rot":248,"stand":[{"x":2.3,"z":0.75,"rot":110}]},
-  "kitchen_table":{"x":0.9,"z":4.95,"rot":90,"seats":[{"x":1.95,"z":5.3,"rot":90,"on":"stool"},{"x":1.95,"z":5.9,"rot":90,"on":"stool"},{"x":2.5,"z":4.87,"rot":0,"on":"chair"},{"x":2.4,"z":6.33,"rot":180,"on":"chair"}]},
-  "kitchen_window":{"x":1.35,"z":6.45,"rot":180},
-  "sofa":{"x":5.35,"z":2.75,"rot":0,"seats":[{"x":5.85,"z":3.55,"rot":270,"on":"sofa"},{"x":5.85,"z":4.2,"rot":270,"on":"sofa"},{"x":5.85,"z":4.85,"rot":270,"on":"sofa"},{"x":5.85,"z":6.2,"rot":270,"on":"armchair"}]},
-  "carpet":{"x":3.95,"z":2.6,"rot":0,"seats":[{"x":4.1,"z":3.3,"rot":0,"on":"carpet"},{"x":4.15,"z":5.2,"rot":180,"on":"carpet"},{"x":4.9,"z":5.35,"rot":180,"on":"carpet"}]},
-  "balcony":{"x":4.7,"z":7.5,"rot":0,"stand":[{"x":5.4,"z":7.45,"rot":270}]},
-  "crowd_1":{"x":0.9,"z":5.8,"rot":100,"anim":"drink"},
-  "crowd_2":{"x":5.7,"z":2.05,"rot":265,"anim":"drink"},
-  "crowd_3":{"x":3.4,"z":2.1,"rot":90,"anim":"talk","pair":"crowd_4"},
-  "crowd_4":{"x":4.25,"z":2.1,"rot":270,"anim":"laugh","pair":"crowd_3"},
-  "crowd_5":{"x":6.05,"z":0.85,"rot":270,"anim":"phone"},
-  "crowd_6":{"x":3.2,"z":7.4,"rot":90,"anim":"smoke"}},
- "entry":{"x":3.4,"z":0.45,"rot":0}},
-
-"flat_birthday":{
- "name":"День рождения","height":2.64,"light":{"mood":"neon","color":"#ffb0d8","intensity":0.9},
- "rooms":[
-  {"id":"balcony","kind":"loggia","x":0,"z":0,"w":3.8,"d":1.2,"floor":"tile","wall":"paint","wallColor":"#c7c2b4"},
-  {"id":"living","kind":"living","x":0,"z":1.2,"w":3.8,"d":5.2,"floor":"laminate","wall":"wallpaper_stripes","wallColor":"#d9cdb8"},
-  {"id":"dance","kind":"living","x":3.8,"z":1.2,"w":3.2,"d":4.2,"floor":"laminate","wall":"paint","wallColor":"#6d5a80"},
-  {"id":"hall","kind":"hall","x":3.8,"z":5.4,"w":3.2,"d":1.6,"floor":"tile","wall":"paint","wallColor":"#cbb9a0"},
-  {"id":"corr","kind":"hall","x":7.0,"z":4.4,"w":1.3,"d":2.6,"floor":"tile","wall":"paint","wallColor":"#cbb9a0"},
-  {"id":"kitchen","kind":"kitchen","x":7.0,"z":1.2,"w":2.8,"d":3.2,"floor":"tile","wall":"tile","wallColor":"#e8e2d6"},
-  {"id":"bath","kind":"bath","x":8.3,"z":4.4,"w":1.5,"d":1.6,"floor":"tile","wall":"tile","wallColor":"#9fc0c6","closed":true},
-  {"id":"wc","kind":"bath","x":8.3,"z":6.0,"w":1.5,"d":1.0,"floor":"tile","wall":"tile","wallColor":"#9fc0c6","closed":true}],
- "doors":[
-  {"a":"hall","b":"out","x":5.6,"z":7.0,"w":0.9,"open":false},
-  {"a":"living","b":"hall","x":3.8,"z":5.9,"w":0.8,"open":true},
-  {"a":"dance","b":"hall","x":4.7,"z":5.4,"w":0.8,"open":true},
-  {"a":"living","b":"dance","x":3.8,"z":2.6,"w":1.6,"open":true},
-  {"a":"hall","b":"corr","x":7.0,"z":6.2,"w":1.0,"open":true},
-  {"a":"corr","b":"kitchen","x":7.65,"z":4.4,"w":0.8,"open":true},
-  {"a":"corr","b":"bath","x":8.3,"z":5.2,"w":0.7,"open":false},
-  {"a":"corr","b":"wc","x":8.3,"z":6.5,"w":0.6,"open":false},
-  {"a":"living","b":"balcony","x":3.1,"z":1.2,"w":0.8,"open":true}],
- "windows":[
-  {"room":"living","side":"n","at":1.6,"w":1.6,"h":1.4,"sill":0.85,"balcony":true},
-  {"room":"dance","side":"n","at":1.7,"w":1.5,"h":1.4,"sill":0.85,"balcony":false},
-  {"room":"kitchen","side":"n","at":1.3,"w":1.4,"h":1.4,"sill":0.85,"balcony":false},
-  {"room":"balcony","side":"n","at":1.9,"w":3.6,"h":1.5,"sill":1.05,"balcony":false}],
- "props":[
-  {"t":"sofa","x":0.5,"z":3.9,"rot":90,"color":"#8d6f56"},
-  {"t":"table_long","x":1.5,"z":3.9,"rot":90,"color":"#f2ece0"},
-  {"t":"chair","x":1.5,"z":2.55,"rot":0,"color":"#b03a4a"},
-  {"t":"stool","x":1.5,"z":5.22,"rot":180},
-  {"t":"chair","x":2.08,"z":3.15,"rot":270,"color":"#8a6a45"},
-  {"t":"chair","x":2.08,"z":3.9,"rot":270,"color":"#8a6a45"},
-  {"t":"chair","x":2.08,"z":4.65,"rot":270,"color":"#5a5a60"},
-  {"t":"cake","x":1.5,"z":3.0,"rot":0,"y":0.75},
-  {"t":"salad","x":1.3,"z":3.45,"rot":0,"y":0.75,"color":"#d9cf9a"},
-  {"t":"salad","x":1.7,"z":4.25,"rot":0,"y":0.75,"color":"#a8405a"},
-  {"t":"pizza","x":1.45,"z":4.75,"rot":0,"y":0.75},
-  {"t":"bottles","x":1.6,"z":3.75,"rot":90,"y":0.75},
-  {"t":"bottles","x":1.3,"z":4.15,"rot":90,"y":0.75},
-  {"t":"glasses","x":1.75,"z":3.3,"rot":90,"y":0.75},
-  {"t":"glasses","x":1.75,"z":4.6,"rot":90,"y":0.75},
-  {"t":"wall_unit","x":1.3,"z":6.125,"rot":180,"w":2.4,"color":"#8a5a33"},
-  {"t":"carpet_wall","x":0.07,"z":3.9,"rot":90,"w":2.2,"color":"#8b2f2a"},
-  {"t":"tv","x":3.71,"z":4.4,"rot":270},
-  {"t":"balloons","x":0.5,"z":1.7,"rot":0,"color":"#e25a6f"},
-  {"t":"balloons","x":3.3,"z":5.0,"rot":0,"color":"#f0b94a"},
-  {"t":"garland","x":1.4,"z":1.28,"rot":0,"w":2.4,"y":2.3},
-  {"t":"radiator","x":1.6,"z":1.3,"rot":0},
-  {"t":"curtains","x":1.6,"z":1.3,"rot":0,"w":2.0,"color":"#c9a24a"},
-  {"t":"chandelier","x":1.6,"z":3.9,"rot":0},
-  {"t":"sofa","x":6.5,"z":2.9,"rot":270,"color":"#4b5d73"},
-  {"t":"disco_ball","x":4.9,"z":3.1,"rot":0},
-  {"t":"speaker","x":4.1,"z":1.5,"rot":45},
-  {"t":"speaker","x":6.7,"z":1.5,"rot":315},
-  {"t":"wardrobe","x":6.3,"z":5.05,"rot":180,"color":"#7c5b3b"},
-  {"t":"garland","x":6.92,"z":2.9,"rot":270,"w":3.0},
-  {"t":"garland","x":3.88,"z":4.4,"rot":90,"w":1.6},
-  {"t":"balloons","x":4.2,"z":4.9,"rot":0,"color":"#7ac0d8"},
-  {"t":"radiator","x":5.5,"z":1.3,"rot":0},
-  {"t":"curtains","x":5.5,"z":1.3,"rot":0,"w":1.9,"color":"#50406a"},
-  {"t":"bottles","x":6.7,"z":4.15,"rot":90,"y":0},
-  {"t":"coat_rack","x":4.55,"z":6.8,"rot":180,"w":1.2},
-  {"t":"shoes_pile","x":5.92,"z":5.7,"rot":0,"w":1.0,"d":0.5},
-  {"t":"mirror","x":5.45,"z":5.47,"rot":0},
-  {"t":"poster","x":7.06,"z":5.0,"rot":90,"s":0.8,"color":"#d9b23a"},
-  {"t":"kitchen_set","x":9.45,"z":2.2,"rot":270,"w":1.8,"color":"#d7dbd6"},
-  {"t":"stove","x":9.45,"z":3.4,"rot":270},
-  {"t":"fridge","x":9.44,"z":4.02,"rot":270,"color":"#d5d8da"},
-  {"t":"table","x":7.6,"z":1.72,"rot":0,"w":1.0,"d":0.6,"color":"#b98f5e"},
-  {"t":"stool","x":7.35,"z":2.15,"rot":180},
-  {"t":"stool","x":7.9,"z":2.15,"rot":180},
-  {"t":"salad","x":7.3,"z":1.65,"rot":0,"y":0.75},
-  {"t":"bottles","x":7.85,"z":1.6,"rot":0,"y":0.75},
-  {"t":"glasses","x":9.4,"z":1.6,"rot":270,"y":0.85},
-  {"t":"pizza","x":9.4,"z":2.8,"rot":270,"y":0.85},
-  {"t":"kettle","x":9.5,"z":3.4,"rot":270,"y":0.85},
-  {"t":"radiator","x":8.3,"z":1.3,"rot":0},
-  {"t":"curtains","x":8.3,"z":1.3,"rot":0,"w":1.8,"color":"#e8d9b0"},
-  {"t":"boxes","x":0.35,"z":0.5,"rot":90},
-  {"t":"ashtray","x":0.35,"z":0.5,"rot":0,"y":0.7}],
- "spots":{
-  "hallway":{"x":6.7,"z":5.72,"rot":308},
-  "table_head":{"x":2.3,"z":2.1,"rot":315,"seats":[{"x":1.5,"z":2.55,"rot":0,"on":"chair"},{"x":1.5,"z":5.22,"rot":180,"on":"stool"}]},
-  "table_side":{"x":2.85,"z":3.9,"rot":270,"seats":[{"x":2.08,"z":3.15,"rot":270,"on":"chair"},{"x":2.08,"z":3.9,"rot":270,"on":"chair"},{"x":2.08,"z":4.65,"rot":270,"on":"chair"},{"x":0.55,"z":3.3,"rot":90,"on":"sofa","npc":true},{"x":0.55,"z":3.9,"rot":90,"on":"sofa","npc":true},{"x":0.55,"z":4.5,"rot":90,"on":"sofa","npc":true}]},
-  "dance_floor":{"x":4.9,"z":3.0,"rot":0},
-  "sofa":{"x":5.75,"z":3.6,"rot":90,"seats":[{"x":6.45,"z":2.3,"rot":270,"on":"sofa"},{"x":6.45,"z":2.9,"rot":270,"on":"sofa"},{"x":6.45,"z":3.5,"rot":270,"on":"sofa"}]},
-  "kitchen":{"x":8.6,"z":3.0,"rot":270,"stand":[{"x":8.6,"z":3.75,"rot":225},{"x":8.85,"z":2.3,"rot":225}],"seats":[{"x":7.35,"z":2.15,"rot":180,"on":"stool"},{"x":7.9,"z":2.15,"rot":180,"on":"stool"}]},
-  "bathroom_door":{"x":7.4,"z":5.2,"rot":90,"stand":[{"x":7.4,"z":5.85,"rot":30}]},
-  "balcony":{"x":2.6,"z":0.5,"rot":180,"stand":[{"x":2,"z":0.5,"rot":90}]},
-  "crowd_1":{"x":4.3,"z":2.3,"rot":90,"anim":"dance1","pair":"crowd_2"},
-  "crowd_2":{"x":5.2,"z":2.3,"rot":270,"anim":"dance2","pair":"crowd_1"},
-  "crowd_3":{"x":4.3,"z":4.0,"rot":90,"anim":"dance2","pair":"crowd_4"},
-  "crowd_4":{"x":5.15,"z":4.0,"rot":270,"anim":"dance1","pair":"crowd_3"},
-  "crowd_5":{"x":7.35,"z":2.75,"rot":0,"anim":"talk","pair":"crowd_6"},
-  "crowd_6":{"x":7.35,"z":3.55,"rot":180,"anim":"laugh","pair":"crowd_5"},
-  "crowd_7":{"x":1.4,"z":0.55,"rot":180,"anim":"smoke"},
-  "crowd_8":{"x":0.55,"z":2.1,"rot":45,"anim":"drink"}},
- "entry":{"x":5.6,"z":6.55,"rot":180}},
-
-"flat_art":{
- "name":"Квартира художницы","height":2.64,"light":{"mood":"dim","color":"#ffc98f","intensity":0.75},
- "rooms":[
-  {"id":"balcony","kind":"loggia","x":0,"z":0,"w":1.2,"d":3.6,"floor":"concrete","wall":"paint","wallColor":"#b8a79a"},
-  {"id":"living","kind":"living","x":1.2,"z":0,"w":5.4,"d":3.6,"floor":"parquet","wall":"plaster","wallColor":"#e3dcd0"},
-  {"id":"kitchen","kind":"kitchen","x":1.2,"z":3.6,"w":2.9,"d":3.0,"floor":"linoleum","wall":"paint","wallColor":"#7f9a8a"},
-  {"id":"hall","kind":"hall","x":4.1,"z":3.6,"w":2.5,"d":1.4,"floor":"linoleum","wall":"paint","wallColor":"#c98d6a"},
-  {"id":"bath","kind":"bath","x":4.1,"z":5.0,"w":2.5,"d":1.6,"floor":"tile","wall":"tile","wallColor":"#d5c9b8"}],
- "doors":[
-  {"a":"hall","b":"out","x":6.6,"z":4.3,"w":0.9,"open":false},
-  {"a":"hall","b":"living","x":5.1,"z":3.6,"w":0.8,"open":true},
-  {"a":"hall","b":"kitchen","x":4.1,"z":4.3,"w":0.8,"open":true},
-  {"a":"hall","b":"bath","x":4.75,"z":5.0,"w":0.7,"open":true},
-  {"a":"living","b":"balcony","x":1.2,"z":2.8,"w":0.8,"open":true}],
- "windows":[
-  {"room":"living","side":"w","at":1.3,"w":1.5,"h":1.4,"sill":0.85,"balcony":true},
-  {"room":"kitchen","side":"w","at":1.4,"w":1.3,"h":1.4,"sill":0.85,"balcony":false},
-  {"room":"balcony","side":"w","at":1.8,"w":3.4,"h":1.5,"sill":1.05,"balcony":false}],
- "props":[
-  {"t":"easel","x":2.2,"z":0.5,"rot":0,"color":"#e8e1d2"},
-  {"t":"stool","x":2.95,"z":1.1,"rot":270},
-  {"t":"glasses","x":2.95,"z":1.1,"rot":0,"y":0.45},
-  {"t":"canvas_pile","x":3.3,"z":0.225,"rot":0},
-  {"t":"bookshelf","x":4.18,"z":0.2,"rot":0,"color":"#8a6a45"},
-  {"t":"mattress","x":5.57,"z":0.8,"rot":270,"color":"#b9824f"},
-  {"t":"cat","x":6.2,"z":1.2,"rot":200,"y":0.2,"color":"#3a3532"},
-  {"t":"canvas_pile","x":2.6,"z":3.375,"rot":180},
-  {"t":"canvas_pile","x":3.75,"z":3.375,"rot":180},
-  {"t":"armchair","x":6.1,"z":3.1,"rot":270,"color":"#5f6f52"},
-  {"t":"stool","x":5.75,"z":2.2,"rot":240},
-  {"t":"guitar","x":6.43,"z":2.4,"rot":270},
-  {"t":"floor_lamp","x":6.35,"z":1.8,"rot":0},
-  {"t":"carpet","x":3.9,"z":2.0,"rot":0,"w":2.2,"d":1.6,"color":"#4c5f66"},
-  {"t":"boxes","x":3.95,"z":2.0,"rot":0,"s":0.9},
-  {"t":"bottles","x":3.95,"z":1.89,"rot":0,"y":0.63},
-  {"t":"glasses","x":3.95,"z":2.11,"rot":0,"y":0.63},
-  {"t":"garland","x":5.5,"z":0.08,"rot":0,"w":2.0,"y":1.9},
-  {"t":"poster","x":6.53,"z":0.8,"rot":270,"color":"#b5533c"},
-  {"t":"poster","x":3.2,"z":0.06,"rot":0,"color":"#d9b23a"},
-  {"t":"radiator","x":1.3,"z":1.3,"rot":90},
-  {"t":"bottles","x":4.5,"z":3.4,"rot":0,"y":0},
-  {"t":"kitchen_set","x":2.05,"z":6.25,"rot":180,"w":1.5,"color":"#d2a24c"},
-  {"t":"stove","x":3.07,"z":6.25,"rot":180},
-  {"t":"fridge","x":3.7,"z":6.24,"rot":180,"color":"#7fb3b0"},
-  {"t":"table","x":1.6,"z":4.6,"rot":90,"color":"#a87a4a"},
-  {"t":"stool","x":2.08,"z":4.32,"rot":270},
-  {"t":"stool","x":2.08,"z":4.92,"rot":270},
-  {"t":"chair","x":1.6,"z":3.89,"rot":0,"color":"#6a4326"},
-  {"t":"pizza","x":1.6,"z":4.35,"rot":0,"y":0.75},
-  {"t":"bottles","x":1.5,"z":4.75,"rot":90,"y":0.75},
-  {"t":"glasses","x":1.75,"z":4.8,"rot":90,"y":0.75},
-  {"t":"kettle","x":3.1,"z":6.3,"rot":180,"y":0.85},
-  {"t":"radiator","x":1.3,"z":5.5,"rot":90,"w":0.6},
-  {"t":"chandelier","x":2.6,"z":5.0,"rot":0,"s":0.7},
-  {"t":"coat_rack","x":5.67,"z":4.8,"rot":180},
-  {"t":"shoes_pile","x":6.0,"z":3.87,"rot":0,"w":0.8,"d":0.4},
-  {"t":"mirror","x":4.35,"z":3.67,"rot":0,"s":0.7},
-  {"t":"bathtub","x":5.68,"z":6.2,"rot":180},
-  {"t":"toilet","x":4.4,"z":6.225,"rot":180},
-  {"t":"sink","x":6.2,"z":5.26,"rot":0},
-  {"t":"washer","x":5.55,"z":5.275,"rot":0},
-  {"t":"canvas_pile","x":0.24,"z":0.7,"rot":90,"s":0.9},
-  {"t":"plant","x":0.4,"z":3.3,"rot":0}],
- "spots":{
-  "hallway":{"x":4.95,"z":4.7,"rot":109},
-  "easel":{"x":2.2,"z":1.5,"rot":180,"stand":[{"x":1.65,"z":1.75,"rot":140}]},
-  "mattress":{"x":5.2,"z":1.85,"rot":180,"seats":[{"x":4.85,"z":0.55,"rot":270,"on":"mattress"},{"x":4.85,"z":1.15,"rot":270,"on":"mattress"},{"x":5.6,"z":1.25,"rot":0,"on":"mattress"}]},
-  "guitar_corner":{"x":5.1,"z":2.75,"rot":90,"seats":[{"x":5.75,"z":2.2,"rot":240,"on":"stool"},{"x":6.05,"z":3.1,"rot":270,"on":"armchair"}]},
-  "kitchen":{"x":3.3,"z":5.2,"rot":270,"stand":[{"x":3.8,"z":5.55,"rot":290},{"x":3.2,"z":4.4,"rot":0}],"seats":[{"x":2.08,"z":4.32,"rot":270,"on":"stool"},{"x":2.08,"z":4.92,"rot":270,"on":"stool"},{"x":1.6,"z":3.89,"rot":0,"on":"chair"}]},
-  "balcony":{"x":0.6,"z":2.3,"rot":270},
-  "crowd_1":{"x":3.2,"z":2.6,"rot":0,"anim":"sit_talk","seats":[{"x":3.35,"z":2.0,"rot":90,"on":"carpet"}]},
-  "crowd_2":{"x":3.9,"z":2.75,"rot":180,"anim":"sit_talk","seats":[{"x":3.95,"z":1.45,"rot":0,"on":"carpet"}]},
-  "crowd_3":{"x":2.65,"z":3.95,"rot":0,"anim":"talk","pair":"crowd_4"},
-  "crowd_4":{"x":2.65,"z":4.8,"rot":180,"anim":"laugh","pair":"crowd_3"},
-  "crowd_5":{"x":0.6,"z":1.5,"rot":270,"anim":"smoke"}},
- "entry":{"x":6.15,"z":4.3,"rot":270}},
-
-"flat_euro":{
- "name":"Евроремонт, семнадцатый этаж","height":2.8,"light":{"mood":"cold","color":"#cfe0ff","intensity":1.0},
- "rooms":[
-  {"id":"hall","kind":"hall","x":3.4,"z":0,"w":3.0,"d":2.4,"floor":"tile","wall":"plaster","wallColor":"#d8d2c8"},
-  {"id":"bath","kind":"bath","x":0.8,"z":0,"w":2.6,"d":2.4,"floor":"tile","wall":"tile","wallColor":"#4a4f57","closed":true},
-  {"id":"dress","kind":"hall","x":6.4,"z":0,"w":2.6,"d":2.4,"floor":"laminate","wall":"plaster","wallColor":"#d8d2c8","closed":true},
-  {"id":"studio","kind":"living","x":0,"z":2.4,"w":9.0,"d":5.6,"floor":"laminate","wall":"plaster","wallColor":"#e6e1d8"},
-  {"id":"bedroom","kind":"bed","x":9.0,"z":2.4,"w":3.4,"d":5.6,"floor":"carpet","wall":"plaster","wallColor":"#a79c94","closed":true},
-  {"id":"balcony","kind":"loggia","x":0,"z":8.0,"w":9.0,"d":1.5,"floor":"tile","wall":"brick","wallColor":"#a5523f"}],
- "doors":[
-  {"a":"hall","b":"out","x":4.9,"z":0,"w":0.9,"open":false},
-  {"a":"hall","b":"studio","x":4.9,"z":2.4,"w":1.6,"open":true},
-  {"a":"hall","b":"bath","x":3.4,"z":1.2,"w":0.8,"open":false},
-  {"a":"hall","b":"dress","x":6.4,"z":1.2,"w":0.8,"open":false},
-  {"a":"studio","b":"bedroom","x":9.0,"z":3.1,"w":0.8,"open":false},
-  {"a":"studio","b":"balcony","x":4.7,"z":8.0,"w":1.0,"open":true}],
- "windows":[
-  {"room":"studio","side":"s","at":2.2,"w":3.4,"h":2.0,"sill":0.4,"balcony":true},
-  {"room":"studio","side":"s","at":7.1,"w":3.2,"h":2.0,"sill":0.4,"balcony":true},
-  {"room":"balcony","side":"s","at":4.5,"w":8.8,"h":1.6,"sill":1.05,"balcony":false}],
- "props":[
-  {"t":"mirror","x":3.77,"z":2.33,"rot":180,"s":1.2},
-  {"t":"shoes_pile","x":3.95,"z":0.3,"rot":0,"w":0.9},
-  {"t":"coat_rack","x":5.85,"z":0.2,"rot":0,"w":0.9},
-  {"t":"fridge","x":0.36,"z":2.8,"rot":90,"color":"#8c9197"},
-  {"t":"kitchen_set","x":0.35,"z":4.25,"rot":90,"w":2.2,"color":"#2f3338"},
-  {"t":"bar_counter","x":1.9,"z":4.25,"rot":90,"color":"#3a3f45"},
-  {"t":"bar_stool","x":2.45,"z":3.6,"rot":270},
-  {"t":"bar_stool","x":2.45,"z":4.25,"rot":270},
-  {"t":"bar_stool","x":2.45,"z":4.9,"rot":270},
-  {"t":"bottles","x":1.8,"z":3.55,"rot":90,"y":1.1},
-  {"t":"bottles","x":1.75,"z":4.5,"rot":90,"y":1.1},
-  {"t":"glasses","x":2.0,"z":4.05,"rot":90,"y":1.1},
-  {"t":"glasses","x":2.0,"z":4.95,"rot":90,"y":1.1},
-  {"t":"pizza","x":0.4,"z":3.6,"rot":90,"y":0.85},
-  {"t":"glasses","x":0.4,"z":4.9,"rot":90,"y":0.85},
-  {"t":"dj_table","x":1.5,"z":7.0,"rot":90,"color":"#1e2126"},
-  {"t":"speaker","x":2.3,"z":7.7,"rot":90},
-  {"t":"speaker","x":0.28,"z":5.95,"rot":90},
-  {"t":"sofa","x":8.5,"z":5.3,"rot":270,"w":2.6,"color":"#d9d4cb"},
-  {"t":"coffee_table","x":7.25,"z":5.3,"rot":270,"w":1.2,"color":"#22252a"},
-  {"t":"armchair","x":6.0,"z":4.8,"rot":90,"color":"#a0522d"},
-  {"t":"armchair","x":6.0,"z":5.9,"rot":90,"color":"#a0522d"},
-  {"t":"carpet","x":7.15,"z":5.3,"rot":0,"w":2.4,"d":3.0,"color":"#8d8a84"},
-  {"t":"bottles","x":7.25,"z":5.0,"rot":90,"y":0.45},
-  {"t":"pizza","x":7.25,"z":5.5,"rot":0,"y":0.45},
-  {"t":"glasses","x":7.25,"z":5.8,"rot":0,"y":0.45},
-  {"t":"tv","x":7.6,"z":2.49,"rot":0,"s":1.3,"y":1.0},
-  {"t":"floor_lamp","x":8.7,"z":3.75,"rot":0},
-  {"t":"plant","x":8.6,"z":7.5,"rot":0,"s":1.3},
-  {"t":"disco_ball","x":3.9,"z":6.0,"rot":0},
-  {"t":"chandelier","x":7.2,"z":5.3,"rot":0,"s":1.3},
-  {"t":"curtains","x":0.6,"z":7.9,"rot":180,"w":0.8,"color":"#6d6a66"},
-  {"t":"curtains","x":8.5,"z":7.9,"rot":180,"w":0.8,"color":"#6d6a66"},
-  {"t":"bar_stool","x":8.4,"z":8.7,"rot":270},
-  {"t":"plant","x":0.4,"z":9.1,"rot":0}],
- "spots":{
-  "hallway":{"x":4.2,"z":1.5,"rot":146,"stand":[{"x":5.75,"z":1.6,"rot":216}]},
-  "bar":{"x":3.0,"z":4.6,"rot":270,"stand":[{"x":3,"z":3.7,"rot":270},{"x":2.9,"z":5.45,"rot":300}],"seats":[{"x":2.45,"z":3.6,"rot":270,"on":"bar_stool"},{"x":2.45,"z":4.25,"rot":270,"on":"bar_stool"},{"x":2.45,"z":4.9,"rot":270,"on":"bar_stool"}]},
-  "bar_behind":{"x":1.12,"z":4.25,"rot":90},
-  "big_sofa":{"x":7.35,"z":4.2,"rot":45,"seats":[{"x":8.45,"z":4.5,"rot":270,"on":"sofa"},{"x":8.45,"z":5.3,"rot":270,"on":"sofa"},{"x":8.45,"z":6.1,"rot":270,"on":"sofa"},{"x":6.05,"z":4.8,"rot":90,"on":"armchair"},{"x":6.05,"z":5.9,"rot":90,"on":"armchair"}]},
-  "dj":{"x":0.72,"z":7.0,"rot":90},
-  "bedroom_door":{"x":8.35,"z":3.1,"rot":270},
-  "balcony":{"x":4.2,"z":8.95,"rot":0,"stand":[{"x":3.4,"z":8.95,"rot":45},{"x":5,"z":8.95,"rot":315}]},
-  "crowd_1":{"x":3.2,"z":6.3,"rot":90,"anim":"dance1","pair":"crowd_2"},
-  "crowd_2":{"x":4.1,"z":6.3,"rot":270,"anim":"dance2","pair":"crowd_1"},
-  "crowd_3":{"x":3.1,"z":7.2,"rot":270,"anim":"dance2"},
-  "crowd_4":{"x":5.2,"z":5.4,"rot":270,"anim":"dance1"},
-  "crowd_5":{"x":5.9,"z":7.2,"rot":90,"anim":"talk","pair":"crowd_6"},
-  "crowd_6":{"x":6.8,"z":7.2,"rot":270,"anim":"laugh","pair":"crowd_5"},
-  "crowd_7":{"x":6.6,"z":8.9,"rot":90,"anim":"smoke","pair":"crowd_8"},
-  "crowd_8":{"x":7.5,"z":8.9,"rot":270,"anim":"talk","pair":"crowd_7"}},
- "entry":{"x":4.9,"z":0.45,"rot":0}},
-
-"flat_baha":{
- "name":"Квартира Бахи","height":2.64,"light":{"mood":"cold","color":"#dfe8d8","intensity":0.7},
- "rooms":[
-  {"id":"hall","kind":"hall","x":2.2,"z":0,"w":3.6,"d":1.5,"floor":"linoleum","wall":"wallpaper_stripes","wallColor":"#b9ab8d"},
-  {"id":"bath","kind":"bath","x":0,"z":0,"w":2.2,"d":1.5,"floor":"tile","wall":"tile","wallColor":"#a9b8a5","closed":true},
-  {"id":"kitchen","kind":"kitchen","x":0,"z":1.5,"w":3.1,"d":2.9,"floor":"linoleum","wall":"paint","wallColor":"#a7b89a"},
-  {"id":"living","kind":"living","x":3.1,"z":1.5,"w":3.6,"d":4.6,"floor":"linoleum","wall":"wallpaper_floral","wallColor":"#b8a98c"}],
- "doors":[
-  {"a":"hall","b":"out","x":4.9,"z":0,"w":0.9,"open":false},
-  {"a":"hall","b":"bath","x":2.2,"z":0.75,"w":0.7,"open":false},
-  {"a":"hall","b":"kitchen","x":2.65,"z":1.5,"w":0.8,"open":true},
-  {"a":"hall","b":"living","x":5.0,"z":1.5,"w":0.8,"open":true}],
- "windows":[
-  {"room":"kitchen","side":"w","at":1.0,"w":1.3,"h":1.4,"sill":0.85,"balcony":false},
-  {"room":"living","side":"s","at":1.9,"w":1.6,"h":1.4,"sill":0.85,"balcony":false}],
- "props":[
-  {"t":"coat_rack","x":2.65,"z":0.2,"rot":0,"w":0.7},
-  {"t":"boxes","x":3.95,"z":1.2,"rot":180},
-  {"t":"shoes_pile","x":4.05,"z":0.25,"rot":0,"w":0.5,"d":0.35},
-  {"t":"fridge","x":2.72,"z":4.04,"rot":180,"color":"#e9e6da"},
-  {"t":"kitchen_set","x":1.8,"z":4.05,"rot":180,"w":1.2,"color":"#8c9a7a"},
-  {"t":"stove","x":0.93,"z":4.05,"rot":180},
-  {"t":"kettle","x":0.93,"z":4.1,"rot":180,"y":0.85},
-  {"t":"table","x":0.52,"z":2.5,"rot":90,"w":1.0,"color":"#a88a5e"},
-  {"t":"stool","x":0.98,"z":2.25,"rot":270},
-  {"t":"stool","x":0.98,"z":2.78,"rot":270},
-  {"t":"glasses","x":0.5,"z":2.6,"rot":90,"y":0.75},
-  {"t":"radiator","x":0.1,"z":2.5,"rot":90},
-  {"t":"poster","x":3.04,"z":2.6,"rot":270,"s":0.7,"color":"#cfd8dc"},
-  {"t":"chandelier","x":1.6,"z":2.9,"rot":0,"s":0.6},
-  {"t":"wardrobe","x":3.78,"z":1.85,"rot":0,"color":"#7c5b3b"},
-  {"t":"sofa","x":3.62,"z":3.7,"rot":90,"color":"#5e6650"},
-  {"t":"stool","x":3.35,"z":5.0,"rot":0},
-  {"t":"clock_alarm","x":3.35,"z":4.95,"rot":90,"y":0.45,"color":"#c23b2e"},
-  {"t":"carpet_wall","x":3.17,"z":3.7,"rot":90,"w":2.0,"color":"#5a4a3f"},
-  {"t":"carpet","x":4.95,"z":3.7,"rot":0,"w":1.7,"d":2.4,"color":"#6a5140"},
-  {"t":"coffee_table","x":4.62,"z":3.7,"rot":90,"tag":"night"},
-  {"t":"glasses","x":4.6,"z":3.5,"rot":90,"y":0.45,"tag":"night"},
-  {"t":"clock_alarm","x":4.65,"z":4.05,"rot":270,"y":0.45,"color":"#e0a62e","tag":"night"},
-  {"t":"boxes","x":6.4,"z":3.7,"rot":270,"tag":"night"},
-  {"t":"tv_old","x":6.4,"z":3.7,"rot":270,"y":0.7,"tag":"night"},
-  {"t":"bike","x":6.38,"z":5.1,"rot":0,"color":"#7a8a3a","tag":"night"},
-  {"t":"boxes","x":6.35,"z":2.6,"rot":270,"s":0.9,"tag":"night"},
-  {"t":"radiator","x":5.0,"z":6.0,"rot":180},
-  {"t":"curtains","x":4.3,"z":6.0,"rot":180,"w":0.6,"color":"#7f8a6a"},
-  {"t":"clock_alarm","x":5.6,"z":6.06,"rot":180,"y":0.85,"on":"sill","color":"#3a6ea5"},
-  {"t":"plant","x":3.45,"z":5.75,"rot":0,"s":0.8},
-  {"t":"chandelier","x":4.9,"z":3.7,"rot":0,"s":0.7}],
- "spots":{
-  "hallway":{"x":3.3,"z":1.2,"rot":115,"stand":[{"x":5.5,"z":1.18,"rot":220}]},
-  "fridge":{"x":2.62,"z":3.2,"rot":0,"stand":[{"x":1.95,"z":3.25,"rot":90}]},
-  "kitchen_table":{"x":1.65,"z":2.5,"rot":270,"stand":[{"x":1.7,"z":1.85,"rot":225}],"seats":[{"x":0.98,"z":2.25,"rot":270,"on":"stool"},{"x":0.98,"z":2.78,"rot":270,"on":"stool"}]},
-  "sofa":{"x":4.55,"z":2.75,"rot":315,"seats":[{"x":3.67,"z":3.1,"rot":90,"on":"sofa"},{"x":3.67,"z":3.7,"rot":90,"on":"sofa"},{"x":3.67,"z":4.3,"rot":90,"on":"sofa"}]},
-  "window":{"x":5.0,"z":5.6,"rot":0,"stand":[{"x":5.7,"z":5.55,"rot":270},{"x":4.3,"z":5.5,"rot":90}]}},
- "entry":{"x":4.9,"z":0.45,"rot":0},
- "variants":{"feast":{"note":"финал: стол на одиннадцать человек вынесли в комнату","hideTags":["night"],"light":{"mood":"morning","color":"#ffe6c0","intensity":1.1},
-  "addProps":[
-   {"t":"table_long","x":4.7,"z":3.85,"rot":90,"color":"#f2ece0"},
-   {"t":"chair","x":5.28,"z":3.1,"rot":270,"color":"#8a6a45"},
-   {"t":"stool","x":5.24,"z":3.85,"rot":270},
-   {"t":"chair","x":5.28,"z":4.6,"rot":270,"color":"#5a5a60"},
-   {"t":"chair","x":4.7,"z":2.5,"rot":0,"color":"#b03a4a"},
-   {"t":"stool","x":4.7,"z":5.17,"rot":180},
-   {"t":"salad","x":4.5,"z":3.0,"rot":0,"y":0.75,"color":"#d9cf9a"},
-   {"t":"salad","x":4.85,"z":4.4,"rot":0,"y":0.75,"color":"#a8405a"},
-   {"t":"cake","x":4.7,"z":3.7,"rot":0,"y":0.75},
-   {"t":"glasses","x":4.9,"z":3.2,"rot":90,"y":0.75},
-   {"t":"glasses","x":4.5,"z":4.55,"rot":90,"y":0.75},
-   {"t":"clock_alarm","x":4.5,"z":3.3,"rot":90,"y":0.75,"color":"#e0a62e"},
-   {"t":"garland","x":6.62,"z":3.7,"rot":270,"w":2.6},
-   {"t":"balloons","x":6.2,"z":2.3,"rot":0,"color":"#f0b94a"}],
-  "spots":{
-   "sofa":{"x":6.4,"z":3.2,"rot":270,"stand":[{"x":6.4,"z":4.3,"rot":270}],"seats":[{"x":3.67,"z":3.1,"rot":90,"on":"sofa","npc":true},{"x":5.28,"z":3.1,"rot":270,"on":"chair"},{"x":5.28,"z":4.6,"rot":270,"on":"chair"},{"x":4.7,"z":2.5,"rot":0,"on":"chair"},{"x":5.24,"z":3.85,"rot":270,"on":"stool"},{"x":4.7,"z":5.17,"rot":180,"on":"stool"},{"x":3.67,"z":3.7,"rot":90,"on":"sofa","npc":true},{"x":3.67,"z":4.3,"rot":90,"on":"sofa","npc":true}]}}}}},
-
-"stairwell":{
- "name":"Подъезд","height":2.64,"light":{"mood":"cold","color":"#e6f0d8","intensity":0.75},
- "rooms":[
-  {"id":"tambur","kind":"hall","x":3.4,"z":6.5,"w":1.8,"d":1.6,"floor":"tile","wall":"paint","wallColor":"#6f8f86"},
-  {"id":"lobby","kind":"landing","x":0,"z":3.9,"w":5.2,"d":2.6,"floor":"tile","wall":"paint","wallColor":"#7fa398"},
-  {"id":"flight_a","kind":"stairs","x":0,"z":1.5,"w":1.3,"d":2.4,"y":0,"rise":1.32,"dir":"n","rail":["e"],"steps":8,"floor":"concrete","wall":"paint","wallColor":"#7fa398"},
-  {"id":"landing","kind":"landing","x":0,"z":0,"w":2.7,"d":1.5,"y":1.32,"floor":"tile","wall":"paint","wallColor":"#7fa398"},
-  {"id":"flight_b","kind":"stairs","x":1.4,"z":1.5,"w":1.3,"d":2.4,"y":1.32,"rise":1.32,"dir":"s","rail":["w"],"steps":8,"floor":"concrete","wall":"paint","wallColor":"#7fa398","closed":true},
-  {"id":"lift","kind":"elevator","x":2.9,"z":2.3,"w":1.6,"d":1.6,"floor":"linoleum","wall":"paint","wallColor":"#9a8a6a","closed":true}],
- "doors":[
-  {"a":"tambur","b":"out","x":4.3,"z":8.1,"w":0.9,"open":false},
-  {"a":"lobby","b":"tambur","x":4.3,"z":6.5,"w":0.9,"open":true},
-  {"a":"lobby","b":"flight_a","x":0.65,"z":3.9,"w":1.2,"open":true},
-  {"a":"flight_a","b":"landing","x":0.65,"z":1.5,"w":1.2,"open":true},
-  {"a":"landing","b":"flight_b","x":2.05,"z":1.5,"w":1.2,"open":false},
-  {"a":"lobby","b":"lift","x":3.7,"z":3.9,"w":1.0,"open":false}],
- "windows":[
-  {"room":"landing","side":"n","at":1.1,"w":1.2,"h":1.2,"sill":0.9,"balcony":false}],
- "props":[
-  {"t":"mailbox","x":0.14,"z":4.85,"rot":90,"color":"#4a6a8a"},
-  {"t":"mailbox","x":0.14,"z":5.85,"rot":90,"color":"#4a6a8a"},
-  {"t":"elevator_door","x":3.7,"z":4.0,"rot":0,"color":"#8a8f92"},
-  {"t":"door_entry","x":5.11,"z":5.2,"rot":270,"color":"#5b2f24"},
-  {"t":"door_entry","x":2.6,"z":6.41,"rot":180,"color":"#3d4a55"},
-  {"t":"bike","x":2.17,"z":4.2,"rot":90,"color":"#a33a3a"},
-  {"t":"poster","x":5.14,"z":4.35,"rot":270,"s":0.8,"color":"#f0ead0"},
-  {"t":"poster","x":3.46,"z":7.3,"rot":90,"s":0.8,"color":"#f0ead0"},
-  {"t":"trash_chute","x":2.38,"z":0.33,"rot":0,"color":"#8f9a94"},
-  {"t":"radiator","x":1.1,"z":0.1,"rot":0},
-  {"t":"ashtray","x":0.8,"z":0.06,"rot":0,"y":0.9,"on":"sill"},
-  {"t":"plant","x":0.3,"z":0.35,"rot":0,"s":0.9}],
- "spots":{
-  "mailboxes":{"x":0.85,"z":5.35,"rot":270,"stand":[{"x":1.3,"z":5.95,"rot":215}]},
-  "elevator":{"x":3.7,"z":4.7,"rot":180,"stand":[{"x":3.05,"z":4.85,"rot":100}]},
-  "smoke_window":{"x":1.2,"z":0.55,"rot":0,"stand":[{"x":1.85,"z":0.9,"rot":290},{"x":0.55,"z":0.95,"rot":60}]},
-  "door":{"x":4.45,"z":5.2,"rot":90},
-  "street_door":{"x":3.8,"z":7.6,"rot":70}},
- "entry":{"x":4.6,"z":7.05,"rot":180},
- "variants":{"floor":{"closeDoors":["lobby-tambur"],"hideProps":["mailbox"],"entry":{"x":3.7,"z":4.55,"rot":0},"spots":{"elevator":{"x":2.7,"z":5.05,"rot":116}},"note":"тот же набор как площадка любого этажа: выходим из лифта"}}},
-
-"roof":{
- "name":"Крыша шестнадцатиэтажки","height":0,"light":{"mood":"morning","color":"#ffc9a0","intensity":1.0},
- "rooms":[
-  {"id":"deck","kind":"roof","x":0,"z":0,"w":26,"d":22,"wallH":1.1,"floor":"concrete","wall":"concrete","wallColor":"#9a978f"}],
- "doors":[],
- "windows":[],
- "props":[
-  {"t":"roof_booth","x":8.5,"z":5.5,"rot":0,"w":3.4,"d":3.0,"h":2.6,"color":"#b9b2a4"},
-  {"t":"roof_booth","x":15.0,"z":5.0,"rot":0,"w":7.0,"d":4.6,"h":3.4,"color":"#b9b2a4"},
-  {"t":"vent_shaft","x":3.5,"z":14.5,"rot":90},
-  {"t":"vent_shaft","x":21.5,"z":7.5,"rot":90},
-  {"t":"vent_shaft","x":4.0,"z":4.0,"rot":0},
-  {"t":"vent_shaft","x":13.0,"z":19.5,"rot":0,"w":2.4},
-  {"t":"antenna","x":2.2,"z":9.0,"rot":20},
-  {"t":"antenna","x":21.0,"z":2.5,"rot":340},
-  {"t":"antenna","x":7.5,"z":18.5,"rot":10},
-  {"t":"antenna","x":18.2,"z":19.2,"rot":45},
-  {"t":"antenna_cell","x":20.5,"z":17.0,"rot":0},
-  {"t":"sat_dish","x":11.0,"z":8.3,"rot":200},
-  {"t":"carpet","x":13.0,"z":13.5,"rot":0,"w":2.6,"d":1.8,"color":"#8b2f2a"},
-  {"t":"boxes","x":13.0,"z":13.5,"rot":0,"s":0.7},
-  {"t":"glasses","x":13.05,"z":13.5,"rot":0,"y":0.49},
-  {"t":"armchair","x":11.2,"z":13.5,"rot":90,"color":"#6a5a46"},
-  {"t":"stool","x":14.7,"z":13.2,"rot":270},
-  {"t":"stool","x":14.6,"z":14.2,"rot":250},
-  {"t":"guitar","x":11.2,"z":14.3,"rot":90},
-  {"t":"stool","x":24.2,"z":9.9,"rot":109},
-  {"t":"stool","x":24.0,"z":10.8,"rot":109},
-  {"t":"bottles","x":12.0,"z":12.3,"rot":0,"y":0}],
- "spots":{
-  "edge":{"x":24.7,"z":12.0,"rot":109,"stand":[{"x":24.6,"z":12.9,"rot":100},{"x":23.9,"z":12.4,"rot":109}],"seats":[{"x":24.2,"z":9.9,"rot":109,"on":"stool"},{"x":24.0,"z":10.8,"rot":109,"on":"stool"}]},
-  "antenna":{"x":19.3,"z":16.6,"rot":70},
-  "center":{"x":13.0,"z":15.2,"rot":180,"stand":[{"x":12.1,"z":15,"rot":150},{"x":14,"z":15.3,"rot":215}],"seats":[{"x":11.25,"z":13.5,"rot":90,"on":"armchair"},{"x":14.7,"z":13.2,"rot":270,"on":"stool"},{"x":14.6,"z":14.2,"rot":250,"on":"stool"},{"x":12.5,"z":12.8,"rot":45,"on":"carpet"},{"x":13.4,"z":12.85,"rot":315,"on":"carpet"}]}},
- "entry":{"x":8.5,"z":7.7,"rot":0}}
+ "flat_hero": {
+  "name": "Квартира ЧБ",
+  "height": 2.64,
+  "light": {
+   "mood": "warm",
+   "color": "#ffdcae",
+   "intensity": 0.9
+  },
+  "rooms": [
+   {
+    "id": "balcony",
+    "kind": "loggia",
+    "x": 0,
+    "z": 0,
+    "w": 3.2,
+    "d": 1.2,
+    "floor": "concrete",
+    "wall": "paint",
+    "wallColor": "#b9c4c0"
+   },
+   {
+    "id": "room",
+    "kind": "living",
+    "x": 0,
+    "z": 1.2,
+    "w": 3.2,
+    "d": 4.4,
+    "floor": "laminate",
+    "wall": "plaster",
+    "wallColor": "#8fa0a8"
+   },
+   {
+    "id": "kitchen",
+    "kind": "kitchen",
+    "x": 3.2,
+    "z": 1.2,
+    "w": 2.7,
+    "d": 3.0,
+    "floor": "linoleum",
+    "wall": "tile",
+    "wallColor": "#e4dfd0"
+   },
+   {
+    "id": "hall",
+    "kind": "hall",
+    "x": 3.2,
+    "z": 4.2,
+    "w": 4.2,
+    "d": 1.4,
+    "floor": "linoleum",
+    "wall": "wallpaper_stripes",
+    "wallColor": "#d8c49a"
+   },
+   {
+    "id": "bath",
+    "kind": "bath",
+    "x": 5.9,
+    "z": 1.2,
+    "w": 1.5,
+    "d": 3.0,
+    "floor": "tile",
+    "wall": "tile",
+    "wallColor": "#a9c7cf"
+   },
+   {
+    "id": "room2",
+    "kind": "living",
+    "x": 7.4,
+    "z": 1.2,
+    "w": 3.2,
+    "d": 4.4,
+    "floor": "parquet",
+    "wall": "wallpaper_floral",
+    "wallColor": "#d9c9a8",
+    "closed": true
+   }
+  ],
+  "doors": [
+   {
+    "a": "hall",
+    "b": "out",
+    "x": 5.2,
+    "z": 5.6,
+    "w": 0.9,
+    "open": false
+   },
+   {
+    "a": "hall",
+    "b": "room",
+    "x": 3.2,
+    "z": 4.9,
+    "w": 0.8,
+    "open": true
+   },
+   {
+    "a": "hall",
+    "b": "kitchen",
+    "x": 3.9,
+    "z": 4.2,
+    "w": 0.8,
+    "open": true
+   },
+   {
+    "a": "hall",
+    "b": "bath",
+    "x": 6.95,
+    "z": 4.2,
+    "w": 0.7,
+    "open": true
+   },
+   {
+    "a": "hall",
+    "b": "room2",
+    "x": 7.4,
+    "z": 4.9,
+    "w": 0.8,
+    "open": false
+   },
+   {
+    "a": "room",
+    "b": "balcony",
+    "x": 0.8,
+    "z": 1.2,
+    "w": 0.8,
+    "open": true
+   }
+  ],
+  "windows": [
+   {
+    "room": "room",
+    "side": "n",
+    "at": 2.1,
+    "w": 1.3,
+    "h": 1.4,
+    "sill": 0.85,
+    "balcony": true
+   },
+   {
+    "room": "kitchen",
+    "side": "n",
+    "at": 1.35,
+    "w": 1.4,
+    "h": 1.4,
+    "sill": 0.85,
+    "balcony": false
+   },
+   {
+    "room": "balcony",
+    "side": "n",
+    "at": 1.6,
+    "w": 3.0,
+    "h": 1.5,
+    "sill": 1.05,
+    "balcony": false
+   }
+  ],
+  "props": [
+   {
+    "t": "bed",
+    "x": 0.5,
+    "z": 4.5,
+    "rot": 180,
+    "w": 0.9,
+    "color": "#41506b"
+   },
+   {
+    "t": "desk_pc",
+    "x": 2.2,
+    "z": 1.7,
+    "rot": 0,
+    "color": "#6b5138"
+   },
+   {
+    "t": "chair",
+    "x": 2.2,
+    "z": 2.2,
+    "rot": 180,
+    "color": "#2b2b2f"
+   },
+   {
+    "t": "lamp_table",
+    "x": 2.65,
+    "z": 1.65,
+    "rot": 0,
+    "y": 0.75,
+    "color": "#c23b2e"
+   },
+   {
+    "t": "glasses",
+    "x": 1.8,
+    "z": 1.8,
+    "rot": 0,
+    "y": 0.75
+   },
+   {
+    "t": "wardrobe",
+    "x": 2.85,
+    "z": 3.6,
+    "rot": 270,
+    "color": "#8a6a45"
+   },
+   {
+    "t": "bookshelf",
+    "x": 1.6,
+    "z": 5.4,
+    "rot": 180,
+    "color": "#7c5b3b"
+   },
+   {
+    "t": "chair",
+    "x": 0.32,
+    "z": 2.95,
+    "rot": 90,
+    "color": "#7c5b3b"
+   },
+   {
+    "t": "carpet",
+    "x": 1.65,
+    "z": 3.4,
+    "rot": 0,
+    "w": 1.4,
+    "d": 2.0,
+    "color": "#5d3a3a"
+   },
+   {
+    "t": "poster",
+    "x": 0.06,
+    "z": 3.9,
+    "rot": 90,
+    "color": "#d9b23a"
+   },
+   {
+    "t": "poster",
+    "x": 0.06,
+    "z": 2.2,
+    "rot": 90,
+    "color": "#39607a"
+   },
+   {
+    "t": "radiator",
+    "x": 2.2,
+    "z": 1.3,
+    "rot": 0
+   },
+   {
+    "t": "curtains",
+    "x": 2.1,
+    "z": 1.3,
+    "rot": 0,
+    "w": 1.8,
+    "color": "#5b6a55"
+   },
+   {
+    "t": "chandelier",
+    "x": 1.6,
+    "z": 3.4,
+    "rot": 0
+   },
+   {
+    "t": "kitchen_set",
+    "x": 5.55,
+    "z": 2.0,
+    "rot": 270,
+    "w": 1.5,
+    "color": "#c9b48a"
+   },
+   {
+    "t": "stove",
+    "x": 5.55,
+    "z": 3.02,
+    "rot": 270
+   },
+   {
+    "t": "fridge",
+    "x": 5.54,
+    "z": 3.6,
+    "rot": 270,
+    "color": "#eceae2"
+   },
+   {
+    "t": "table",
+    "x": 3.6,
+    "z": 2.65,
+    "rot": 90,
+    "w": 1.0,
+    "color": "#b98f5e"
+   },
+   {
+    "t": "stool",
+    "x": 4.1,
+    "z": 2.4,
+    "rot": 270
+   },
+   {
+    "t": "stool",
+    "x": 4.1,
+    "z": 2.95,
+    "rot": 270
+   },
+   {
+    "t": "chair",
+    "x": 3.6,
+    "z": 1.98,
+    "rot": 0,
+    "color": "#8c6a43"
+   },
+   {
+    "t": "radiator",
+    "x": 4.6,
+    "z": 1.3,
+    "rot": 0
+   },
+   {
+    "t": "curtains",
+    "x": 4.5,
+    "z": 1.3,
+    "rot": 0,
+    "w": 1.8,
+    "color": "#d8c7a0"
+   },
+   {
+    "t": "kettle",
+    "x": 5.6,
+    "z": 2.95,
+    "rot": 270,
+    "y": 0.85
+   },
+   {
+    "t": "glasses",
+    "x": 3.6,
+    "z": 2.7,
+    "rot": 90,
+    "y": 0.75
+   },
+   {
+    "t": "poster",
+    "x": 3.26,
+    "z": 2.65,
+    "rot": 90,
+    "s": 0.7,
+    "color": "#cfd8dc"
+   },
+   {
+    "t": "bathtub",
+    "x": 6.3,
+    "z": 2.1,
+    "rot": 90
+   },
+   {
+    "t": "toilet",
+    "x": 6.275,
+    "z": 3.4,
+    "rot": 90
+   },
+   {
+    "t": "sink",
+    "x": 7.05,
+    "z": 1.46,
+    "rot": 0
+   },
+   {
+    "t": "coat_rack",
+    "x": 5.25,
+    "z": 4.4,
+    "rot": 0
+   },
+   {
+    "t": "shoes_pile",
+    "x": 6.3,
+    "z": 5.35,
+    "rot": 180,
+    "w": 0.8,
+    "d": 0.4
+   },
+   {
+    "t": "mirror",
+    "x": 4.3,
+    "z": 5.53,
+    "rot": 180
+   },
+   {
+    "t": "bike",
+    "x": 2.25,
+    "z": 0.3,
+    "rot": 90,
+    "color": "#3a5f8a"
+   }
+  ],
+  "spots": {
+   "bed": {
+    "x": 1.35,
+    "z": 4.4,
+    "rot": 270,
+    "seats": [
+     {
+      "x": 0.72,
+      "z": 4.0,
+      "rot": 90,
+      "on": "bed"
+     },
+     {
+      "x": 0.5,
+      "z": 4.5,
+      "rot": 180,
+      "on": "bed",
+      "pose": "lie"
+     }
+    ]
+   },
+   "desk": {
+    "x": 1.5,
+    "z": 2.5,
+    "rot": 135,
+    "seats": [
+     {
+      "x": 2.2,
+      "z": 2.2,
+      "rot": 180,
+      "on": "chair"
+     }
+    ]
+   },
+   "kitchen_table": {
+    "x": 4.75,
+    "z": 2.65,
+    "rot": 270,
+    "stand": [
+     {
+      "x": 4.7,
+      "z": 1.9,
+      "rot": 235
+     }
+    ],
+    "seats": [
+     {
+      "x": 4.1,
+      "z": 2.4,
+      "rot": 270,
+      "on": "stool"
+     },
+     {
+      "x": 4.1,
+      "z": 2.95,
+      "rot": 270,
+      "on": "stool"
+     },
+     {
+      "x": 3.6,
+      "z": 1.98,
+      "rot": 0,
+      "on": "chair"
+     }
+    ]
+   },
+   "hallway": {
+    "x": 4.25,
+    "z": 5.28,
+    "rot": 98
+   },
+   "balcony": {
+    "x": 0.9,
+    "z": 0.5,
+    "rot": 180
+   }
+  },
+  "entry": {
+   "x": 5.2,
+   "z": 5.15,
+   "rot": 180
+  }
+ },
+ "flat_kitchen": {
+  "name": "Кухонная вписка",
+  "height": 2.64,
+  "light": {
+   "mood": "warm",
+   "color": "#ffd08a",
+   "intensity": 1.0
+  },
+  "rooms": [
+   {
+    "id": "hall",
+    "kind": "hall",
+    "x": 1.7,
+    "z": 0,
+    "w": 4.7,
+    "d": 1.5,
+    "floor": "linoleum",
+    "wall": "wallpaper_stripes",
+    "wallColor": "#cdb98d"
+   },
+   {
+    "id": "corr",
+    "kind": "hall",
+    "x": 1.7,
+    "z": 1.5,
+    "w": 1.1,
+    "d": 2.4,
+    "floor": "linoleum",
+    "wall": "wallpaper_stripes",
+    "wallColor": "#cdb98d"
+   },
+   {
+    "id": "wc",
+    "kind": "bath",
+    "x": 0,
+    "z": 1.2,
+    "w": 1.7,
+    "d": 1.0,
+    "floor": "tile",
+    "wall": "tile",
+    "wallColor": "#b7c9b0",
+    "closed": true
+   },
+   {
+    "id": "bath",
+    "kind": "bath",
+    "x": 0,
+    "z": 2.2,
+    "w": 1.7,
+    "d": 1.7,
+    "floor": "tile",
+    "wall": "tile",
+    "wallColor": "#b7c9b0",
+    "closed": true
+   },
+   {
+    "id": "kitchen",
+    "kind": "kitchen",
+    "x": 0,
+    "z": 3.9,
+    "w": 2.8,
+    "d": 3.0,
+    "floor": "linoleum",
+    "wall": "tile",
+    "wallColor": "#dfe3d3"
+   },
+   {
+    "id": "living",
+    "kind": "living",
+    "x": 2.8,
+    "z": 1.5,
+    "w": 3.6,
+    "d": 5.4,
+    "floor": "parquet",
+    "wall": "wallpaper_floral",
+    "wallColor": "#c9a97b"
+   },
+   {
+    "id": "bedroom",
+    "kind": "bed",
+    "x": 6.4,
+    "z": 0,
+    "w": 2.9,
+    "d": 4.4,
+    "floor": "parquet",
+    "wall": "wallpaper_floral",
+    "wallColor": "#bfae9a",
+    "closed": true
+   },
+   {
+    "id": "balcony",
+    "kind": "loggia",
+    "x": 2.8,
+    "z": 6.9,
+    "w": 3.6,
+    "d": 1.2,
+    "floor": "concrete",
+    "wall": "paint",
+    "wallColor": "#a8b5a2"
+   }
+  ],
+  "doors": [
+   {
+    "a": "hall",
+    "b": "out",
+    "x": 3.4,
+    "z": 0,
+    "w": 0.9,
+    "open": false
+   },
+   {
+    "a": "hall",
+    "b": "corr",
+    "x": 2.25,
+    "z": 1.5,
+    "w": 1.0,
+    "open": true
+   },
+   {
+    "a": "corr",
+    "b": "kitchen",
+    "x": 2.25,
+    "z": 3.9,
+    "w": 0.8,
+    "open": true
+   },
+   {
+    "a": "corr",
+    "b": "wc",
+    "x": 1.7,
+    "z": 1.85,
+    "w": 0.6,
+    "open": false
+   },
+   {
+    "a": "corr",
+    "b": "bath",
+    "x": 1.7,
+    "z": 3.0,
+    "w": 0.6,
+    "open": false
+   },
+   {
+    "a": "hall",
+    "b": "living",
+    "x": 4.6,
+    "z": 1.5,
+    "w": 1.2,
+    "open": true
+   },
+   {
+    "a": "hall",
+    "b": "bedroom",
+    "x": 6.4,
+    "z": 0.75,
+    "w": 0.8,
+    "open": false
+   },
+   {
+    "a": "living",
+    "b": "balcony",
+    "x": 3.9,
+    "z": 6.9,
+    "w": 0.8,
+    "open": true
+   }
+  ],
+  "windows": [
+   {
+    "room": "kitchen",
+    "side": "s",
+    "at": 1.4,
+    "w": 1.4,
+    "h": 1.4,
+    "sill": 0.85,
+    "balcony": false
+   },
+   {
+    "room": "living",
+    "side": "s",
+    "at": 2.4,
+    "w": 1.4,
+    "h": 1.4,
+    "sill": 0.85,
+    "balcony": true
+   },
+   {
+    "room": "balcony",
+    "side": "s",
+    "at": 1.8,
+    "w": 3.4,
+    "h": 1.5,
+    "sill": 1.05,
+    "balcony": false
+   }
+  ],
+  "props": [
+   {
+    "t": "coat_rack",
+    "x": 5.4,
+    "z": 0.2,
+    "rot": 0,
+    "w": 1.4
+   },
+   {
+    "t": "shoes_pile",
+    "x": 4.55,
+    "z": 0.3,
+    "rot": 0,
+    "w": 0.7
+   },
+   {
+    "t": "mirror",
+    "x": 3.4,
+    "z": 1.43,
+    "rot": 180
+   },
+   {
+    "t": "poster",
+    "x": 2.74,
+    "z": 2.7,
+    "rot": 270,
+    "s": 0.8,
+    "color": "#c79a5b"
+   },
+   {
+    "t": "fridge",
+    "x": 0.36,
+    "z": 4.3,
+    "rot": 90,
+    "color": "#f0ead8"
+   },
+   {
+    "t": "kitchen_set",
+    "x": 0.35,
+    "z": 5.25,
+    "rot": 90,
+    "w": 1.2,
+    "color": "#9fb58c"
+   },
+   {
+    "t": "stove",
+    "x": 0.35,
+    "z": 6.12,
+    "rot": 90
+   },
+   {
+    "t": "table",
+    "x": 2.4,
+    "z": 5.6,
+    "rot": 270,
+    "color": "#caa26a"
+   },
+   {
+    "t": "stool",
+    "x": 1.95,
+    "z": 5.3,
+    "rot": 90
+   },
+   {
+    "t": "stool",
+    "x": 1.95,
+    "z": 5.9,
+    "rot": 90
+   },
+   {
+    "t": "chair",
+    "x": 2.5,
+    "z": 4.87,
+    "rot": 0,
+    "color": "#8a5a33"
+   },
+   {
+    "t": "chair",
+    "x": 2.4,
+    "z": 6.33,
+    "rot": 180,
+    "color": "#8a5a33"
+   },
+   {
+    "t": "bottles",
+    "x": 2.55,
+    "z": 5.55,
+    "rot": 0,
+    "y": 0.75
+   },
+   {
+    "t": "salad",
+    "x": 2.35,
+    "z": 5.25,
+    "rot": 0,
+    "y": 0.75
+   },
+   {
+    "t": "glasses",
+    "x": 2.25,
+    "z": 5.65,
+    "rot": 90,
+    "y": 0.75
+   },
+   {
+    "t": "ashtray",
+    "x": 2.5,
+    "z": 5.95,
+    "rot": 0,
+    "y": 0.75
+   },
+   {
+    "t": "kettle",
+    "x": 0.3,
+    "z": 6.2,
+    "rot": 90,
+    "y": 0.85
+   },
+   {
+    "t": "glasses",
+    "x": 0.4,
+    "z": 4.85,
+    "rot": 90,
+    "y": 0.85
+   },
+   {
+    "t": "bottles",
+    "x": 0.25,
+    "z": 6.6,
+    "rot": 90,
+    "y": 0
+   },
+   {
+    "t": "poster",
+    "x": 2.74,
+    "z": 5.45,
+    "rot": 270,
+    "s": 0.7,
+    "color": "#e0d2a8"
+   },
+   {
+    "t": "radiator",
+    "x": 1.4,
+    "z": 6.8,
+    "rot": 180
+   },
+   {
+    "t": "curtains",
+    "x": 1.4,
+    "z": 6.8,
+    "rot": 180,
+    "w": 1.8,
+    "color": "#e7d9b0"
+   },
+   {
+    "t": "chandelier",
+    "x": 1.4,
+    "z": 5.4,
+    "rot": 0,
+    "s": 0.7
+   },
+   {
+    "t": "wall_unit",
+    "x": 3.075,
+    "z": 4.2,
+    "rot": 90,
+    "color": "#6a4326"
+   },
+   {
+    "t": "tv_old",
+    "x": 3.08,
+    "z": 4.2,
+    "rot": 90,
+    "y": 0.75
+   },
+   {
+    "t": "sofa",
+    "x": 5.9,
+    "z": 4.2,
+    "rot": 270,
+    "color": "#7a4a3a"
+   },
+   {
+    "t": "carpet_wall",
+    "x": 6.33,
+    "z": 4.2,
+    "rot": 270,
+    "w": 2.2,
+    "color": "#8b2f2a"
+   },
+   {
+    "t": "carpet",
+    "x": 4.5,
+    "z": 4.3,
+    "rot": 0,
+    "w": 2.2,
+    "d": 3.0,
+    "color": "#7d3b33"
+   },
+   {
+    "t": "coffee_table",
+    "x": 4.9,
+    "z": 4.2,
+    "rot": 270,
+    "color": "#5d3c22"
+   },
+   {
+    "t": "bottles",
+    "x": 4.9,
+    "z": 3.95,
+    "rot": 0,
+    "y": 0.45
+   },
+   {
+    "t": "glasses",
+    "x": 4.85,
+    "z": 4.45,
+    "rot": 90,
+    "y": 0.45
+   },
+   {
+    "t": "armchair",
+    "x": 5.85,
+    "z": 6.2,
+    "rot": 270,
+    "color": "#7a4a3a"
+   },
+   {
+    "t": "floor_lamp",
+    "x": 6.15,
+    "z": 5.5,
+    "rot": 0
+   },
+   {
+    "t": "bookshelf",
+    "x": 6.2,
+    "z": 2.1,
+    "rot": 270,
+    "color": "#6a4326"
+   },
+   {
+    "t": "guitar",
+    "x": 6.25,
+    "z": 2.85,
+    "rot": 270
+   },
+   {
+    "t": "plant",
+    "x": 3.1,
+    "z": 6.3,
+    "rot": 0
+   },
+   {
+    "t": "bottles",
+    "x": 5.55,
+    "z": 5.45,
+    "rot": 30,
+    "y": 0
+   },
+   {
+    "t": "pizza",
+    "x": 5.0,
+    "z": 5.75,
+    "rot": 15,
+    "y": 0
+   },
+   {
+    "t": "chandelier",
+    "x": 4.6,
+    "z": 4.2,
+    "rot": 0
+   },
+   {
+    "t": "radiator",
+    "x": 5.3,
+    "z": 6.8,
+    "rot": 180
+   },
+   {
+    "t": "curtains",
+    "x": 5.3,
+    "z": 6.8,
+    "rot": 180,
+    "w": 1.8,
+    "color": "#a88a55"
+   },
+   {
+    "t": "boxes",
+    "x": 6.05,
+    "z": 7.3,
+    "rot": 180
+   },
+   {
+    "t": "ashtray",
+    "x": 6.0,
+    "z": 7.3,
+    "rot": 0,
+    "y": 0.7
+   }
+  ],
+  "spots": {
+   "hallway": {
+    "x": 5.3,
+    "z": 1.2,
+    "rot": 248,
+    "stand": [
+     {
+      "x": 2.3,
+      "z": 0.75,
+      "rot": 110
+     }
+    ]
+   },
+   "kitchen_table": {
+    "x": 0.9,
+    "z": 4.95,
+    "rot": 90,
+    "seats": [
+     {
+      "x": 1.95,
+      "z": 5.3,
+      "rot": 90,
+      "on": "stool"
+     },
+     {
+      "x": 1.95,
+      "z": 5.9,
+      "rot": 90,
+      "on": "stool"
+     },
+     {
+      "x": 2.5,
+      "z": 4.87,
+      "rot": 0,
+      "on": "chair"
+     },
+     {
+      "x": 2.4,
+      "z": 6.33,
+      "rot": 180,
+      "on": "chair"
+     }
+    ]
+   },
+   "kitchen_window": {
+    "x": 1.35,
+    "z": 6.45,
+    "rot": 180
+   },
+   "sofa": {
+    "x": 5.35,
+    "z": 2.75,
+    "rot": 0,
+    "seats": [
+     {
+      "x": 5.85,
+      "z": 3.55,
+      "rot": 270,
+      "on": "sofa"
+     },
+     {
+      "x": 5.85,
+      "z": 4.2,
+      "rot": 270,
+      "on": "sofa"
+     },
+     {
+      "x": 5.85,
+      "z": 4.85,
+      "rot": 270,
+      "on": "sofa"
+     },
+     {
+      "x": 5.85,
+      "z": 6.2,
+      "rot": 270,
+      "on": "armchair"
+     }
+    ]
+   },
+   "carpet": {
+    "x": 3.95,
+    "z": 2.6,
+    "rot": 0,
+    "seats": [
+     {
+      "x": 4.1,
+      "z": 3.3,
+      "rot": 0,
+      "on": "carpet"
+     },
+     {
+      "x": 4.15,
+      "z": 5.2,
+      "rot": 180,
+      "on": "carpet"
+     },
+     {
+      "x": 4.9,
+      "z": 5.35,
+      "rot": 180,
+      "on": "carpet"
+     }
+    ]
+   },
+   "balcony": {
+    "x": 4.7,
+    "z": 7.5,
+    "rot": 0,
+    "stand": [
+     {
+      "x": 5.4,
+      "z": 7.45,
+      "rot": 270
+     }
+    ]
+   },
+   "crowd_1": {
+    "x": 0.9,
+    "z": 5.8,
+    "rot": 100,
+    "anim": "drink"
+   },
+   "crowd_2": {
+    "x": 5.7,
+    "z": 2.05,
+    "rot": 265,
+    "anim": "drink"
+   },
+   "crowd_3": {
+    "x": 3.4,
+    "z": 2.1,
+    "rot": 90,
+    "anim": "talk",
+    "pair": "crowd_4"
+   },
+   "crowd_4": {
+    "x": 4.25,
+    "z": 2.1,
+    "rot": 270,
+    "anim": "laugh",
+    "pair": "crowd_3"
+   },
+   "crowd_5": {
+    "x": 6.05,
+    "z": 0.85,
+    "rot": 270,
+    "anim": "phone"
+   },
+   "crowd_6": {
+    "x": 3.2,
+    "z": 7.4,
+    "rot": 90,
+    "anim": "smoke"
+   }
+  },
+  "entry": {
+   "x": 3.4,
+   "z": 0.45,
+   "rot": 0
+  }
+ },
+ "flat_birthday": {
+  "name": "День рождения",
+  "height": 2.64,
+  "light": {
+   "mood": "neon",
+   "color": "#ffb0d8",
+   "intensity": 0.9
+  },
+  "rooms": [
+   {
+    "id": "balcony",
+    "kind": "loggia",
+    "x": 0,
+    "z": 0,
+    "w": 3.8,
+    "d": 1.2,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#c7c2b4"
+   },
+   {
+    "id": "living",
+    "kind": "living",
+    "x": 0,
+    "z": 1.2,
+    "w": 3.8,
+    "d": 5.2,
+    "floor": "laminate",
+    "wall": "wallpaper_stripes",
+    "wallColor": "#d9cdb8"
+   },
+   {
+    "id": "dance",
+    "kind": "living",
+    "x": 3.8,
+    "z": 1.2,
+    "w": 3.2,
+    "d": 4.2,
+    "floor": "laminate",
+    "wall": "paint",
+    "wallColor": "#6d5a80"
+   },
+   {
+    "id": "hall",
+    "kind": "hall",
+    "x": 3.8,
+    "z": 5.4,
+    "w": 3.2,
+    "d": 1.6,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#cbb9a0"
+   },
+   {
+    "id": "corr",
+    "kind": "hall",
+    "x": 7.0,
+    "z": 4.4,
+    "w": 1.3,
+    "d": 2.6,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#cbb9a0"
+   },
+   {
+    "id": "kitchen",
+    "kind": "kitchen",
+    "x": 7.0,
+    "z": 1.2,
+    "w": 2.8,
+    "d": 3.2,
+    "floor": "tile",
+    "wall": "tile",
+    "wallColor": "#e8e2d6"
+   },
+   {
+    "id": "bath",
+    "kind": "bath",
+    "x": 8.3,
+    "z": 4.4,
+    "w": 1.5,
+    "d": 1.6,
+    "floor": "tile",
+    "wall": "tile",
+    "wallColor": "#9fc0c6",
+    "closed": true
+   },
+   {
+    "id": "wc",
+    "kind": "bath",
+    "x": 8.3,
+    "z": 6.0,
+    "w": 1.5,
+    "d": 1.0,
+    "floor": "tile",
+    "wall": "tile",
+    "wallColor": "#9fc0c6",
+    "closed": true
+   }
+  ],
+  "doors": [
+   {
+    "a": "hall",
+    "b": "out",
+    "x": 5.6,
+    "z": 7.0,
+    "w": 0.9,
+    "open": false
+   },
+   {
+    "a": "living",
+    "b": "hall",
+    "x": 3.8,
+    "z": 5.9,
+    "w": 0.8,
+    "open": true
+   },
+   {
+    "a": "dance",
+    "b": "hall",
+    "x": 4.7,
+    "z": 5.4,
+    "w": 0.8,
+    "open": true
+   },
+   {
+    "a": "living",
+    "b": "dance",
+    "x": 3.8,
+    "z": 2.6,
+    "w": 1.6,
+    "open": true
+   },
+   {
+    "a": "hall",
+    "b": "corr",
+    "x": 7.0,
+    "z": 6.2,
+    "w": 1.0,
+    "open": true
+   },
+   {
+    "a": "corr",
+    "b": "kitchen",
+    "x": 7.65,
+    "z": 4.4,
+    "w": 0.8,
+    "open": true
+   },
+   {
+    "a": "corr",
+    "b": "bath",
+    "x": 8.3,
+    "z": 5.2,
+    "w": 0.7,
+    "open": false
+   },
+   {
+    "a": "corr",
+    "b": "wc",
+    "x": 8.3,
+    "z": 6.5,
+    "w": 0.6,
+    "open": false
+   },
+   {
+    "a": "living",
+    "b": "balcony",
+    "x": 3.1,
+    "z": 1.2,
+    "w": 0.8,
+    "open": true
+   }
+  ],
+  "windows": [
+   {
+    "room": "living",
+    "side": "n",
+    "at": 1.6,
+    "w": 1.6,
+    "h": 1.4,
+    "sill": 0.85,
+    "balcony": true
+   },
+   {
+    "room": "dance",
+    "side": "n",
+    "at": 1.7,
+    "w": 1.5,
+    "h": 1.4,
+    "sill": 0.85,
+    "balcony": false
+   },
+   {
+    "room": "kitchen",
+    "side": "n",
+    "at": 1.3,
+    "w": 1.4,
+    "h": 1.4,
+    "sill": 0.85,
+    "balcony": false
+   },
+   {
+    "room": "balcony",
+    "side": "n",
+    "at": 1.9,
+    "w": 3.6,
+    "h": 1.5,
+    "sill": 1.05,
+    "balcony": false
+   }
+  ],
+  "props": [
+   {
+    "t": "sofa",
+    "x": 0.5,
+    "z": 3.9,
+    "rot": 90,
+    "color": "#8d6f56"
+   },
+   {
+    "t": "table_long",
+    "x": 1.5,
+    "z": 3.9,
+    "rot": 90,
+    "color": "#f2ece0"
+   },
+   {
+    "t": "chair",
+    "x": 1.5,
+    "z": 2.55,
+    "rot": 0,
+    "color": "#b03a4a"
+   },
+   {
+    "t": "stool",
+    "x": 1.5,
+    "z": 5.22,
+    "rot": 180
+   },
+   {
+    "t": "chair",
+    "x": 2.08,
+    "z": 3.15,
+    "rot": 270,
+    "color": "#8a6a45"
+   },
+   {
+    "t": "chair",
+    "x": 2.08,
+    "z": 3.9,
+    "rot": 270,
+    "color": "#8a6a45"
+   },
+   {
+    "t": "chair",
+    "x": 2.08,
+    "z": 4.65,
+    "rot": 270,
+    "color": "#5a5a60"
+   },
+   {
+    "t": "cake",
+    "x": 1.5,
+    "z": 3.0,
+    "rot": 0,
+    "y": 0.75
+   },
+   {
+    "t": "salad",
+    "x": 1.3,
+    "z": 3.45,
+    "rot": 0,
+    "y": 0.75,
+    "color": "#d9cf9a"
+   },
+   {
+    "t": "salad",
+    "x": 1.7,
+    "z": 4.25,
+    "rot": 0,
+    "y": 0.75,
+    "color": "#a8405a"
+   },
+   {
+    "t": "pizza",
+    "x": 1.45,
+    "z": 4.75,
+    "rot": 0,
+    "y": 0.75
+   },
+   {
+    "t": "bottles",
+    "x": 1.6,
+    "z": 3.75,
+    "rot": 90,
+    "y": 0.75
+   },
+   {
+    "t": "bottles",
+    "x": 1.3,
+    "z": 4.15,
+    "rot": 90,
+    "y": 0.75
+   },
+   {
+    "t": "glasses",
+    "x": 1.75,
+    "z": 3.3,
+    "rot": 90,
+    "y": 0.75
+   },
+   {
+    "t": "glasses",
+    "x": 1.75,
+    "z": 4.6,
+    "rot": 90,
+    "y": 0.75
+   },
+   {
+    "t": "wall_unit",
+    "x": 1.3,
+    "z": 6.125,
+    "rot": 180,
+    "w": 2.4,
+    "color": "#8a5a33"
+   },
+   {
+    "t": "carpet_wall",
+    "x": 0.07,
+    "z": 3.9,
+    "rot": 90,
+    "w": 2.2,
+    "color": "#8b2f2a"
+   },
+   {
+    "t": "tv",
+    "x": 3.71,
+    "z": 4.4,
+    "rot": 270
+   },
+   {
+    "t": "balloons",
+    "x": 0.5,
+    "z": 1.7,
+    "rot": 0,
+    "color": "#e25a6f"
+   },
+   {
+    "t": "balloons",
+    "x": 3.3,
+    "z": 5.0,
+    "rot": 0,
+    "color": "#f0b94a"
+   },
+   {
+    "t": "garland",
+    "x": 1.4,
+    "z": 1.28,
+    "rot": 0,
+    "w": 2.4,
+    "y": 2.3
+   },
+   {
+    "t": "radiator",
+    "x": 1.6,
+    "z": 1.3,
+    "rot": 0
+   },
+   {
+    "t": "curtains",
+    "x": 1.6,
+    "z": 1.3,
+    "rot": 0,
+    "w": 2.0,
+    "color": "#c9a24a"
+   },
+   {
+    "t": "chandelier",
+    "x": 1.6,
+    "z": 3.9,
+    "rot": 0
+   },
+   {
+    "t": "sofa",
+    "x": 6.5,
+    "z": 2.9,
+    "rot": 270,
+    "color": "#4b5d73"
+   },
+   {
+    "t": "disco_ball",
+    "x": 4.9,
+    "z": 3.1,
+    "rot": 0
+   },
+   {
+    "t": "speaker",
+    "x": 4.1,
+    "z": 1.5,
+    "rot": 45
+   },
+   {
+    "t": "speaker",
+    "x": 6.7,
+    "z": 1.5,
+    "rot": 315
+   },
+   {
+    "t": "wardrobe",
+    "x": 6.3,
+    "z": 5.05,
+    "rot": 180,
+    "color": "#7c5b3b"
+   },
+   {
+    "t": "garland",
+    "x": 6.92,
+    "z": 2.9,
+    "rot": 270,
+    "w": 3.0
+   },
+   {
+    "t": "garland",
+    "x": 3.88,
+    "z": 4.4,
+    "rot": 90,
+    "w": 1.6
+   },
+   {
+    "t": "balloons",
+    "x": 4.2,
+    "z": 4.9,
+    "rot": 0,
+    "color": "#7ac0d8"
+   },
+   {
+    "t": "radiator",
+    "x": 5.5,
+    "z": 1.3,
+    "rot": 0
+   },
+   {
+    "t": "curtains",
+    "x": 5.5,
+    "z": 1.3,
+    "rot": 0,
+    "w": 1.9,
+    "color": "#50406a"
+   },
+   {
+    "t": "bottles",
+    "x": 6.7,
+    "z": 4.15,
+    "rot": 90,
+    "y": 0
+   },
+   {
+    "t": "coat_rack",
+    "x": 4.55,
+    "z": 6.8,
+    "rot": 180,
+    "w": 1.2
+   },
+   {
+    "t": "shoes_pile",
+    "x": 5.92,
+    "z": 5.7,
+    "rot": 0,
+    "w": 1.0,
+    "d": 0.5
+   },
+   {
+    "t": "mirror",
+    "x": 5.45,
+    "z": 5.47,
+    "rot": 0
+   },
+   {
+    "t": "poster",
+    "x": 7.06,
+    "z": 5.0,
+    "rot": 90,
+    "s": 0.8,
+    "color": "#d9b23a"
+   },
+   {
+    "t": "kitchen_set",
+    "x": 9.45,
+    "z": 2.2,
+    "rot": 270,
+    "w": 1.8,
+    "color": "#d7dbd6"
+   },
+   {
+    "t": "stove",
+    "x": 9.45,
+    "z": 3.4,
+    "rot": 270
+   },
+   {
+    "t": "fridge",
+    "x": 9.44,
+    "z": 4.02,
+    "rot": 270,
+    "color": "#d5d8da"
+   },
+   {
+    "t": "table",
+    "x": 7.6,
+    "z": 1.72,
+    "rot": 0,
+    "w": 1.0,
+    "d": 0.6,
+    "color": "#b98f5e"
+   },
+   {
+    "t": "stool",
+    "x": 7.35,
+    "z": 2.15,
+    "rot": 180
+   },
+   {
+    "t": "stool",
+    "x": 7.9,
+    "z": 2.15,
+    "rot": 180
+   },
+   {
+    "t": "salad",
+    "x": 7.3,
+    "z": 1.65,
+    "rot": 0,
+    "y": 0.75
+   },
+   {
+    "t": "bottles",
+    "x": 7.85,
+    "z": 1.6,
+    "rot": 0,
+    "y": 0.75
+   },
+   {
+    "t": "glasses",
+    "x": 9.4,
+    "z": 1.6,
+    "rot": 270,
+    "y": 0.85
+   },
+   {
+    "t": "pizza",
+    "x": 9.4,
+    "z": 2.8,
+    "rot": 270,
+    "y": 0.85
+   },
+   {
+    "t": "kettle",
+    "x": 9.5,
+    "z": 3.4,
+    "rot": 270,
+    "y": 0.85
+   },
+   {
+    "t": "radiator",
+    "x": 8.3,
+    "z": 1.3,
+    "rot": 0
+   },
+   {
+    "t": "curtains",
+    "x": 8.3,
+    "z": 1.3,
+    "rot": 0,
+    "w": 1.8,
+    "color": "#e8d9b0"
+   },
+   {
+    "t": "boxes",
+    "x": 0.35,
+    "z": 0.5,
+    "rot": 90
+   },
+   {
+    "t": "ashtray",
+    "x": 0.35,
+    "z": 0.5,
+    "rot": 0,
+    "y": 0.7
+   }
+  ],
+  "spots": {
+   "hallway": {
+    "x": 6.7,
+    "z": 5.72,
+    "rot": 308
+   },
+   "table_head": {
+    "x": 2.3,
+    "z": 2.1,
+    "rot": 315,
+    "seats": [
+     {
+      "x": 1.5,
+      "z": 2.55,
+      "rot": 0,
+      "on": "chair"
+     },
+     {
+      "x": 1.5,
+      "z": 5.22,
+      "rot": 180,
+      "on": "stool"
+     }
+    ]
+   },
+   "table_side": {
+    "x": 2.85,
+    "z": 3.9,
+    "rot": 270,
+    "seats": [
+     {
+      "x": 2.08,
+      "z": 3.15,
+      "rot": 270,
+      "on": "chair"
+     },
+     {
+      "x": 2.08,
+      "z": 3.9,
+      "rot": 270,
+      "on": "chair"
+     },
+     {
+      "x": 2.08,
+      "z": 4.65,
+      "rot": 270,
+      "on": "chair"
+     },
+     {
+      "x": 0.55,
+      "z": 3.3,
+      "rot": 90,
+      "on": "sofa",
+      "npc": true
+     },
+     {
+      "x": 0.55,
+      "z": 3.9,
+      "rot": 90,
+      "on": "sofa",
+      "npc": true
+     },
+     {
+      "x": 0.55,
+      "z": 4.5,
+      "rot": 90,
+      "on": "sofa",
+      "npc": true
+     }
+    ]
+   },
+   "dance_floor": {
+    "x": 4.9,
+    "z": 3.0,
+    "rot": 0
+   },
+   "sofa": {
+    "x": 5.75,
+    "z": 3.6,
+    "rot": 90,
+    "seats": [
+     {
+      "x": 6.45,
+      "z": 2.3,
+      "rot": 270,
+      "on": "sofa"
+     },
+     {
+      "x": 6.45,
+      "z": 2.9,
+      "rot": 270,
+      "on": "sofa"
+     },
+     {
+      "x": 6.45,
+      "z": 3.5,
+      "rot": 270,
+      "on": "sofa"
+     }
+    ]
+   },
+   "kitchen": {
+    "x": 8.6,
+    "z": 3.0,
+    "rot": 270,
+    "stand": [
+     {
+      "x": 8.6,
+      "z": 3.75,
+      "rot": 225
+     },
+     {
+      "x": 8.85,
+      "z": 2.3,
+      "rot": 225
+     }
+    ],
+    "seats": [
+     {
+      "x": 7.35,
+      "z": 2.15,
+      "rot": 180,
+      "on": "stool"
+     },
+     {
+      "x": 7.9,
+      "z": 2.15,
+      "rot": 180,
+      "on": "stool"
+     }
+    ]
+   },
+   "bathroom_door": {
+    "x": 7.4,
+    "z": 5.2,
+    "rot": 90,
+    "stand": [
+     {
+      "x": 7.4,
+      "z": 5.85,
+      "rot": 30
+     }
+    ]
+   },
+   "balcony": {
+    "x": 2.6,
+    "z": 0.5,
+    "rot": 180,
+    "stand": [
+     {
+      "x": 2,
+      "z": 0.5,
+      "rot": 90
+     }
+    ]
+   },
+   "crowd_1": {
+    "x": 4.3,
+    "z": 2.3,
+    "rot": 90,
+    "anim": "dance1",
+    "pair": "crowd_2"
+   },
+   "crowd_2": {
+    "x": 5.2,
+    "z": 2.3,
+    "rot": 270,
+    "anim": "dance2",
+    "pair": "crowd_1"
+   },
+   "crowd_3": {
+    "x": 4.3,
+    "z": 4.0,
+    "rot": 90,
+    "anim": "dance2",
+    "pair": "crowd_4"
+   },
+   "crowd_4": {
+    "x": 5.15,
+    "z": 4.0,
+    "rot": 270,
+    "anim": "dance1",
+    "pair": "crowd_3"
+   },
+   "crowd_5": {
+    "x": 7.35,
+    "z": 2.75,
+    "rot": 0,
+    "anim": "talk",
+    "pair": "crowd_6"
+   },
+   "crowd_6": {
+    "x": 7.35,
+    "z": 3.55,
+    "rot": 180,
+    "anim": "laugh",
+    "pair": "crowd_5"
+   },
+   "crowd_7": {
+    "x": 1.4,
+    "z": 0.55,
+    "rot": 180,
+    "anim": "smoke"
+   },
+   "crowd_8": {
+    "x": 0.55,
+    "z": 2.1,
+    "rot": 45,
+    "anim": "drink"
+   }
+  },
+  "entry": {
+   "x": 5.6,
+   "z": 6.55,
+   "rot": 180
+  }
+ },
+ "flat_art": {
+  "name": "Квартира художницы",
+  "height": 2.64,
+  "light": {
+   "mood": "dim",
+   "color": "#ffc98f",
+   "intensity": 0.75
+  },
+  "rooms": [
+   {
+    "id": "balcony",
+    "kind": "loggia",
+    "x": 0,
+    "z": 0,
+    "w": 1.2,
+    "d": 3.6,
+    "floor": "concrete",
+    "wall": "paint",
+    "wallColor": "#b8a79a"
+   },
+   {
+    "id": "living",
+    "kind": "living",
+    "x": 1.2,
+    "z": 0,
+    "w": 5.4,
+    "d": 3.6,
+    "floor": "parquet",
+    "wall": "plaster",
+    "wallColor": "#e3dcd0"
+   },
+   {
+    "id": "kitchen",
+    "kind": "kitchen",
+    "x": 1.2,
+    "z": 3.6,
+    "w": 2.9,
+    "d": 3.0,
+    "floor": "linoleum",
+    "wall": "paint",
+    "wallColor": "#7f9a8a"
+   },
+   {
+    "id": "hall",
+    "kind": "hall",
+    "x": 4.1,
+    "z": 3.6,
+    "w": 2.5,
+    "d": 1.4,
+    "floor": "linoleum",
+    "wall": "paint",
+    "wallColor": "#c98d6a"
+   },
+   {
+    "id": "bath",
+    "kind": "bath",
+    "x": 4.1,
+    "z": 5.0,
+    "w": 2.5,
+    "d": 1.6,
+    "floor": "tile",
+    "wall": "tile",
+    "wallColor": "#d5c9b8"
+   }
+  ],
+  "doors": [
+   {
+    "a": "hall",
+    "b": "out",
+    "x": 6.6,
+    "z": 4.3,
+    "w": 0.9,
+    "open": false
+   },
+   {
+    "a": "hall",
+    "b": "living",
+    "x": 5.1,
+    "z": 3.6,
+    "w": 0.8,
+    "open": true
+   },
+   {
+    "a": "hall",
+    "b": "kitchen",
+    "x": 4.1,
+    "z": 4.3,
+    "w": 0.8,
+    "open": true
+   },
+   {
+    "a": "hall",
+    "b": "bath",
+    "x": 4.75,
+    "z": 5.0,
+    "w": 0.7,
+    "open": true
+   },
+   {
+    "a": "living",
+    "b": "balcony",
+    "x": 1.2,
+    "z": 2.8,
+    "w": 0.8,
+    "open": true
+   }
+  ],
+  "windows": [
+   {
+    "room": "living",
+    "side": "w",
+    "at": 1.3,
+    "w": 1.5,
+    "h": 1.4,
+    "sill": 0.85,
+    "balcony": true
+   },
+   {
+    "room": "kitchen",
+    "side": "w",
+    "at": 1.4,
+    "w": 1.3,
+    "h": 1.4,
+    "sill": 0.85,
+    "balcony": false
+   },
+   {
+    "room": "balcony",
+    "side": "w",
+    "at": 1.8,
+    "w": 3.4,
+    "h": 1.5,
+    "sill": 1.05,
+    "balcony": false
+   }
+  ],
+  "props": [
+   {
+    "t": "easel",
+    "x": 2.2,
+    "z": 0.5,
+    "rot": 0,
+    "color": "#e8e1d2"
+   },
+   {
+    "t": "stool",
+    "x": 2.95,
+    "z": 1.1,
+    "rot": 270
+   },
+   {
+    "t": "glasses",
+    "x": 2.95,
+    "z": 1.1,
+    "rot": 0,
+    "y": 0.45
+   },
+   {
+    "t": "canvas_pile",
+    "x": 3.3,
+    "z": 0.225,
+    "rot": 0
+   },
+   {
+    "t": "bookshelf",
+    "x": 4.18,
+    "z": 0.2,
+    "rot": 0,
+    "color": "#8a6a45"
+   },
+   {
+    "t": "mattress",
+    "x": 5.57,
+    "z": 0.8,
+    "rot": 270,
+    "color": "#b9824f"
+   },
+   {
+    "t": "cat",
+    "x": 6.2,
+    "z": 1.2,
+    "rot": 200,
+    "y": 0.2,
+    "color": "#3a3532"
+   },
+   {
+    "t": "canvas_pile",
+    "x": 2.6,
+    "z": 3.375,
+    "rot": 180
+   },
+   {
+    "t": "canvas_pile",
+    "x": 3.75,
+    "z": 3.375,
+    "rot": 180
+   },
+   {
+    "t": "armchair",
+    "x": 6.1,
+    "z": 3.1,
+    "rot": 270,
+    "color": "#5f6f52"
+   },
+   {
+    "t": "stool",
+    "x": 5.75,
+    "z": 2.2,
+    "rot": 240
+   },
+   {
+    "t": "guitar",
+    "x": 6.43,
+    "z": 2.4,
+    "rot": 270
+   },
+   {
+    "t": "floor_lamp",
+    "x": 6.35,
+    "z": 1.8,
+    "rot": 0
+   },
+   {
+    "t": "carpet",
+    "x": 3.9,
+    "z": 2.0,
+    "rot": 0,
+    "w": 2.2,
+    "d": 1.6,
+    "color": "#4c5f66"
+   },
+   {
+    "t": "boxes",
+    "x": 3.95,
+    "z": 2.0,
+    "rot": 0,
+    "s": 0.9
+   },
+   {
+    "t": "bottles",
+    "x": 3.95,
+    "z": 1.89,
+    "rot": 0,
+    "y": 0.63
+   },
+   {
+    "t": "glasses",
+    "x": 3.95,
+    "z": 2.11,
+    "rot": 0,
+    "y": 0.63
+   },
+   {
+    "t": "garland",
+    "x": 5.5,
+    "z": 0.08,
+    "rot": 0,
+    "w": 2.0,
+    "y": 1.9
+   },
+   {
+    "t": "poster",
+    "x": 6.53,
+    "z": 0.8,
+    "rot": 270,
+    "color": "#b5533c"
+   },
+   {
+    "t": "poster",
+    "x": 3.2,
+    "z": 0.06,
+    "rot": 0,
+    "color": "#d9b23a"
+   },
+   {
+    "t": "radiator",
+    "x": 1.3,
+    "z": 1.3,
+    "rot": 90
+   },
+   {
+    "t": "bottles",
+    "x": 4.5,
+    "z": 3.4,
+    "rot": 0,
+    "y": 0
+   },
+   {
+    "t": "kitchen_set",
+    "x": 2.05,
+    "z": 6.25,
+    "rot": 180,
+    "w": 1.5,
+    "color": "#d2a24c"
+   },
+   {
+    "t": "stove",
+    "x": 3.07,
+    "z": 6.25,
+    "rot": 180
+   },
+   {
+    "t": "fridge",
+    "x": 3.7,
+    "z": 6.24,
+    "rot": 180,
+    "color": "#7fb3b0"
+   },
+   {
+    "t": "table",
+    "x": 1.6,
+    "z": 4.6,
+    "rot": 90,
+    "color": "#a87a4a"
+   },
+   {
+    "t": "stool",
+    "x": 2.08,
+    "z": 4.32,
+    "rot": 270
+   },
+   {
+    "t": "stool",
+    "x": 2.08,
+    "z": 4.92,
+    "rot": 270
+   },
+   {
+    "t": "chair",
+    "x": 1.6,
+    "z": 3.89,
+    "rot": 0,
+    "color": "#6a4326"
+   },
+   {
+    "t": "pizza",
+    "x": 1.6,
+    "z": 4.35,
+    "rot": 0,
+    "y": 0.75
+   },
+   {
+    "t": "bottles",
+    "x": 1.5,
+    "z": 4.75,
+    "rot": 90,
+    "y": 0.75
+   },
+   {
+    "t": "glasses",
+    "x": 1.75,
+    "z": 4.8,
+    "rot": 90,
+    "y": 0.75
+   },
+   {
+    "t": "kettle",
+    "x": 3.1,
+    "z": 6.3,
+    "rot": 180,
+    "y": 0.85
+   },
+   {
+    "t": "radiator",
+    "x": 1.3,
+    "z": 5.5,
+    "rot": 90,
+    "w": 0.6
+   },
+   {
+    "t": "chandelier",
+    "x": 2.6,
+    "z": 5.0,
+    "rot": 0,
+    "s": 0.7
+   },
+   {
+    "t": "coat_rack",
+    "x": 5.67,
+    "z": 4.8,
+    "rot": 180
+   },
+   {
+    "t": "shoes_pile",
+    "x": 6.0,
+    "z": 3.87,
+    "rot": 0,
+    "w": 0.8,
+    "d": 0.4
+   },
+   {
+    "t": "mirror",
+    "x": 4.35,
+    "z": 3.67,
+    "rot": 0,
+    "s": 0.7
+   },
+   {
+    "t": "bathtub",
+    "x": 5.68,
+    "z": 6.2,
+    "rot": 180
+   },
+   {
+    "t": "toilet",
+    "x": 4.4,
+    "z": 6.225,
+    "rot": 180
+   },
+   {
+    "t": "sink",
+    "x": 6.2,
+    "z": 5.26,
+    "rot": 0
+   },
+   {
+    "t": "washer",
+    "x": 5.55,
+    "z": 5.275,
+    "rot": 0
+   },
+   {
+    "t": "canvas_pile",
+    "x": 0.24,
+    "z": 0.7,
+    "rot": 90,
+    "s": 0.9
+   },
+   {
+    "t": "plant",
+    "x": 0.4,
+    "z": 3.3,
+    "rot": 0
+   }
+  ],
+  "spots": {
+   "hallway": {
+    "x": 4.95,
+    "z": 4.7,
+    "rot": 109
+   },
+   "easel": {
+    "x": 2.2,
+    "z": 1.5,
+    "rot": 180,
+    "stand": [
+     {
+      "x": 1.65,
+      "z": 1.75,
+      "rot": 140
+     }
+    ]
+   },
+   "mattress": {
+    "x": 5.2,
+    "z": 1.85,
+    "rot": 180,
+    "seats": [
+     {
+      "x": 4.85,
+      "z": 0.55,
+      "rot": 270,
+      "on": "mattress"
+     },
+     {
+      "x": 4.85,
+      "z": 1.15,
+      "rot": 270,
+      "on": "mattress"
+     },
+     {
+      "x": 5.6,
+      "z": 1.25,
+      "rot": 0,
+      "on": "mattress"
+     }
+    ]
+   },
+   "guitar_corner": {
+    "x": 5.1,
+    "z": 2.75,
+    "rot": 90,
+    "seats": [
+     {
+      "x": 5.75,
+      "z": 2.2,
+      "rot": 240,
+      "on": "stool"
+     },
+     {
+      "x": 6.05,
+      "z": 3.1,
+      "rot": 270,
+      "on": "armchair"
+     }
+    ]
+   },
+   "kitchen": {
+    "x": 3.3,
+    "z": 5.2,
+    "rot": 270,
+    "stand": [
+     {
+      "x": 3.8,
+      "z": 5.55,
+      "rot": 290
+     },
+     {
+      "x": 3.2,
+      "z": 4.4,
+      "rot": 0
+     }
+    ],
+    "seats": [
+     {
+      "x": 2.08,
+      "z": 4.32,
+      "rot": 270,
+      "on": "stool"
+     },
+     {
+      "x": 2.08,
+      "z": 4.92,
+      "rot": 270,
+      "on": "stool"
+     },
+     {
+      "x": 1.6,
+      "z": 3.89,
+      "rot": 0,
+      "on": "chair"
+     }
+    ]
+   },
+   "balcony": {
+    "x": 0.6,
+    "z": 2.3,
+    "rot": 270
+   },
+   "crowd_1": {
+    "x": 3.2,
+    "z": 2.6,
+    "rot": 0,
+    "anim": "sit_talk",
+    "seats": [
+     {
+      "x": 3.35,
+      "z": 2.0,
+      "rot": 90,
+      "on": "carpet"
+     }
+    ]
+   },
+   "crowd_2": {
+    "x": 3.9,
+    "z": 2.75,
+    "rot": 180,
+    "anim": "sit_talk",
+    "seats": [
+     {
+      "x": 3.95,
+      "z": 1.45,
+      "rot": 0,
+      "on": "carpet"
+     }
+    ]
+   },
+   "crowd_3": {
+    "x": 2.65,
+    "z": 3.95,
+    "rot": 0,
+    "anim": "talk",
+    "pair": "crowd_4"
+   },
+   "crowd_4": {
+    "x": 2.65,
+    "z": 4.8,
+    "rot": 180,
+    "anim": "laugh",
+    "pair": "crowd_3"
+   },
+   "crowd_5": {
+    "x": 0.6,
+    "z": 1.5,
+    "rot": 270,
+    "anim": "smoke"
+   }
+  },
+  "entry": {
+   "x": 6.15,
+   "z": 4.3,
+   "rot": 270
+  }
+ },
+ "flat_euro": {
+  "name": "Евроремонт, семнадцатый этаж",
+  "height": 2.8,
+  "light": {
+   "mood": "cold",
+   "color": "#cfe0ff",
+   "intensity": 1.0
+  },
+  "rooms": [
+   {
+    "id": "hall",
+    "kind": "hall",
+    "x": 3.4,
+    "z": 0,
+    "w": 3.0,
+    "d": 2.4,
+    "floor": "tile",
+    "wall": "plaster",
+    "wallColor": "#d8d2c8"
+   },
+   {
+    "id": "bath",
+    "kind": "bath",
+    "x": 0.8,
+    "z": 0,
+    "w": 2.6,
+    "d": 2.4,
+    "floor": "tile",
+    "wall": "tile",
+    "wallColor": "#4a4f57",
+    "closed": true
+   },
+   {
+    "id": "dress",
+    "kind": "hall",
+    "x": 6.4,
+    "z": 0,
+    "w": 2.6,
+    "d": 2.4,
+    "floor": "laminate",
+    "wall": "plaster",
+    "wallColor": "#d8d2c8",
+    "closed": true
+   },
+   {
+    "id": "studio",
+    "kind": "living",
+    "x": 0,
+    "z": 2.4,
+    "w": 9.0,
+    "d": 5.6,
+    "floor": "laminate",
+    "wall": "plaster",
+    "wallColor": "#e6e1d8"
+   },
+   {
+    "id": "bedroom",
+    "kind": "bed",
+    "x": 9.0,
+    "z": 2.4,
+    "w": 3.4,
+    "d": 5.6,
+    "floor": "carpet",
+    "wall": "plaster",
+    "wallColor": "#a79c94",
+    "closed": true
+   },
+   {
+    "id": "balcony",
+    "kind": "loggia",
+    "x": 0,
+    "z": 8.0,
+    "w": 9.0,
+    "d": 1.5,
+    "floor": "tile",
+    "wall": "brick",
+    "wallColor": "#a5523f"
+   }
+  ],
+  "doors": [
+   {
+    "a": "hall",
+    "b": "out",
+    "x": 4.9,
+    "z": 0,
+    "w": 0.9,
+    "open": false
+   },
+   {
+    "a": "hall",
+    "b": "studio",
+    "x": 4.9,
+    "z": 2.4,
+    "w": 1.6,
+    "open": true
+   },
+   {
+    "a": "hall",
+    "b": "bath",
+    "x": 3.4,
+    "z": 1.2,
+    "w": 0.8,
+    "open": false
+   },
+   {
+    "a": "hall",
+    "b": "dress",
+    "x": 6.4,
+    "z": 1.2,
+    "w": 0.8,
+    "open": false
+   },
+   {
+    "a": "studio",
+    "b": "bedroom",
+    "x": 9.0,
+    "z": 3.1,
+    "w": 0.8,
+    "open": false
+   },
+   {
+    "a": "studio",
+    "b": "balcony",
+    "x": 4.7,
+    "z": 8.0,
+    "w": 1.0,
+    "open": true
+   }
+  ],
+  "windows": [
+   {
+    "room": "studio",
+    "side": "s",
+    "at": 2.2,
+    "w": 3.4,
+    "h": 2.0,
+    "sill": 0.4,
+    "balcony": true
+   },
+   {
+    "room": "studio",
+    "side": "s",
+    "at": 7.1,
+    "w": 3.2,
+    "h": 2.0,
+    "sill": 0.4,
+    "balcony": true
+   },
+   {
+    "room": "balcony",
+    "side": "s",
+    "at": 4.5,
+    "w": 8.8,
+    "h": 1.6,
+    "sill": 1.05,
+    "balcony": false
+   }
+  ],
+  "props": [
+   {
+    "t": "mirror",
+    "x": 3.77,
+    "z": 2.33,
+    "rot": 180,
+    "s": 1.2
+   },
+   {
+    "t": "shoes_pile",
+    "x": 3.95,
+    "z": 0.3,
+    "rot": 0,
+    "w": 0.9
+   },
+   {
+    "t": "coat_rack",
+    "x": 5.85,
+    "z": 0.2,
+    "rot": 0,
+    "w": 0.9
+   },
+   {
+    "t": "fridge",
+    "x": 0.36,
+    "z": 2.8,
+    "rot": 90,
+    "color": "#8c9197"
+   },
+   {
+    "t": "kitchen_set",
+    "x": 0.35,
+    "z": 4.25,
+    "rot": 90,
+    "w": 2.2,
+    "color": "#2f3338"
+   },
+   {
+    "t": "bar_counter",
+    "x": 1.9,
+    "z": 4.25,
+    "rot": 90,
+    "color": "#3a3f45"
+   },
+   {
+    "t": "bar_stool",
+    "x": 2.45,
+    "z": 3.6,
+    "rot": 270
+   },
+   {
+    "t": "bar_stool",
+    "x": 2.45,
+    "z": 4.25,
+    "rot": 270
+   },
+   {
+    "t": "bar_stool",
+    "x": 2.45,
+    "z": 4.9,
+    "rot": 270
+   },
+   {
+    "t": "bottles",
+    "x": 1.8,
+    "z": 3.55,
+    "rot": 90,
+    "y": 1.1
+   },
+   {
+    "t": "bottles",
+    "x": 1.75,
+    "z": 4.5,
+    "rot": 90,
+    "y": 1.1
+   },
+   {
+    "t": "glasses",
+    "x": 2.0,
+    "z": 4.05,
+    "rot": 90,
+    "y": 1.1
+   },
+   {
+    "t": "glasses",
+    "x": 2.0,
+    "z": 4.95,
+    "rot": 90,
+    "y": 1.1
+   },
+   {
+    "t": "pizza",
+    "x": 0.4,
+    "z": 3.6,
+    "rot": 90,
+    "y": 0.85
+   },
+   {
+    "t": "glasses",
+    "x": 0.4,
+    "z": 4.9,
+    "rot": 90,
+    "y": 0.85
+   },
+   {
+    "t": "dj_table",
+    "x": 1.5,
+    "z": 7.0,
+    "rot": 90,
+    "color": "#1e2126"
+   },
+   {
+    "t": "speaker",
+    "x": 2.3,
+    "z": 7.7,
+    "rot": 90
+   },
+   {
+    "t": "speaker",
+    "x": 0.28,
+    "z": 5.95,
+    "rot": 90
+   },
+   {
+    "t": "sofa",
+    "x": 8.5,
+    "z": 5.3,
+    "rot": 270,
+    "w": 2.6,
+    "color": "#d9d4cb"
+   },
+   {
+    "t": "coffee_table",
+    "x": 7.25,
+    "z": 5.3,
+    "rot": 270,
+    "w": 1.2,
+    "color": "#22252a"
+   },
+   {
+    "t": "armchair",
+    "x": 6.0,
+    "z": 4.8,
+    "rot": 90,
+    "color": "#a0522d"
+   },
+   {
+    "t": "armchair",
+    "x": 6.0,
+    "z": 5.9,
+    "rot": 90,
+    "color": "#a0522d"
+   },
+   {
+    "t": "carpet",
+    "x": 7.15,
+    "z": 5.3,
+    "rot": 0,
+    "w": 2.4,
+    "d": 3.0,
+    "color": "#8d8a84"
+   },
+   {
+    "t": "bottles",
+    "x": 7.25,
+    "z": 5.0,
+    "rot": 90,
+    "y": 0.45
+   },
+   {
+    "t": "pizza",
+    "x": 7.25,
+    "z": 5.5,
+    "rot": 0,
+    "y": 0.45
+   },
+   {
+    "t": "glasses",
+    "x": 7.25,
+    "z": 5.8,
+    "rot": 0,
+    "y": 0.45
+   },
+   {
+    "t": "tv",
+    "x": 7.6,
+    "z": 2.49,
+    "rot": 0,
+    "s": 1.3,
+    "y": 1.0
+   },
+   {
+    "t": "floor_lamp",
+    "x": 8.7,
+    "z": 3.75,
+    "rot": 0
+   },
+   {
+    "t": "plant",
+    "x": 8.6,
+    "z": 7.5,
+    "rot": 0,
+    "s": 1.3
+   },
+   {
+    "t": "disco_ball",
+    "x": 3.9,
+    "z": 6.0,
+    "rot": 0
+   },
+   {
+    "t": "chandelier",
+    "x": 7.2,
+    "z": 5.3,
+    "rot": 0,
+    "s": 1.3
+   },
+   {
+    "t": "curtains",
+    "x": 0.6,
+    "z": 7.9,
+    "rot": 180,
+    "w": 0.8,
+    "color": "#6d6a66"
+   },
+   {
+    "t": "curtains",
+    "x": 8.5,
+    "z": 7.9,
+    "rot": 180,
+    "w": 0.8,
+    "color": "#6d6a66"
+   },
+   {
+    "t": "bar_stool",
+    "x": 8.4,
+    "z": 8.7,
+    "rot": 270
+   },
+   {
+    "t": "plant",
+    "x": 0.4,
+    "z": 9.1,
+    "rot": 0
+   }
+  ],
+  "spots": {
+   "hallway": {
+    "x": 4.2,
+    "z": 1.5,
+    "rot": 146,
+    "stand": [
+     {
+      "x": 5.75,
+      "z": 1.6,
+      "rot": 216
+     }
+    ]
+   },
+   "bar": {
+    "x": 3.0,
+    "z": 4.6,
+    "rot": 270,
+    "stand": [
+     {
+      "x": 3,
+      "z": 3.7,
+      "rot": 270
+     },
+     {
+      "x": 2.9,
+      "z": 5.45,
+      "rot": 300
+     }
+    ],
+    "seats": [
+     {
+      "x": 2.45,
+      "z": 3.6,
+      "rot": 270,
+      "on": "bar_stool"
+     },
+     {
+      "x": 2.45,
+      "z": 4.25,
+      "rot": 270,
+      "on": "bar_stool"
+     },
+     {
+      "x": 2.45,
+      "z": 4.9,
+      "rot": 270,
+      "on": "bar_stool"
+     }
+    ]
+   },
+   "bar_behind": {
+    "x": 1.12,
+    "z": 4.25,
+    "rot": 90
+   },
+   "big_sofa": {
+    "x": 7.35,
+    "z": 4.2,
+    "rot": 45,
+    "seats": [
+     {
+      "x": 8.45,
+      "z": 4.5,
+      "rot": 270,
+      "on": "sofa"
+     },
+     {
+      "x": 8.45,
+      "z": 5.3,
+      "rot": 270,
+      "on": "sofa"
+     },
+     {
+      "x": 8.45,
+      "z": 6.1,
+      "rot": 270,
+      "on": "sofa"
+     },
+     {
+      "x": 6.05,
+      "z": 4.8,
+      "rot": 90,
+      "on": "armchair"
+     },
+     {
+      "x": 6.05,
+      "z": 5.9,
+      "rot": 90,
+      "on": "armchair"
+     }
+    ]
+   },
+   "dj": {
+    "x": 0.72,
+    "z": 7.0,
+    "rot": 90
+   },
+   "bedroom_door": {
+    "x": 8.35,
+    "z": 3.1,
+    "rot": 270
+   },
+   "balcony": {
+    "x": 4.2,
+    "z": 8.95,
+    "rot": 0,
+    "stand": [
+     {
+      "x": 3.4,
+      "z": 8.95,
+      "rot": 45
+     },
+     {
+      "x": 5,
+      "z": 8.95,
+      "rot": 315
+     }
+    ]
+   },
+   "crowd_1": {
+    "x": 3.2,
+    "z": 6.3,
+    "rot": 90,
+    "anim": "dance1",
+    "pair": "crowd_2"
+   },
+   "crowd_2": {
+    "x": 4.1,
+    "z": 6.3,
+    "rot": 270,
+    "anim": "dance2",
+    "pair": "crowd_1"
+   },
+   "crowd_3": {
+    "x": 3.1,
+    "z": 7.2,
+    "rot": 270,
+    "anim": "dance2"
+   },
+   "crowd_4": {
+    "x": 5.2,
+    "z": 5.4,
+    "rot": 270,
+    "anim": "dance1"
+   },
+   "crowd_5": {
+    "x": 5.9,
+    "z": 7.2,
+    "rot": 90,
+    "anim": "talk",
+    "pair": "crowd_6"
+   },
+   "crowd_6": {
+    "x": 6.8,
+    "z": 7.2,
+    "rot": 270,
+    "anim": "laugh",
+    "pair": "crowd_5"
+   },
+   "crowd_7": {
+    "x": 6.6,
+    "z": 8.9,
+    "rot": 90,
+    "anim": "smoke",
+    "pair": "crowd_8"
+   },
+   "crowd_8": {
+    "x": 7.5,
+    "z": 8.9,
+    "rot": 270,
+    "anim": "talk",
+    "pair": "crowd_7"
+   }
+  },
+  "entry": {
+   "x": 4.9,
+   "z": 0.45,
+   "rot": 0
+  }
+ },
+ "flat_baha": {
+  "name": "Квартира Бахи",
+  "height": 2.64,
+  "light": {
+   "mood": "cold",
+   "color": "#dfe8d8",
+   "intensity": 0.7
+  },
+  "rooms": [
+   {
+    "id": "hall",
+    "kind": "hall",
+    "x": 2.2,
+    "z": 0,
+    "w": 3.6,
+    "d": 1.5,
+    "floor": "linoleum",
+    "wall": "wallpaper_stripes",
+    "wallColor": "#b9ab8d"
+   },
+   {
+    "id": "bath",
+    "kind": "bath",
+    "x": 0,
+    "z": 0,
+    "w": 2.2,
+    "d": 1.5,
+    "floor": "tile",
+    "wall": "tile",
+    "wallColor": "#a9b8a5",
+    "closed": true
+   },
+   {
+    "id": "kitchen",
+    "kind": "kitchen",
+    "x": 0,
+    "z": 1.5,
+    "w": 3.1,
+    "d": 2.9,
+    "floor": "linoleum",
+    "wall": "paint",
+    "wallColor": "#a7b89a"
+   },
+   {
+    "id": "living",
+    "kind": "living",
+    "x": 3.1,
+    "z": 1.5,
+    "w": 3.6,
+    "d": 4.6,
+    "floor": "linoleum",
+    "wall": "wallpaper_floral",
+    "wallColor": "#b8a98c"
+   }
+  ],
+  "doors": [
+   {
+    "a": "hall",
+    "b": "out",
+    "x": 4.9,
+    "z": 0,
+    "w": 0.9,
+    "open": false
+   },
+   {
+    "a": "hall",
+    "b": "bath",
+    "x": 2.2,
+    "z": 0.75,
+    "w": 0.7,
+    "open": false
+   },
+   {
+    "a": "hall",
+    "b": "kitchen",
+    "x": 2.65,
+    "z": 1.5,
+    "w": 0.8,
+    "open": true
+   },
+   {
+    "a": "hall",
+    "b": "living",
+    "x": 5.0,
+    "z": 1.5,
+    "w": 0.8,
+    "open": true
+   }
+  ],
+  "windows": [
+   {
+    "room": "kitchen",
+    "side": "w",
+    "at": 1.0,
+    "w": 1.3,
+    "h": 1.4,
+    "sill": 0.85,
+    "balcony": false
+   },
+   {
+    "room": "living",
+    "side": "s",
+    "at": 1.9,
+    "w": 1.6,
+    "h": 1.4,
+    "sill": 0.85,
+    "balcony": false
+   }
+  ],
+  "props": [
+   {
+    "t": "coat_rack",
+    "x": 2.65,
+    "z": 0.2,
+    "rot": 0,
+    "w": 0.7
+   },
+   {
+    "t": "boxes",
+    "x": 3.95,
+    "z": 1.2,
+    "rot": 180
+   },
+   {
+    "t": "shoes_pile",
+    "x": 4.05,
+    "z": 0.25,
+    "rot": 0,
+    "w": 0.5,
+    "d": 0.35
+   },
+   {
+    "t": "fridge",
+    "x": 2.72,
+    "z": 4.04,
+    "rot": 180,
+    "color": "#e9e6da"
+   },
+   {
+    "t": "kitchen_set",
+    "x": 1.8,
+    "z": 4.05,
+    "rot": 180,
+    "w": 1.2,
+    "color": "#8c9a7a"
+   },
+   {
+    "t": "stove",
+    "x": 0.93,
+    "z": 4.05,
+    "rot": 180
+   },
+   {
+    "t": "kettle",
+    "x": 0.93,
+    "z": 4.1,
+    "rot": 180,
+    "y": 0.85
+   },
+   {
+    "t": "table",
+    "x": 0.52,
+    "z": 2.5,
+    "rot": 90,
+    "w": 1.0,
+    "color": "#a88a5e"
+   },
+   {
+    "t": "stool",
+    "x": 0.98,
+    "z": 2.25,
+    "rot": 270
+   },
+   {
+    "t": "stool",
+    "x": 0.98,
+    "z": 2.78,
+    "rot": 270
+   },
+   {
+    "t": "glasses",
+    "x": 0.5,
+    "z": 2.6,
+    "rot": 90,
+    "y": 0.75
+   },
+   {
+    "t": "radiator",
+    "x": 0.1,
+    "z": 2.5,
+    "rot": 90
+   },
+   {
+    "t": "poster",
+    "x": 3.04,
+    "z": 2.6,
+    "rot": 270,
+    "s": 0.7,
+    "color": "#cfd8dc"
+   },
+   {
+    "t": "chandelier",
+    "x": 1.6,
+    "z": 2.9,
+    "rot": 0,
+    "s": 0.6
+   },
+   {
+    "t": "wardrobe",
+    "x": 3.78,
+    "z": 1.85,
+    "rot": 0,
+    "color": "#7c5b3b"
+   },
+   {
+    "t": "sofa",
+    "x": 3.62,
+    "z": 3.7,
+    "rot": 90,
+    "color": "#5e6650"
+   },
+   {
+    "t": "stool",
+    "x": 3.35,
+    "z": 5.0,
+    "rot": 0
+   },
+   {
+    "t": "clock_alarm",
+    "x": 3.35,
+    "z": 4.95,
+    "rot": 90,
+    "y": 0.45,
+    "color": "#c23b2e",
+    "tag": "clock"
+   },
+   {
+    "t": "carpet_wall",
+    "x": 3.17,
+    "z": 3.7,
+    "rot": 90,
+    "w": 2.0,
+    "color": "#5a4a3f"
+   },
+   {
+    "t": "carpet",
+    "x": 4.95,
+    "z": 3.7,
+    "rot": 0,
+    "w": 1.7,
+    "d": 2.4,
+    "color": "#6a5140"
+   },
+   {
+    "t": "coffee_table",
+    "x": 4.62,
+    "z": 3.7,
+    "rot": 90,
+    "tag": "night"
+   },
+   {
+    "t": "glasses",
+    "x": 4.6,
+    "z": 3.5,
+    "rot": 90,
+    "y": 0.45,
+    "tag": "night"
+   },
+   {
+    "t": "clock_alarm",
+    "x": 4.65,
+    "z": 4.05,
+    "rot": 270,
+    "y": 0.45,
+    "color": "#e0a62e",
+    "tag": "night"
+   },
+   {
+    "t": "boxes",
+    "x": 6.4,
+    "z": 3.7,
+    "rot": 270,
+    "tag": "night"
+   },
+   {
+    "t": "tv_old",
+    "x": 6.4,
+    "z": 3.7,
+    "rot": 270,
+    "y": 0.7,
+    "tag": "night"
+   },
+   {
+    "t": "bike",
+    "x": 6.38,
+    "z": 5.1,
+    "rot": 0,
+    "color": "#7a8a3a",
+    "tag": "night"
+   },
+   {
+    "t": "boxes",
+    "x": 6.35,
+    "z": 2.6,
+    "rot": 270,
+    "s": 0.9,
+    "tag": "night"
+   },
+   {
+    "t": "radiator",
+    "x": 5.0,
+    "z": 6.0,
+    "rot": 180
+   },
+   {
+    "t": "curtains",
+    "x": 4.3,
+    "z": 6.0,
+    "rot": 180,
+    "w": 0.6,
+    "color": "#7f8a6a"
+   },
+   {
+    "t": "clock_alarm",
+    "x": 5.6,
+    "z": 6.06,
+    "rot": 180,
+    "y": 0.85,
+    "on": "sill",
+    "color": "#3a6ea5",
+    "tag": "clock"
+   },
+   {
+    "t": "plant",
+    "x": 3.45,
+    "z": 5.75,
+    "rot": 0,
+    "s": 0.8
+   },
+   {
+    "t": "chandelier",
+    "x": 4.9,
+    "z": 3.7,
+    "rot": 0,
+    "s": 0.7
+   }
+  ],
+  "spots": {
+   "hallway": {
+    "x": 3.3,
+    "z": 1.2,
+    "rot": 115,
+    "stand": [
+     {
+      "x": 5.5,
+      "z": 1.18,
+      "rot": 220
+     }
+    ]
+   },
+   "fridge": {
+    "x": 2.62,
+    "z": 3.2,
+    "rot": 0,
+    "stand": [
+     {
+      "x": 1.95,
+      "z": 3.25,
+      "rot": 90
+     }
+    ]
+   },
+   "kitchen_table": {
+    "x": 1.65,
+    "z": 2.5,
+    "rot": 270,
+    "stand": [
+     {
+      "x": 1.7,
+      "z": 1.85,
+      "rot": 225
+     }
+    ],
+    "seats": [
+     {
+      "x": 0.98,
+      "z": 2.25,
+      "rot": 270,
+      "on": "stool"
+     },
+     {
+      "x": 0.98,
+      "z": 2.78,
+      "rot": 270,
+      "on": "stool"
+     }
+    ]
+   },
+   "sofa": {
+    "x": 4.55,
+    "z": 2.75,
+    "rot": 315,
+    "seats": [
+     {
+      "x": 3.67,
+      "z": 3.1,
+      "rot": 90,
+      "on": "sofa"
+     },
+     {
+      "x": 3.67,
+      "z": 3.7,
+      "rot": 90,
+      "on": "sofa"
+     },
+     {
+      "x": 3.67,
+      "z": 4.3,
+      "rot": 90,
+      "on": "sofa"
+     }
+    ]
+   },
+   "window": {
+    "x": 5.0,
+    "z": 5.6,
+    "rot": 0,
+    "stand": [
+     {
+      "x": 5.7,
+      "z": 5.55,
+      "rot": 270
+     },
+     {
+      "x": 4.3,
+      "z": 5.5,
+      "rot": 90
+     }
+    ]
+   }
+  },
+  "entry": {
+   "x": 4.9,
+   "z": 0.45,
+   "rot": 0
+  },
+  "variants": {
+   "feast": {
+    "note": "финал: стол на одиннадцать человек вынесли в комнату",
+    "hideTags": [
+     "night"
+    ],
+    "light": {
+     "mood": "morning",
+     "color": "#ffe6c0",
+     "intensity": 1.1
+    },
+    "addProps": [
+     {
+      "t": "table_long",
+      "x": 4.7,
+      "z": 3.85,
+      "rot": 90,
+      "color": "#f2ece0"
+     },
+     {
+      "t": "chair",
+      "x": 5.28,
+      "z": 3.1,
+      "rot": 270,
+      "color": "#8a6a45"
+     },
+     {
+      "t": "stool",
+      "x": 5.24,
+      "z": 3.85,
+      "rot": 270
+     },
+     {
+      "t": "chair",
+      "x": 5.28,
+      "z": 4.6,
+      "rot": 270,
+      "color": "#5a5a60"
+     },
+     {
+      "t": "chair",
+      "x": 4.7,
+      "z": 2.5,
+      "rot": 0,
+      "color": "#b03a4a"
+     },
+     {
+      "t": "stool",
+      "x": 4.7,
+      "z": 5.17,
+      "rot": 180
+     },
+     {
+      "t": "salad",
+      "x": 4.5,
+      "z": 3.0,
+      "rot": 0,
+      "y": 0.75,
+      "color": "#d9cf9a"
+     },
+     {
+      "t": "salad",
+      "x": 4.85,
+      "z": 4.4,
+      "rot": 0,
+      "y": 0.75,
+      "color": "#a8405a"
+     },
+     {
+      "t": "cake",
+      "x": 4.7,
+      "z": 3.7,
+      "rot": 0,
+      "y": 0.75
+     },
+     {
+      "t": "glasses",
+      "x": 4.9,
+      "z": 3.2,
+      "rot": 90,
+      "y": 0.75
+     },
+     {
+      "t": "glasses",
+      "x": 4.5,
+      "z": 4.55,
+      "rot": 90,
+      "y": 0.75
+     },
+     {
+      "t": "clock_alarm",
+      "x": 4.5,
+      "z": 3.3,
+      "rot": 90,
+      "y": 0.75,
+      "color": "#e0a62e"
+     },
+     {
+      "t": "garland",
+      "x": 6.62,
+      "z": 3.7,
+      "rot": 270,
+      "w": 2.6
+     },
+     {
+      "t": "balloons",
+      "x": 6.2,
+      "z": 2.3,
+      "rot": 0,
+      "color": "#f0b94a"
+     }
+    ],
+    "spots": {
+     "sofa": {
+      "x": 6.4,
+      "z": 3.2,
+      "rot": 270,
+      "stand": [
+       {
+        "x": 6.4,
+        "z": 4.3,
+        "rot": 270
+       }
+      ],
+      "seats": [
+       {
+        "x": 3.67,
+        "z": 3.1,
+        "rot": 90,
+        "on": "sofa",
+        "npc": true
+       },
+       {
+        "x": 5.28,
+        "z": 3.1,
+        "rot": 270,
+        "on": "chair"
+       },
+       {
+        "x": 5.28,
+        "z": 4.6,
+        "rot": 270,
+        "on": "chair"
+       },
+       {
+        "x": 4.7,
+        "z": 2.5,
+        "rot": 0,
+        "on": "chair"
+       },
+       {
+        "x": 5.24,
+        "z": 3.85,
+        "rot": 270,
+        "on": "stool"
+       },
+       {
+        "x": 4.7,
+        "z": 5.17,
+        "rot": 180,
+        "on": "stool"
+       },
+       {
+        "x": 3.67,
+        "z": 3.7,
+        "rot": 90,
+        "on": "sofa",
+        "npc": true
+       },
+       {
+        "x": 3.67,
+        "z": 4.3,
+        "rot": 90,
+        "on": "sofa",
+        "npc": true
+       }
+      ]
+     }
+    }
+   },
+   "past": {
+    "note": "год назад: одиннадцать человек и один ковшик",
+    "hideTags": [
+     "night",
+     "clock"
+    ],
+    "light": {
+     "mood": "warm",
+     "color": "#ffdca8",
+     "intensity": 1.0
+    },
+    "addProps": [
+     {
+      "t": "table_long",
+      "x": 4.7,
+      "z": 3.85,
+      "rot": 90,
+      "color": "#f2ece0"
+     },
+     {
+      "t": "chair",
+      "x": 5.28,
+      "z": 3.1,
+      "rot": 270,
+      "color": "#8a6a45"
+     },
+     {
+      "t": "stool",
+      "x": 5.24,
+      "z": 3.85,
+      "rot": 270
+     },
+     {
+      "t": "chair",
+      "x": 5.28,
+      "z": 4.6,
+      "rot": 270,
+      "color": "#5a5a60"
+     },
+     {
+      "t": "chair",
+      "x": 4.7,
+      "z": 2.5,
+      "rot": 0,
+      "color": "#b03a4a"
+     },
+     {
+      "t": "stool",
+      "x": 4.7,
+      "z": 5.17,
+      "rot": 180
+     },
+     {
+      "t": "salad",
+      "x": 4.5,
+      "z": 3.0,
+      "rot": 0,
+      "y": 0.75,
+      "color": "#d9cf9a"
+     },
+     {
+      "t": "salad",
+      "x": 4.85,
+      "z": 4.4,
+      "rot": 0,
+      "y": 0.75,
+      "color": "#a8405a"
+     },
+     {
+      "t": "glasses",
+      "x": 4.9,
+      "z": 3.2,
+      "rot": 90,
+      "y": 0.75
+     },
+     {
+      "t": "glasses",
+      "x": 4.5,
+      "z": 4.55,
+      "rot": 90,
+      "y": 0.75
+     },
+     {
+      "t": "garland",
+      "x": 6.62,
+      "z": 3.7,
+      "rot": 270,
+      "w": 2.6
+     },
+     {
+      "t": "guitar",
+      "x": 6.35,
+      "z": 2.0,
+      "rot": 250
+     },
+     {
+      "t": "plant",
+      "x": 6.35,
+      "z": 5.6,
+      "rot": 0
+     }
+    ],
+    "spots": {
+     "sofa": {
+      "x": 6.4,
+      "z": 3.2,
+      "rot": 270,
+      "stand": [
+       {
+        "x": 6.4,
+        "z": 4.3,
+        "rot": 270
+       }
+      ],
+      "seats": [
+       {
+        "x": 3.67,
+        "z": 3.1,
+        "rot": 90,
+        "on": "sofa",
+        "npc": true
+       },
+       {
+        "x": 5.28,
+        "z": 3.1,
+        "rot": 270,
+        "on": "chair"
+       },
+       {
+        "x": 5.28,
+        "z": 4.6,
+        "rot": 270,
+        "on": "chair"
+       },
+       {
+        "x": 4.7,
+        "z": 2.5,
+        "rot": 0,
+        "on": "chair"
+       },
+       {
+        "x": 5.24,
+        "z": 3.85,
+        "rot": 270,
+        "on": "stool"
+       },
+       {
+        "x": 4.7,
+        "z": 5.17,
+        "rot": 180,
+        "on": "stool"
+       },
+       {
+        "x": 3.67,
+        "z": 3.7,
+        "rot": 90,
+        "on": "sofa",
+        "npc": true
+       },
+       {
+        "x": 3.67,
+        "z": 4.3,
+        "rot": 90,
+        "on": "sofa",
+        "npc": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "stairwell": {
+  "name": "Подъезд",
+  "note": "серия 121 по настоящему плану этажа: клетка 4,3×5,5 у фасада, вход под межэтажной площадкой, 7 ступеней до первого этажа, марши 1,25 м по 9 ступеней, лифт рядом с лестницей, мусоропровод в углу площадки, четыре квартиры",
+  "height": 2.64,
+  "midY": 1.8,
+  "light": {
+   "mood": "cold",
+   "color": "#e6f0d8",
+   "intensity": 0.75
+  },
+  "rooms": [
+   {
+    "id": "lobby",
+    "kind": "landing",
+    "x": -1.6,
+    "z": 0,
+    "w": 7.5,
+    "d": 1.4,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#7fa398",
+    "y": 1.05
+   },
+   {
+    "id": "lift_niche",
+    "kind": "landing",
+    "x": 0,
+    "z": 1.4,
+    "w": 1.6,
+    "d": 0.6,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#7fa398",
+    "y": 1.05,
+    "nolamp": true
+   },
+   {
+    "id": "tambur",
+    "kind": "hall",
+    "x": 2.55,
+    "z": 4.0,
+    "w": 1.75,
+    "d": 1.5,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#7fa398",
+    "wallH": 2.2,
+    "lv": 0
+   },
+   {
+    "id": "flight_in",
+    "kind": "stairs",
+    "x": 3.05,
+    "z": 1.4,
+    "w": 1.25,
+    "d": 2.6,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#7fa398",
+    "rise": 1.05,
+    "dir": "n",
+    "steps": 7,
+    "run": [
+     3.6,
+     1.8
+    ],
+    "tops": [
+     2.25,
+     3.65
+    ],
+    "tops_w": [
+     2.42,
+     1.02
+    ],
+    "noCeil": true,
+    "rail": []
+   },
+   {
+    "id": "flight_a",
+    "kind": "stairs",
+    "x": 1.7,
+    "z": 1.4,
+    "w": 1.25,
+    "d": 2.6,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#7fa398",
+    "y": 1.05,
+    "rise": 1.4,
+    "dir": "s",
+    "steps": 9,
+    "run": [
+     1.6,
+     4.0
+    ],
+    "tops": [
+     3.65,
+     5.05
+    ],
+    "open": [
+     "e"
+    ],
+    "rail": [
+     "e"
+    ]
+   },
+   {
+    "id": "landing",
+    "kind": "landing",
+    "x": 0,
+    "z": 4.0,
+    "w": 4.3,
+    "d": 1.5,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#7fa398",
+    "y": 2.45,
+    "lv": 1
+   },
+   {
+    "id": "flight_b",
+    "kind": "stairs",
+    "x": 3.05,
+    "z": 1.4,
+    "w": 1.25,
+    "d": 2.6,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#7fa398",
+    "y": 2.45,
+    "rise": 1.4,
+    "dir": "n",
+    "steps": 9,
+    "run": [
+     4.0,
+     1.6
+    ],
+    "tops": [
+     5.05,
+     6.45
+    ],
+    "open": [
+     "w"
+    ],
+    "rail": [
+     "w"
+    ],
+    "closed": true,
+    "draw": true,
+    "lv": 1
+   },
+   {
+    "id": "floor2",
+    "kind": "landing",
+    "x": 0,
+    "z": 0,
+    "w": 4.3,
+    "d": 1.4,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#7fa398",
+    "y": 3.85,
+    "open": [
+     "s"
+    ],
+    "closed": true,
+    "draw": true,
+    "nolamp": true,
+    "lv": 2
+   },
+   {
+    "id": "lift",
+    "kind": "elevator",
+    "x": 0.1,
+    "z": 2.0,
+    "w": 1.4,
+    "d": 1.7,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#7fa398",
+    "y": 1.05,
+    "closed": true
+   }
+  ],
+  "doors": [
+   {
+    "a": "tambur",
+    "b": "out",
+    "x": 3.6,
+    "z": 5.5,
+    "w": 1.0,
+    "open": false
+   },
+   {
+    "a": "tambur",
+    "b": "flight_in",
+    "x": 3.675,
+    "z": 4.0,
+    "w": 1.25,
+    "h": 2.2,
+    "open": true,
+    "bare": true
+   },
+   {
+    "a": "lobby",
+    "b": "flight_in",
+    "x": 3.0,
+    "z": 1.4,
+    "w": 2.6,
+    "h": 2.64,
+    "open": true,
+    "bare": true
+   },
+   {
+    "a": "lobby",
+    "b": "lift_niche",
+    "x": 0.8,
+    "z": 1.4,
+    "w": 1.6,
+    "h": 2.64,
+    "open": true,
+    "bare": true
+   },
+   {
+    "a": "landing",
+    "b": "flight_a",
+    "x": 3.0,
+    "z": 4.0,
+    "w": 2.6,
+    "h": 2.64,
+    "open": true,
+    "bare": true
+   }
+  ],
+  "windows": [
+   {
+    "room": "landing",
+    "side": "s",
+    "at": 2.15,
+    "w": 1.95,
+    "h": 1.3,
+    "sill": 0.9,
+    "balcony": false
+   }
+  ],
+  "segs": [
+   [
+    3.05,
+    4.0,
+    4.3,
+    4.0,
+    1
+   ]
+  ],
+  "props": [
+   {
+    "t": "elevator_door",
+    "x": 0.8,
+    "z": 1.9,
+    "rot": 180,
+    "s": 1,
+    "color": "#8a8f92"
+   },
+   {
+    "t": "mailbox",
+    "x": 1.45,
+    "z": 0.14,
+    "rot": 0,
+    "color": "#66798a"
+   },
+   {
+    "t": "mailbox",
+    "x": 2.36,
+    "z": 0.14,
+    "rot": 0,
+    "color": "#66798a"
+   },
+   {
+    "t": "mailbox",
+    "x": 3.27,
+    "z": 0.14,
+    "rot": 0,
+    "color": "#66798a"
+   },
+   {
+    "t": "mailbox",
+    "x": 4.18,
+    "z": 0.14,
+    "rot": 0,
+    "color": "#66798a"
+   },
+   {
+    "t": "door_entry",
+    "x": -1.51,
+    "z": 0.72,
+    "rot": 90,
+    "color": "#5b2f24"
+   },
+   {
+    "t": "door_entry",
+    "x": 5.81,
+    "z": 0.72,
+    "rot": 270,
+    "color": "#3d4a55"
+   },
+   {
+    "t": "door_entry",
+    "x": -0.75,
+    "z": 0.09,
+    "rot": 0,
+    "color": "#6a4a30"
+   },
+   {
+    "t": "door_entry",
+    "x": 5.2,
+    "z": 0.09,
+    "rot": 0,
+    "color": "#4a3a34"
+   },
+   {
+    "t": "el_panel",
+    "x": 0.4,
+    "z": 0.11,
+    "rot": 0,
+    "color": "#8f958f"
+   },
+   {
+    "t": "poster",
+    "x": 4.24,
+    "z": 4.72,
+    "rot": 270,
+    "s": 0.42,
+    "color": "#f0ead0",
+    "room": "tambur"
+   },
+   {
+    "t": "radiator",
+    "x": 2.65,
+    "z": 4.8,
+    "rot": 90,
+    "room": "tambur"
+   },
+   {
+    "t": "trash_chute",
+    "x": 0.45,
+    "z": 4.95,
+    "rot": 90,
+    "color": "#8f9a94",
+    "room": "landing"
+   },
+   {
+    "t": "plant",
+    "x": 3.95,
+    "z": 5.2,
+    "rot": 0,
+    "s": 0.8,
+    "room": "landing"
+   },
+   {
+    "t": "ashtray",
+    "x": 1.5,
+    "z": 5.44,
+    "rot": 0,
+    "y": 0.9,
+    "on": "sill",
+    "room": "landing"
+   }
+  ],
+  "spots": {
+   "mailboxes": {
+    "x": 2.4,
+    "z": 0.72,
+    "rot": 180
+   },
+   "elevator": {
+    "x": 0.8,
+    "z": 1.45,
+    "rot": 180,
+    "stand": [
+     {
+      "x": 0.15,
+      "z": 0.85,
+      "rot": 60
+     }
+    ]
+   },
+   "smoke_window": {
+    "x": 2.1,
+    "z": 4.95,
+    "rot": 0,
+    "lv": 1,
+    "stand": [
+     {
+      "x": 2.8,
+      "z": 4.85,
+      "rot": 300,
+      "lv": 1
+     },
+     {
+      "x": 1.4,
+      "z": 4.75,
+      "rot": 60,
+      "lv": 1
+     }
+    ]
+   },
+   "door": {
+    "x": 5.25,
+    "z": 0.72,
+    "rot": 90
+   }
+  },
+  "entry": {
+   "x": 3.65,
+   "z": 4.45,
+   "rot": 180
+  }
+ },
+ "roof": {
+  "name": "Крыша шестнадцатиэтажки",
+  "height": 0,
+  "light": {
+   "mood": "morning",
+   "color": "#ffc9a0",
+   "intensity": 1.0
+  },
+  "rooms": [
+   {
+    "id": "deck",
+    "kind": "roof",
+    "x": 0,
+    "z": 0,
+    "w": 26,
+    "d": 22,
+    "wallH": 1.1,
+    "floor": "concrete",
+    "wall": "concrete",
+    "wallColor": "#9a978f"
+   }
+  ],
+  "doors": [],
+  "windows": [],
+  "props": [
+   {
+    "t": "roof_booth",
+    "x": 8.5,
+    "z": 5.5,
+    "rot": 0,
+    "w": 3.4,
+    "d": 3.0,
+    "h": 2.6,
+    "color": "#b9b2a4"
+   },
+   {
+    "t": "roof_booth",
+    "x": 15.0,
+    "z": 5.0,
+    "rot": 0,
+    "w": 7.0,
+    "d": 4.6,
+    "h": 3.4,
+    "color": "#b9b2a4"
+   },
+   {
+    "t": "vent_shaft",
+    "x": 3.5,
+    "z": 14.5,
+    "rot": 90
+   },
+   {
+    "t": "vent_shaft",
+    "x": 21.5,
+    "z": 7.5,
+    "rot": 90
+   },
+   {
+    "t": "vent_shaft",
+    "x": 4.0,
+    "z": 4.0,
+    "rot": 0
+   },
+   {
+    "t": "vent_shaft",
+    "x": 13.0,
+    "z": 19.5,
+    "rot": 0,
+    "w": 2.4
+   },
+   {
+    "t": "antenna",
+    "x": 2.2,
+    "z": 9.0,
+    "rot": 20
+   },
+   {
+    "t": "antenna",
+    "x": 21.0,
+    "z": 2.5,
+    "rot": 340
+   },
+   {
+    "t": "antenna",
+    "x": 7.5,
+    "z": 18.5,
+    "rot": 10
+   },
+   {
+    "t": "antenna",
+    "x": 18.2,
+    "z": 19.2,
+    "rot": 45
+   },
+   {
+    "t": "antenna_cell",
+    "x": 20.5,
+    "z": 17.0,
+    "rot": 0
+   },
+   {
+    "t": "sat_dish",
+    "x": 11.0,
+    "z": 8.3,
+    "rot": 200
+   },
+   {
+    "t": "carpet",
+    "x": 13.0,
+    "z": 13.5,
+    "rot": 0,
+    "w": 2.6,
+    "d": 1.8,
+    "color": "#8b2f2a"
+   },
+   {
+    "t": "boxes",
+    "x": 13.0,
+    "z": 13.5,
+    "rot": 0,
+    "s": 0.7
+   },
+   {
+    "t": "glasses",
+    "x": 13.05,
+    "z": 13.5,
+    "rot": 0,
+    "y": 0.49
+   },
+   {
+    "t": "armchair",
+    "x": 11.2,
+    "z": 13.5,
+    "rot": 90,
+    "color": "#6a5a46"
+   },
+   {
+    "t": "stool",
+    "x": 14.7,
+    "z": 13.2,
+    "rot": 270
+   },
+   {
+    "t": "stool",
+    "x": 14.6,
+    "z": 14.2,
+    "rot": 250
+   },
+   {
+    "t": "guitar",
+    "x": 11.2,
+    "z": 14.3,
+    "rot": 90
+   },
+   {
+    "t": "stool",
+    "x": 24.2,
+    "z": 9.9,
+    "rot": 109
+   },
+   {
+    "t": "stool",
+    "x": 24.0,
+    "z": 10.8,
+    "rot": 109
+   },
+   {
+    "t": "bottles",
+    "x": 12.0,
+    "z": 12.3,
+    "rot": 0,
+    "y": 0
+   }
+  ],
+  "spots": {
+   "edge": {
+    "x": 24.7,
+    "z": 12.0,
+    "rot": 109,
+    "stand": [
+     {
+      "x": 24.6,
+      "z": 12.9,
+      "rot": 100
+     },
+     {
+      "x": 23.9,
+      "z": 12.4,
+      "rot": 109
+     }
+    ],
+    "seats": [
+     {
+      "x": 24.2,
+      "z": 9.9,
+      "rot": 109,
+      "on": "stool"
+     },
+     {
+      "x": 24.0,
+      "z": 10.8,
+      "rot": 109,
+      "on": "stool"
+     }
+    ]
+   },
+   "antenna": {
+    "x": 19.3,
+    "z": 16.6,
+    "rot": 70
+   },
+   "center": {
+    "x": 13.0,
+    "z": 15.2,
+    "rot": 180,
+    "stand": [
+     {
+      "x": 12.1,
+      "z": 15,
+      "rot": 150
+     },
+     {
+      "x": 14,
+      "z": 15.3,
+      "rot": 215
+     }
+    ],
+    "seats": [
+     {
+      "x": 11.25,
+      "z": 13.5,
+      "rot": 90,
+      "on": "armchair"
+     },
+     {
+      "x": 14.7,
+      "z": 13.2,
+      "rot": 270,
+      "on": "stool"
+     },
+     {
+      "x": 14.6,
+      "z": 14.2,
+      "rot": 250,
+      "on": "stool"
+     },
+     {
+      "x": 12.5,
+      "z": 12.8,
+      "rot": 45,
+      "on": "carpet"
+     },
+     {
+      "x": 13.4,
+      "z": 12.85,
+      "rot": 315,
+      "on": "carpet"
+     }
+    ]
+   }
+  },
+  "entry": {
+   "x": 8.5,
+   "z": 7.7,
+   "rot": 0
+  }
+ },
+ "flat_bukza": {
+  "name": "Квартира Букзы",
+  "height": 2.64,
+  "light": {
+   "mood": "cold",
+   "color": "#f2f0e2",
+   "intensity": 0.85
+  },
+  "rooms": [
+   {
+    "id": "hall",
+    "kind": "hall",
+    "x": 0,
+    "z": 0,
+    "w": 5.0,
+    "d": 1.5,
+    "floor": "laminate",
+    "wall": "paint",
+    "wallColor": "#c9cdc6"
+   },
+   {
+    "id": "bath",
+    "kind": "bath",
+    "x": 5.0,
+    "z": 0,
+    "w": 1.6,
+    "d": 1.5,
+    "floor": "tile",
+    "wall": "tile",
+    "wallColor": "#cfd8dc",
+    "closed": true
+   },
+   {
+    "id": "living",
+    "kind": "living",
+    "x": 0,
+    "z": 1.5,
+    "w": 3.8,
+    "d": 4.6,
+    "floor": "laminate",
+    "wall": "plaster",
+    "wallColor": "#a9b3b0"
+   },
+   {
+    "id": "kitchen",
+    "kind": "kitchen",
+    "x": 3.8,
+    "z": 1.5,
+    "w": 2.8,
+    "d": 3.2,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#d6d6cb"
+   }
+  ],
+  "doors": [
+   {
+    "a": "hall",
+    "b": "out",
+    "x": 3.0,
+    "z": 0,
+    "w": 0.9,
+    "open": false
+   },
+   {
+    "a": "hall",
+    "b": "bath",
+    "x": 5.0,
+    "z": 0.75,
+    "w": 0.7,
+    "open": false
+   },
+   {
+    "a": "hall",
+    "b": "living",
+    "x": 1.3,
+    "z": 1.5,
+    "w": 0.8,
+    "open": true
+   },
+   {
+    "a": "hall",
+    "b": "kitchen",
+    "x": 4.4,
+    "z": 1.5,
+    "w": 0.8,
+    "open": true
+   }
+  ],
+  "windows": [
+   {
+    "room": "living",
+    "side": "s",
+    "at": 1.75,
+    "w": 1.6,
+    "h": 1.4,
+    "sill": 0.85,
+    "balcony": false
+   },
+   {
+    "room": "kitchen",
+    "side": "e",
+    "at": 1.5,
+    "w": 1.3,
+    "h": 1.4,
+    "sill": 0.85,
+    "balcony": false
+   }
+  ],
+  "props": [
+   {
+    "t": "hooks",
+    "x": 1.0,
+    "z": 0.16,
+    "rot": 0,
+    "w": 1.2
+   },
+   {
+    "t": "shoes_pile",
+    "x": 0.45,
+    "z": 1.2,
+    "rot": 180,
+    "w": 0.5,
+    "d": 0.3
+   },
+   {
+    "t": "mirror",
+    "x": 3.85,
+    "z": 0.08,
+    "rot": 0
+   },
+   {
+    "t": "workbench",
+    "x": 0.42,
+    "z": 3.3,
+    "rot": 90
+   },
+   {
+    "t": "tool_wall",
+    "x": 0.07,
+    "z": 3.3,
+    "rot": 90
+   },
+   {
+    "t": "lamp_table",
+    "x": 0.3,
+    "z": 2.62,
+    "rot": 60,
+    "y": 0.88,
+    "color": "#c23b2e"
+   },
+   {
+    "t": "stool",
+    "x": 1.05,
+    "z": 4.75,
+    "rot": 0,
+    "color": "#dcb880"
+   },
+   {
+    "t": "weights",
+    "x": 0.55,
+    "z": 5.6,
+    "rot": 90
+   },
+   {
+    "t": "wardrobe",
+    "x": 2.95,
+    "z": 1.86,
+    "rot": 0,
+    "color": "#7a6248"
+   },
+   {
+    "t": "dog_bed",
+    "x": 3.32,
+    "z": 3.37,
+    "rot": 270
+   },
+   {
+    "t": "bed",
+    "x": 3.24,
+    "z": 4.95,
+    "rot": 180,
+    "w": 0.9,
+    "color": "#4b565c"
+   },
+   {
+    "t": "radiator",
+    "x": 1.75,
+    "z": 6.0,
+    "rot": 180
+   },
+   {
+    "t": "curtains",
+    "x": 1.75,
+    "z": 5.99,
+    "rot": 180,
+    "w": 1.9,
+    "color": "#7d8784"
+   },
+   {
+    "t": "chandelier",
+    "x": 1.9,
+    "z": 3.8,
+    "rot": 0,
+    "s": 0.7
+   },
+   {
+    "t": "carpet",
+    "x": 1.9,
+    "z": 3.5,
+    "rot": 0,
+    "w": 1.2,
+    "d": 1.8,
+    "color": "#4a5a5f"
+   },
+   {
+    "t": "kitchen_set",
+    "x": 5.0,
+    "z": 4.35,
+    "rot": 180,
+    "w": 1.3,
+    "color": "#8b969a"
+   },
+   {
+    "t": "stove",
+    "x": 4.09,
+    "z": 4.35,
+    "rot": 180
+   },
+   {
+    "t": "fridge",
+    "x": 6.25,
+    "z": 4.34,
+    "rot": 180,
+    "color": "#e4e7e6"
+   },
+   {
+    "t": "table",
+    "x": 6.04,
+    "z": 2.75,
+    "rot": 270,
+    "w": 1.0,
+    "color": "#c49a62"
+   },
+   {
+    "t": "chair",
+    "x": 5.45,
+    "z": 2.75,
+    "rot": 90,
+    "color": "#8a6a45"
+   },
+   {
+    "t": "kettle",
+    "x": 4.09,
+    "z": 4.4,
+    "rot": 180,
+    "y": 0.85
+   },
+   {
+    "t": "glasses",
+    "x": 6.05,
+    "z": 2.5,
+    "rot": 270,
+    "y": 0.75
+   },
+   {
+    "t": "radiator",
+    "x": 6.5,
+    "z": 2.7,
+    "rot": 270,
+    "w": 0.8
+   },
+   {
+    "t": "dog_bowls",
+    "x": 6.2,
+    "z": 1.75,
+    "rot": 0
+   },
+   {
+    "t": "chandelier",
+    "x": 5.2,
+    "z": 3.0,
+    "rot": 0,
+    "s": 0.6
+   },
+   {
+    "t": "clock_alarm",
+    "x": 5.35,
+    "z": 4.4,
+    "rot": 180,
+    "y": 0.85,
+    "color": "#2b2d30"
+   }
+  ],
+  "spots": {
+   "hallway": {
+    "x": 2.1,
+    "z": 0.95,
+    "rot": 90,
+    "stand": [
+     {
+      "x": 1.0,
+      "z": 0.75,
+      "rot": 180
+     }
+    ]
+   },
+   "workbench": {
+    "x": 1.15,
+    "z": 3.3,
+    "rot": 270,
+    "stand": [
+     {
+      "x": 1.5,
+      "z": 2.55,
+      "rot": 300
+     }
+    ]
+   },
+   "kitchen_table": {
+    "x": 4.95,
+    "z": 2.3,
+    "rot": 60,
+    "stand": [
+     {
+      "x": 5.05,
+      "z": 3.35,
+      "rot": 45
+     }
+    ],
+    "seats": [
+     {
+      "x": 5.45,
+      "z": 2.75,
+      "rot": 90,
+      "on": "chair"
+     }
+    ]
+   },
+   "dog_bed": {
+    "x": 2.45,
+    "z": 3.4,
+    "rot": 90
+   },
+   "window": {
+    "x": 1.75,
+    "z": 5.45,
+    "rot": 180
+   }
+  },
+  "entry": {
+   "x": 3.0,
+   "z": 0.5,
+   "rot": 0
+  }
+ },
+ "sklad": {
+  "name": "Цветочный склад",
+  "height": 3.3,
+  "light": {
+   "mood": "cold",
+   "color": "#dfeeff",
+   "intensity": 0.95
+  },
+  "rooms": [
+   {
+    "id": "zal",
+    "kind": "store",
+    "x": 0,
+    "z": 0,
+    "w": 9.0,
+    "d": 6.4,
+    "floor": "concrete",
+    "wall": "paint",
+    "wallColor": "#b4c0c0"
+   },
+   {
+    "id": "cold",
+    "kind": "store",
+    "x": 9.0,
+    "z": 0,
+    "w": 2.0,
+    "d": 6.4,
+    "floor": "concrete",
+    "wall": "paint",
+    "wallColor": "#dfe6e8",
+    "closed": true
+   }
+  ],
+  "doors": [
+   {
+    "a": "zal",
+    "b": "out",
+    "x": 4.5,
+    "z": 6.4,
+    "w": 1.2,
+    "open": false
+   }
+  ],
+  "windows": [],
+  "props": [
+   {
+    "t": "rack_flowers",
+    "x": 1.25,
+    "z": 0.32,
+    "rot": 0,
+    "w": 2.2
+   },
+   {
+    "t": "rack_flowers",
+    "x": 3.6,
+    "z": 0.32,
+    "rot": 0,
+    "w": 2.2
+   },
+   {
+    "t": "rack_flowers",
+    "x": 5.95,
+    "z": 0.32,
+    "rot": 0,
+    "w": 2.2
+   },
+   {
+    "t": "rack_flowers",
+    "x": 0.32,
+    "z": 2.75,
+    "rot": 90,
+    "w": 2.2
+   },
+   {
+    "t": "table_long",
+    "x": 4.4,
+    "z": 3.1,
+    "rot": 0,
+    "w": 3.0
+   },
+   {
+    "t": "ribbons",
+    "x": 3.45,
+    "z": 3.05,
+    "rot": 0,
+    "y": 0.75
+   },
+   {
+    "t": "ribbons",
+    "x": 5.2,
+    "z": 3.15,
+    "rot": 180,
+    "y": 0.75
+   },
+   {
+    "t": "stool",
+    "x": 4.4,
+    "z": 3.85,
+    "rot": 180
+   },
+   {
+    "t": "chair",
+    "x": 2.6,
+    "z": 3.1,
+    "rot": 90,
+    "color": "#5a5a60"
+   },
+   {
+    "t": "cold_door",
+    "x": 8.88,
+    "z": 2.2,
+    "rot": 270
+   },
+   {
+    "t": "crates",
+    "x": 8.55,
+    "z": 3.9,
+    "rot": 90
+   },
+   {
+    "t": "crates",
+    "x": 8.55,
+    "z": 4.6,
+    "rot": 90,
+    "h": 0.56
+   },
+   {
+    "t": "boxes",
+    "x": 7.6,
+    "z": 5.95,
+    "rot": 180
+   },
+   {
+    "t": "boxes",
+    "x": 6.85,
+    "z": 6.0,
+    "rot": 180,
+    "s": 0.9
+   },
+   {
+    "t": "boxes",
+    "x": 8.4,
+    "z": 5.9,
+    "rot": 200
+   },
+   {
+    "t": "coat_rack",
+    "x": 1.2,
+    "z": 6.2,
+    "rot": 180,
+    "w": 0.8
+   },
+   {
+    "t": "radiator",
+    "x": 2.7,
+    "z": 6.29,
+    "rot": 180
+   },
+   {
+    "t": "bucket_flowers",
+    "x": 0.5,
+    "z": 4.4,
+    "rot": 0,
+    "seed": 0.05
+   },
+   {
+    "t": "bucket_flowers",
+    "x": 0.5,
+    "z": 4.8,
+    "rot": 1,
+    "seed": 0.25
+   },
+   {
+    "t": "bucket_flowers",
+    "x": 0.5,
+    "z": 5.2,
+    "rot": 2,
+    "seed": 0.45
+   },
+   {
+    "t": "bucket_flowers",
+    "x": 0.92,
+    "z": 4.6,
+    "rot": 3,
+    "seed": 0.65
+   },
+   {
+    "t": "bucket_flowers",
+    "x": 0.92,
+    "z": 5.05,
+    "rot": 4,
+    "seed": 0.85
+   },
+   {
+    "t": "bucket_flowers",
+    "x": 2.35,
+    "z": 2.2,
+    "rot": 0,
+    "seed": 0.12
+   },
+   {
+    "t": "bucket_flowers",
+    "x": 2.8,
+    "z": 2.2,
+    "rot": 0,
+    "seed": 0.52
+   },
+   {
+    "t": "bucket_flowers",
+    "x": 6.05,
+    "z": 2.2,
+    "rot": 0,
+    "seed": 0.32
+   },
+   {
+    "t": "bucket_flowers",
+    "x": 6.5,
+    "z": 2.2,
+    "rot": 0,
+    "seed": 0.72
+   },
+   {
+    "t": "bucket_flowers",
+    "x": 6.3,
+    "z": 3.9,
+    "rot": 0,
+    "seed": 0.92
+   },
+   {
+    "t": "bucket_flowers",
+    "x": 6.75,
+    "z": 3.7,
+    "rot": 0,
+    "seed": 0.2
+   },
+   {
+    "t": "lamp_tube",
+    "x": 2.3,
+    "z": 3.2,
+    "rot": 0
+   },
+   {
+    "t": "lamp_tube",
+    "x": 4.5,
+    "z": 3.2,
+    "rot": 0
+   },
+   {
+    "t": "lamp_tube",
+    "x": 6.9,
+    "z": 3.2,
+    "rot": 0
+   },
+   {
+    "t": "poster",
+    "x": 7.6,
+    "z": 0.06,
+    "rot": 0,
+    "s": 0.8
+   },
+   {
+    "t": "clock_alarm",
+    "x": 3.0,
+    "z": 3.3,
+    "rot": 30,
+    "y": 0.75,
+    "color": "#3a6ea5"
+   }
+  ],
+  "spots": {
+   "gate": {
+    "x": 5.5,
+    "z": 4.9,
+    "rot": 220,
+    "stand": [
+     {
+      "x": 6.5,
+      "z": 4.7,
+      "rot": 235
+     }
+    ]
+   },
+   "work_table": {
+    "x": 4.0,
+    "z": 2.25,
+    "rot": 0,
+    "stand": [
+     {
+      "x": 4.9,
+      "z": 2.25,
+      "rot": 0
+     }
+    ],
+    "seats": [
+     {
+      "x": 4.4,
+      "z": 3.85,
+      "rot": 180,
+      "on": "stool"
+     }
+    ]
+   },
+   "racks": {
+    "x": 1.45,
+    "z": 1.5,
+    "rot": 180
+   },
+   "cold_door": {
+    "x": 7.9,
+    "z": 2.2,
+    "rot": 90
+   },
+   "boxes": {
+    "x": 7.2,
+    "z": 5.15,
+    "rot": 0
+   }
+  },
+  "entry": {
+   "x": 4.5,
+   "z": 5.9,
+   "rot": 180
+  }
+ },
+ "fastfood": {
+  "name": "Вкусно — и запятая",
+  "height": 3.2,
+  "light": {
+   "mood": "warm",
+   "color": "#fff0da",
+   "intensity": 1.3
+  },
+  "rooms": [
+   {
+    "id": "zal",
+    "kind": "store",
+    "x": 0,
+    "z": 0,
+    "w": 12.0,
+    "d": 8.4,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#dcd5c4"
+   },
+   {
+    "id": "wc",
+    "kind": "bath",
+    "x": -1.8,
+    "z": 0,
+    "w": 1.8,
+    "d": 2.4,
+    "floor": "tile",
+    "wall": "tile",
+    "wallColor": "#c9d2cc",
+    "closed": true
+   }
+  ],
+  "doors": [
+   {
+    "a": "zal",
+    "b": "out",
+    "x": 1.7,
+    "z": 8.4,
+    "w": 1.4,
+    "open": false
+   },
+   {
+    "a": "zal",
+    "b": "wc",
+    "x": 0,
+    "z": 1.2,
+    "w": 0.8,
+    "open": false
+   }
+  ],
+  "windows": [
+   {
+    "room": "zal",
+    "side": "s",
+    "at": 4.9,
+    "w": 3.6,
+    "h": 2.2,
+    "sill": 0.4,
+    "balcony": false
+   },
+   {
+    "room": "zal",
+    "side": "s",
+    "at": 9.0,
+    "w": 3.6,
+    "h": 2.2,
+    "sill": 0.4,
+    "balcony": false
+   },
+   {
+    "room": "zal",
+    "side": "e",
+    "at": 5.9,
+    "w": 3.2,
+    "h": 1.9,
+    "sill": 1.08,
+    "balcony": false
+   }
+  ],
+  "props": [
+   {
+    "t": "ff_back",
+    "x": 5.6,
+    "z": 0.42,
+    "rot": 0,
+    "w": 5.2
+   },
+   {
+    "t": "ff_counter",
+    "x": 5.6,
+    "z": 2.05,
+    "rot": 0,
+    "w": 5.2
+   },
+   {
+    "t": "ff_menu",
+    "x": 5.6,
+    "z": 1.75,
+    "rot": 0,
+    "w": 4.6
+   },
+   {
+    "t": "ff_board",
+    "x": 9.0,
+    "z": 1.75,
+    "rot": 0
+   },
+   {
+    "t": "ff_kiosk",
+    "x": 2.0,
+    "z": 2.9,
+    "rot": 0
+   },
+   {
+    "t": "ff_kiosk",
+    "x": 1.25,
+    "z": 2.9,
+    "rot": 0
+   },
+   {
+    "t": "ff_table",
+    "x": 8.9,
+    "z": 6.55,
+    "rot": 0,
+    "w": 2.0
+   },
+   {
+    "t": "ff_bench",
+    "x": 8.9,
+    "z": 5.78,
+    "rot": 0,
+    "w": 2.0
+   },
+   {
+    "t": "ff_bench",
+    "x": 8.9,
+    "z": 7.32,
+    "rot": 180,
+    "w": 2.0
+   },
+   {
+    "t": "ff_table",
+    "x": 5.0,
+    "z": 6.75,
+    "rot": 0
+   },
+   {
+    "t": "ff_chair",
+    "x": 4.7,
+    "z": 6.16,
+    "rot": 0
+   },
+   {
+    "t": "ff_chair",
+    "x": 5.3,
+    "z": 6.16,
+    "rot": 0
+   },
+   {
+    "t": "ff_chair",
+    "x": 4.7,
+    "z": 7.34,
+    "rot": 180
+   },
+   {
+    "t": "ff_chair",
+    "x": 5.3,
+    "z": 7.34,
+    "rot": 180
+   },
+   {
+    "t": "ff_table",
+    "x": 11.0,
+    "z": 3.1,
+    "rot": 90,
+    "w": 0.8
+   },
+   {
+    "t": "ff_chair",
+    "x": 11.0,
+    "z": 2.45,
+    "rot": 0
+   },
+   {
+    "t": "ff_chair",
+    "x": 11.0,
+    "z": 3.75,
+    "rot": 180
+   },
+   {
+    "t": "ff_bar",
+    "x": 11.72,
+    "z": 5.95,
+    "rot": 270,
+    "w": 2.4
+   },
+   {
+    "t": "bar_stool",
+    "x": 11.2,
+    "z": 5.2,
+    "rot": 90,
+    "color": "#8a4f35"
+   },
+   {
+    "t": "bar_stool",
+    "x": 11.2,
+    "z": 5.95,
+    "rot": 90,
+    "color": "#8a4f35"
+   },
+   {
+    "t": "bar_stool",
+    "x": 11.2,
+    "z": 6.7,
+    "rot": 90,
+    "color": "#8a4f35"
+   },
+   {
+    "t": "ff_bin",
+    "x": 0.3,
+    "z": 5.9,
+    "rot": 90
+   },
+   {
+    "t": "ff_high",
+    "x": 0.42,
+    "z": 4.6,
+    "rot": 90
+   },
+   {
+    "t": "wet_sign",
+    "x": 6.7,
+    "z": 4.75,
+    "rot": 25
+   },
+   {
+    "t": "ff_tray",
+    "x": 9.35,
+    "z": 6.6,
+    "rot": 8,
+    "y": 0.75
+   },
+   {
+    "t": "ff_tray",
+    "x": 5.05,
+    "z": 6.72,
+    "rot": 4,
+    "y": 0.75
+   },
+   {
+    "t": "ff_lamp",
+    "x": 8.45,
+    "z": 6.55,
+    "rot": 0
+   },
+   {
+    "t": "ff_lamp",
+    "x": 9.35,
+    "z": 6.55,
+    "rot": 0
+   },
+   {
+    "t": "ff_lamp",
+    "x": 5.0,
+    "z": 6.75,
+    "rot": 0
+   },
+   {
+    "t": "ff_lamp",
+    "x": 11.0,
+    "z": 3.1,
+    "rot": 0
+   },
+   {
+    "t": "lamp_tube",
+    "x": 3.0,
+    "z": 4.0,
+    "rot": 0,
+    "color": "#ffeccc"
+   },
+   {
+    "t": "lamp_tube",
+    "x": 6.2,
+    "z": 4.0,
+    "rot": 0,
+    "color": "#ffeccc"
+   },
+   {
+    "t": "lamp_tube",
+    "x": 9.4,
+    "z": 4.0,
+    "rot": 0,
+    "color": "#ffeccc"
+   },
+   {
+    "t": "lamp_tube",
+    "x": 5.6,
+    "z": 1.1,
+    "rot": 0,
+    "color": "#fff3dc"
+   },
+   {
+    "t": "plant",
+    "x": 0.4,
+    "z": 3.7,
+    "rot": 0
+   },
+   {
+    "t": "plant",
+    "x": 11.6,
+    "z": 7.95,
+    "rot": 0
+   },
+   {
+    "t": "poster",
+    "x": 11.93,
+    "z": 1.3,
+    "rot": 270,
+    "s": 1.1,
+    "cell": 19
+   },
+   {
+    "t": "poster",
+    "x": 0.07,
+    "z": 7.1,
+    "rot": 90,
+    "s": 1.2,
+    "cell": 19
+   }
+  ],
+  "spots": {
+   "kassa": {
+    "x": 5.0,
+    "z": 2.85,
+    "rot": 180,
+    "stand": [
+     {
+      "x": 6.6,
+      "z": 2.85,
+      "rot": 180
+     }
+    ]
+   },
+   "kassir": {
+    "x": 5.0,
+    "z": 1.25,
+    "rot": 0,
+    "stand": [
+     {
+      "x": 6.7,
+      "z": 1.25,
+      "rot": 0
+     }
+    ]
+   },
+   "kiosk": {
+    "x": 2.0,
+    "z": 3.6,
+    "rot": 180,
+    "stand": [
+     {
+      "x": 1.25,
+      "z": 3.6,
+      "rot": 180
+     }
+    ]
+   },
+   "pick": {
+    "x": 8.75,
+    "z": 2.6,
+    "rot": 180
+   },
+   "table_big": {
+    "x": 7.45,
+    "z": 6.5,
+    "rot": 90,
+    "stand": [
+     {
+      "x": 7.45,
+      "z": 5.9,
+      "rot": 90
+     }
+    ],
+    "seats": [
+     {
+      "x": 9.52,
+      "z": 5.82,
+      "rot": 0,
+      "on": "ff_bench"
+     },
+     {
+      "x": 8.28,
+      "z": 5.82,
+      "rot": 0,
+      "on": "ff_bench"
+     },
+     {
+      "x": 8.28,
+      "z": 7.28,
+      "rot": 180,
+      "on": "ff_bench"
+     },
+     {
+      "x": 8.9,
+      "z": 7.28,
+      "rot": 180,
+      "on": "ff_bench"
+     },
+     {
+      "x": 8.9,
+      "z": 5.82,
+      "rot": 0,
+      "on": "ff_bench"
+     },
+     {
+      "x": 9.52,
+      "z": 7.28,
+      "rot": 180,
+      "on": "ff_bench"
+     }
+    ]
+   },
+   "table_two": {
+    "x": 10.2,
+    "z": 3.1,
+    "rot": 90,
+    "seats": [
+     {
+      "x": 11.0,
+      "z": 3.73,
+      "rot": 180,
+      "on": "ff_chair"
+     },
+     {
+      "x": 11.0,
+      "z": 2.47,
+      "rot": 0,
+      "on": "ff_chair"
+     }
+    ]
+   },
+   "window": {
+    "x": 10.75,
+    "z": 4.55,
+    "rot": 90,
+    "seats": [
+     {
+      "x": 11.2,
+      "z": 5.95,
+      "rot": 90,
+      "on": "bar_stool"
+     },
+     {
+      "x": 11.2,
+      "z": 5.2,
+      "rot": 90,
+      "on": "bar_stool"
+     }
+    ]
+   },
+   "wc_door": {
+    "x": 0.55,
+    "z": 1.2,
+    "rot": 270
+   },
+   "kids": {
+    "x": 1.15,
+    "z": 4.6,
+    "rot": 270
+   },
+   "crowd_1": {
+    "x": 4.0,
+    "z": 6.4,
+    "rot": 90,
+    "anim": "sit_talk",
+    "seats": [
+     {
+      "x": 4.7,
+      "z": 6.18,
+      "rot": 0,
+      "on": "ff_chair"
+     }
+    ]
+   },
+   "crowd_2": {
+    "x": 6.0,
+    "z": 7.2,
+    "rot": 270,
+    "anim": "sit",
+    "seats": [
+     {
+      "x": 5.3,
+      "z": 7.32,
+      "rot": 180,
+      "on": "ff_chair"
+     }
+    ]
+   }
+  },
+  "entry": {
+   "x": 1.7,
+   "z": 7.35,
+   "rot": 180
+  },
+  "routes": {
+   "podnos": [
+    [
+     5.0,
+     2.85
+    ],
+    [
+     2.7,
+     4.1
+    ],
+    [
+     3.6,
+     5.25
+    ],
+    [
+     6.1,
+     5.3
+    ],
+    [
+     9.4,
+     4.4
+    ],
+    [
+     10.45,
+     5.3
+    ],
+    [
+     10.45,
+     6.5
+    ]
+   ]
+  }
+ },
+ "stairwell_tower": {
+  "name": "Подъезд башни",
+  "note": "Ленина, 30Б: 16 этажей, один подъезд, 64 квартиры, два лифта (пассажирский и грузовой), консьержка у входа; лестница отдельно, за дверью. Планировка типовая для таких башен, точного плана дома нет",
+  "height": 2.7,
+  "tight": true,
+  "light": {
+   "mood": "cold",
+   "color": "#eef0dc",
+   "intensity": 0.8
+  },
+  "rooms": [
+   {
+    "id": "lobby",
+    "kind": "landing",
+    "x": -1.4,
+    "z": 0,
+    "w": 6.0,
+    "d": 2.4,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#8299ad",
+    "y": 0.6
+   },
+   {
+    "id": "steps",
+    "kind": "stairs",
+    "x": 0.0,
+    "z": 2.4,
+    "w": 3.2,
+    "d": 1.2,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#8299ad",
+    "rise": 0.6,
+    "dir": "n",
+    "steps": 4,
+    "run": [
+     3.6,
+     2.4
+    ],
+    "tops": [
+     2.7,
+     3.3
+    ],
+    "rail": []
+   },
+   {
+    "id": "hall",
+    "kind": "hall",
+    "x": 0,
+    "z": 3.6,
+    "w": 3.2,
+    "d": 2.6,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#8299ad"
+   },
+   {
+    "id": "tambur",
+    "kind": "hall",
+    "x": 0.4,
+    "z": 6.2,
+    "w": 1.8,
+    "d": 1.6,
+    "floor": "tile",
+    "wall": "paint",
+    "wallColor": "#8299ad"
+   },
+   {
+    "id": "kons",
+    "kind": "hall",
+    "x": 3.2,
+    "z": 3.6,
+    "w": 2.2,
+    "d": 2.6,
+    "floor": "linoleum",
+    "wall": "wallpaper_stripes",
+    "wallColor": "#cdbb94",
+    "closed": true,
+    "draw": true
+   }
+  ],
+  "doors": [
+   {
+    "a": "tambur",
+    "b": "out",
+    "x": 1.3,
+    "z": 7.8,
+    "w": 1.0,
+    "open": false
+   },
+   {
+    "a": "hall",
+    "b": "tambur",
+    "x": 1.3,
+    "z": 6.2,
+    "w": 1.0,
+    "open": true
+   },
+   {
+    "a": "hall",
+    "b": "steps",
+    "x": 1.6,
+    "z": 3.6,
+    "w": 3.2,
+    "h": 2.7,
+    "open": true,
+    "bare": true
+   },
+   {
+    "a": "lobby",
+    "b": "steps",
+    "x": 1.6,
+    "z": 2.4,
+    "w": 3.2,
+    "h": 2.7,
+    "open": true,
+    "bare": true
+   }
+  ],
+  "windows": [
+   {
+    "room": "hall",
+    "side": "e",
+    "at": 1.45,
+    "w": 1.3,
+    "h": 1.0,
+    "sill": 1.0,
+    "balcony": false
+   }
+  ],
+  "props": [
+   {
+    "t": "elevator_door",
+    "x": 0.55,
+    "z": 0.1,
+    "rot": 0,
+    "color": "#8a8f92"
+   },
+   {
+    "t": "elevator_door",
+    "x": 2.35,
+    "z": 0.1,
+    "rot": 0,
+    "w": 1.3,
+    "color": "#8a8f92"
+   },
+   {
+    "t": "door_entry",
+    "x": -1.31,
+    "z": 1.2,
+    "rot": 90,
+    "color": "#5b2f24"
+   },
+   {
+    "t": "door_steel",
+    "x": 4.51,
+    "z": 1.2,
+    "rot": 270,
+    "color": "#7c8790"
+   },
+   {
+    "t": "mailbox",
+    "x": 0.14,
+    "z": 4.2,
+    "rot": 90,
+    "color": "#7d8790"
+   },
+   {
+    "t": "mailbox",
+    "x": 0.14,
+    "z": 5.11,
+    "rot": 90,
+    "color": "#7d8790"
+   },
+   {
+    "t": "mailbox",
+    "x": -0.85,
+    "z": 2.26,
+    "rot": 180,
+    "color": "#7d8790"
+   },
+   {
+    "t": "mailbox",
+    "x": 3.95,
+    "z": 2.26,
+    "rot": 180,
+    "color": "#7d8790"
+   },
+   {
+    "t": "mailbox",
+    "x": -0.75,
+    "z": 0.14,
+    "rot": 0,
+    "color": "#7d8790"
+   },
+   {
+    "t": "mailbox",
+    "x": 3.7,
+    "z": 0.14,
+    "rot": 0,
+    "color": "#7d8790"
+   },
+   {
+    "t": "poster",
+    "x": 0.47,
+    "z": 7.0,
+    "rot": 90,
+    "s": 0.42,
+    "color": "#f0ead0"
+   },
+   {
+    "t": "radiator",
+    "x": 2.6,
+    "z": 6.1,
+    "rot": 180
+   },
+   {
+    "t": "plant",
+    "x": 2.85,
+    "z": 4.15,
+    "rot": 0,
+    "s": 0.9
+   },
+   {
+    "t": "carpet",
+    "x": 1.3,
+    "z": 5.5,
+    "rot": 0,
+    "s": 0.45,
+    "color": "#7a4b3a"
+   },
+   {
+    "t": "table",
+    "x": 4.55,
+    "z": 4.0,
+    "rot": 0,
+    "s": 0.8,
+    "room": "kons"
+   },
+   {
+    "t": "tv_old",
+    "x": 4.55,
+    "z": 4.0,
+    "rot": 0,
+    "y": 0.6,
+    "s": 0.7,
+    "room": "kons"
+   },
+   {
+    "t": "sofa",
+    "x": 4.3,
+    "z": 5.55,
+    "rot": 180,
+    "s": 0.8,
+    "color": "#7a5a48",
+    "room": "kons"
+   },
+   {
+    "t": "plant",
+    "x": 3.5,
+    "z": 4.0,
+    "rot": 0,
+    "s": 0.8,
+    "room": "kons"
+   }
+  ],
+  "spots": {
+   "mailboxes": {
+    "x": 1.0,
+    "z": 4.6,
+    "rot": 270,
+    "stand": [
+     {
+      "x": 1.7,
+      "z": 5.2,
+      "rot": 230
+     }
+    ]
+   },
+   "elevator": {
+    "x": 0.55,
+    "z": 0.75,
+    "rot": 180,
+    "stand": [
+     {
+      "x": 1.4,
+      "z": 0.9,
+      "rot": 250
+     }
+    ]
+   },
+   "stairs": {
+    "x": 4.0,
+    "z": 1.2,
+    "rot": 90
+   },
+   "smoke_window": {
+    "x": 2.5,
+    "z": 5.5,
+    "rot": 0
+   },
+   "door": {
+    "x": -0.75,
+    "z": 1.2,
+    "rot": 270
+   }
+  },
+  "entry": {
+   "x": 1.3,
+   "z": 6.7,
+   "rot": 180
+  }
+ }
 }
